@@ -1,0 +1,1033 @@
+﻿Spelling,Sound value,Morpheme,Grammatical category,Texts (Text id-Year-County-Tokens),Total tokens,Source forms,Sound changes,Segments(one block per source form): scots position - graphemic value - sound value (sound type) - sound changes - source sound value (source sound type)
+gudeli,gøːd-e/#deriv,good,aj,194-1405-PTH-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+agud,Root#-gøːd,good,aj,"139-1437-MLO-1, 190-1433-ARG-1",2,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gode,gøːd-e,good,aj,86-1407-BWK-1,1,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+gud,gøːd,good,aj,"746-1482-MRY-1, 743-1499-NRN-1, 128-1447-AGS-1, 1855-1495-FIF-1, 1856-1495-FIF-1, 796-1489-MLO-3, 824-1494-MLO-1, 832-1495-MLO-1, 917-1487-PBL-1, 922-1488-PBL-1, 923-1490-PBL-1, 945-1495-PBL-1, 946-1496-PBL-1, 1557-1477-PBL-1, 1576-1486-PBL-2, 730-1465-BWK-1, 766-1472-MLO-1, 776-1498-AYR-1, 760-1501-DNB-1, 764-1472-AYR-1, 771-1474-STG-1, 778-1485-RNF-2, 775-1497-RNF-4, 951-1427-PTH-1, 964-1498-FIF-1, 480-1465-AYR-1, 23-1466-ABD-1, 26-1490-XLC-2, 839-1490-ROX-2, 418-1500-DNB-1, 428-1497-WGT-1, 401-1490-LNK-2, 402-1494-ABD-1, 366-1437-PTH-1, 380-1466-XLC-1, 138-1466-AYR-1, 141-1448-WLO-1, 183-1492-XST-1, 349-1486-AGS-1, 334-1470-AGS-2, 341-1459-AGS-3, 164-1420-ROX-3, 165-1420-ROX-7, 755-1498-MLO-1, 189-1490-MLO-1, 453-1491-STG-1, 355-1466-STG-1, 196-1477-MLO-1, 211-1439-FIF-1, 186-1472-XLC-1, 190-1433-ARG-1, 95-1468-PTH-1, 105-1473-PTH-1, 106-1475-PTH-1, 264-1498-FIF-1, 467-1486-XLC-1, 92-1427-FIF-1, 66-1390-BWK-1, 125-1398-XDI-1, 48-1450-PBL-2, 221-1437-FIF-1, 236-1440-FIF-1, 1636-1444-ABD-2, 1650-1446-ABD-1, 1653-1446-ABD-1, 1725-1455-ABD-1, 1744-1455-ABD-1, 1756-1457-ABD-1, 1758-1457-ABD-1, 1765-1459-ABD-1, 1253-1466-FIF-1, 1255-1466-FIF-1, 142-1459-STG-2, 1509-1456-PBL-1, 1513-1457-PBL-1, 1527-1457-PBL-1, 1547-1471-PBL-1, 1561-1477-PBL-1, 1563-1476-PBL-1, 1585-1486-PBL-1, 9510-1471-XAP-2",106,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+"gud""",gøːd-backStroke,good,aj,1027-1435-AYR-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gud(),gøːd-#Root,good,aj,"1855-1495-FIF-1, 1856-1495-FIF-2, 209-1437-FIF-1",4,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gude,gøːd-e,good,aj,"740-1494-XST-1, 79-1439-BWK-3, 80-1443-BWK-1, 76-1442-BWK-2, 59-1408-MLO-1, 1856-1495-FIF-1, 93-1384-FIF-1, 756-1463-XST-1, 710-1490-LNK-2, 74-1408-STG-1, 948-1399-MLO-1, 951-1427-PTH-2, 963-1462-PTH-1, 858-1454-MLO-1, 859-1454-MLO-1, 871-1474-MLO-1, 714-1408-BNF-1, 144-1389-MLO-1, 840-1399-ROX-2, 145-1419-ROX-5, 146-1428-ELO-1, 148-1416-SLK-2, 489-1442-STH-1, 391-1485-FIF-1, 411-1500-MLO-1, 364-1425-ABD-1, 365-1436-ABD-2, 133-1406-PTH-1, 139-1437-MLO-1, 141-1448-WLO-1, 735-1466-ORK-1, 180-1400-ABD-1, 255-1472-FIF-1, 251-1457-FIF-1, 253-1466-FIF-2, 256-1479-FIF-1, 350-1489-AGS-1, 351-1489-AGS-1, 341-1459-AGS-1, 347-1482-AGS-1, 434-1466-STG-1, 208-1437-FIF-1, 98-1469-PTH-1, 103-1472-PTH-1, 460-1414-DMF-1, 461-1407-XLC-1, 92-1427-FIF-1, 432-1432-STG-1, 433-1473-STG-1, 73-1406-XLC-1, 91-1385-PTH-1, 1641-1445-ABD-1, 1647-1445-ABD-1, 1653-1446-ABD-1, 1713-1453-ABD-1, 1745-1456-ABD-1, 1764-1459-ABD-1, 1048-1437-AYR-1, 1071-1446-AYR-1, 1081-1448-AYR-1, 1120-1453-AYR-1, 308-1468-AGS-1, 1275-1467-FIF-1, 89-1443-FIF-1, 9502-1469-XAP-2, 9512-1481-XAP-1, 9519-1482-XAP-4, 9521-1482-XAP-2, 9527-1487-XAP-1, 9528-1487-XAP-2",89,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+guid,gøːd,good,aj,"741-1497-NRN-1, 1411-1446-AGS-1, 1412-1450-AGS-1",3,goːd (ONhb),NF,goːd // 2 - <ui> - [øː] (N) - NF - [oː] (N) // 
+guyd,gøːd,good,aj,"1424-1446-AGS-1, 1416-1450-AGS-1, 1420-1448-AGS-1",3,goːd (ONhb),NF,goːd // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+guyde,gøːd-e,good,aj,"1423-1477-AGS-1, 1424-1446-AGS-1",2,goːd (ONhb),NF,goːd // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+godely,gøːd-e/#deriv,good,av,63-1386-XDI-1,1,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+gudli,gøːd-#deriv,good,av,"148-1416-SLK-1, 193-1399-STG-1",2,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudlie,gøːd-#deriv,good,av,753-1498-MLO-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudly,gøːd-#deriv,good,av,"799-1490-MLO-1, 709-1492-RNF-1, 221-1437-FIF-1, 227-1437-FIF-1, 238-1440-FIF-1, 1633-1444-ABD-1",6,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gude,gøːd-e,good,av,237-1440-FIF-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudeli,gøːd-e/#deriv,good,av,194-1405-PTH-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudlie,gøːd-#deriv,good,aj,"819-1493-MLO-1, 114-1495-PTH-1, 466-1486-DMF-1",3,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudly,gøːd-#deriv,good,aj,"792-1489-MLO-1, 794-1489-MLO-1, 797-1490-MLO-1, 444-1433-BWK-1, 54-1487-STG-1, 774-1493-STG-1, 951-1427-PTH-3, 955-1444-PTH-3, 957-1449-PTH-1, 139-1437-MLO-1, 112-1489-PTH-1, 452-1493-STG-1, 196-1477-MLO-1, 95-1468-PTH-1, 103-1472-PTH-1, 108-1478-PTH-1, 468-1490-XLC-1, 72-1405-MLO-2, 125-1398-XDI-1, 1756-1457-ABD-1, 1773-1459-ABD-1, 1782-1460-ABD-1",27,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudely,gøːd-e/#deriv,good,aj,"74-1408-STG-1, 27-1491-XLC-1, 489-1442-STH-1, 434-1466-STG-2, 100-1469-PTH-2, 71-1401-ELO-2, 125-1398-XDI-1",10,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+guidlie,gøːd-#deriv,good,aj,745-1490-NRN-1,1,goːd (ONhb),NF,goːd // 2 - <ui> - [øː] (N) - NF - [oː] (N) // 
+gwdly,gøːd-#deriv,good,aj,107-1476-PTH-1,1,goːd (ONhb),NF,goːd // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+gud,gøːd,good,n,"799-1490-MLO-1, 811-1492-MLO-1, 360-1441-WLO-1, 264-1498-FIF-1, 1639-1445-ABD-1, 1642-1445-ABD-1, 1105-1452-AYR-1, 1251-1471-FIF-1, 1252-1471-FIF-1, 1509-1456-PBL-1, 1524-1457-PBL-3, 1527-1457-PBL-1, 1548-1471-PBL-1, 9510-1471-XAP-3",18,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gude,gøːd-e,good,n,"747-1476-MRY-1, 88-1443-FIF-2, 61-1428-WLO-1, 1856-1495-FIF-2, 811-1492-MLO-1, 169-1392-STG-1, 840-1399-ROX-1, 391-1485-FIF-1, 1616-1441-ABD-2, 1623-1443-ABD-1, 1641-1445-ABD-1, 1656-1446-ABD-1, 1680-1448-ABD-1, 1717-1453-ABD-1, 1720-1454-ABD-1, 1735-1455-ABD-2, 1749-1457-ABD-2, 1105-1452-AYR-1, 9503-1469-XAP-1, 9519-1482-XAP-1, 9526-1487-XAP-1, 9528-1487-XAP-1",27,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+godes,gøːd-e/#infl,good,npl,"86-1407-BWK-3, 63-1386-XDI-1",4,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+godis,gøːd-#infl,good,npl,113-1409-ELO-1,1,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+goudis,gøːd-+abbrev/#infl,good,npl,1327-1479-FIF-1,1,goːd (ONhb),NF,goːd // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+gud,gøːd,good,npl,"1009-1432-AYR-1, 1010-1432-AYR-1, 1017-1433-AYR-1, 1018-1433-AYR-1, 1024-1434-AYR-1, 1028-1435-AYR-1, 1065-1444-AYR-1",7,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudes,gøːd-e/#infl,good,npl,"71-1401-ELO-1, 63-1386-XDI-1, 1673-1447-ABD-1, 1683-1449-ABD-1, 1735-1455-ABD-1",5,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudys,gøːd-#infl,good,npl,64-1385-XDI-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+blud,bløːd,blood,n,"165-1420-ROX-5, 467-1486-XLC-1",6,bloːd (OE),NF,bloːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+blude,bløːd-e,blood,n,"165-1420-ROX-2, 9519-1482-XAP-2, 9521-1482-XAP-1",5,bloːd (OE),NF,bloːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+blode,bløːd-e,blood,n,125-1398-XDI-2,2,bloːd (OE),NF,bloːd // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+fut,føːt,foot,n,945-1495-PBL-1,1,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+fut,føːt,foot,npl,"784-1487-MLO-1, 833-1495-MLO-4, 829-1495-MLO-1, 250-1437-FIF-1, 210-1437-FIF-4, 308-1468-AGS-1, 1551-1471-PBL-1",13,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+fute,føːt-e,foot,npl,"250-1437-FIF-4, 210-1437-FIF-1, 1112-1453-AYR-1, 1112-1453-AYR-1",9,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+fute,føːt-e,foot,n,165-1420-ROX-1,1,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+buk,bøːk,book,n,"5-1480-BWK-1, 781-1486-MLO-1, 928-1491-PBL-1, 940-1493-PBL-1, 1557-1477-PBL-1, 770-1438-RNF-1, 1652-1446-ABD-1, 1061-1442-AYR-1, 1117-1453-AYR-1, 1216-1461-FIF-1, 1255-1466-FIF-1, 1221-1467-FIF-1, 1310-1469-FIF-1, 1267-1479-FIF-1, 1531-1470-PBL-1, 1534-1470-PBL-1, 1535-1470-PBL-1, 1545-1470-PBL-1, 1563-1476-PBL-1, 1564-1477-PBL-1, 1582-1484-PBL-1, 9510-1471-XAP-2",23,boːk (OE),NF,boːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+()buk,Root#-bøːk,book,n,"912-1485-PBL-1, 1262-1466-FIF-1, 1539-1470-PBL-1, 1587-1486-PBL-1",4,boːk (OE),NF,boːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+bukis,bøːk-#infl,book,npl,9503-1469-XAP-1,1,boːk (OE),NF,boːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+buke,bøːk-e,book,n,"1316-1469-FIF-1, 1266-1480-FIF-1",2,boːk (OE),NF,boːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudd(is),gøːd-+abbrev/#infl,good,npl,"168-1392-STG-1, 708-1493-LNK-1, 839-1490-ROX-1, 394-1487-AGS-1, 408-1497-PTH-1, 103-1472-PTH-1, 262-1483-MLO-6, 263-1482-MLO-1, 1642-1445-ABD-1",14,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+guid(is),gøːd-+abbrev/#infl,good,npl,745-1490-NRN-1,1,goːd (ONhb),NF,goːd // 2 - <ui> - [øː] (N) - NF - [oː] (N) // 
+dim~,døːm-horizStroke,doom,n,1300-1469-FIF-1,1,doːm (ONhb),"NF, PSE","doːm // 2 - <i> - [øː] (N) - NF,PSE - [oː] (N) // "
+doim,døːm,doom,n,"1286-1468-FIF-1, 1245-1471-FIF-1",2,doːm (ONhb),NF,doːm // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+doim~,døːm-horizStroke,doom,n,1300-1469-FIF-2,2,doːm (ONhb),NF,doːm // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+dom,døːm,doom,n,"1001-1430-AYR-1, 1236-1463-FIF-1, 1258-1467-FIF-1, 1329-1479-FIF-2",5,doːm (ONhb),NF,doːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"dome""",døːm-e,doom,n,"1854-1495-FIF-1, 1845-1495-FIF-1, 1846-1495-FIF-4, 1853-1495-FIF-2, 1856-1495-FIF-2, 931-1491-PBL-1, 1634-1444-ABD-4, 1667-1447-ABD-1",16,doːm (ONhb),NF,doːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dom~,døːm-horizStroke,doom,n,"769-1455-PTH-1, 1005-1431-AYR-1, 1008-1432-AYR-1, 1018-1433-AYR-1, 1229-1463-FIF-1, 1232-1463-FIF-1, 1233-1463-FIF-1, 1256-1466-FIF-3, 1258-1467-FIF-1, 1275-1467-FIF-2, 1222-1468-FIF-1, 1280-1468-FIF-1, 1281-1468-FIF-2, 1282-1468-FIF-2, 1285-1468-FIF-1, 1287-1468-FIF-1, 1291-1468-FIF-1, 1300-1469-FIF-1, 1302-1469-FIF-2, 1304-1468-FIF-2, 1309-1469-FIF-1, 1317-1469-FIF-1, 1246-1471-FIF-1, 1247-1471-FIF-1, 1329-1479-FIF-1, 1268-1479-FIF-1",33,doːm (ONhb),NF,doːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"doume""",døːm-e,doom,n,1666-1447-ABD-1,1,doːm (ONhb),NF,doːm // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+dovme~,døːm-e,doom,n,1266-1480-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <ov> - [øː] (N) - NF - [oː] (N) // 
+dovm~,døːm-horizStroke,doom,n,"1313-1469-FIF-2, 1319-1469-FIF-1",3,doːm (ONhb),NF,doːm // 2 - <ov> - [øː] (N) - NF - [oː] (N) // 
+dow,døː,doom,n,"1237-1463-FIF-1, 1240-1465-FIF-1",2,doːm (OE),NF,doːm // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+dowm,døːm,doom,n,"1230-1463-FIF-1, 1231-1463-FIF-1, 1240-1465-FIF-1, 1221-1467-FIF-1, 1223-1468-FIF-1, 1326-1479-FIF-1",6,doːm (ONhb),NF,doːm // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+dowme,døːm-e,doom,n,"1850-1495-FIF-1, 1853-1495-FIF-1, 1228-1467-FIF-2",4,doːm (ONhb),NF,doːm // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+"dowme""",døːm-e,doom,n,1850-1495-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+dowme~,døːm-e,doom,n,"1840-1494-FIF-1, 1266-1480-FIF-1",2,doːm (ONhb),NF,doːm // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+dowm~,døːm-horizStroke,doom,n,"1853-1495-FIF-1, 1242-1463-FIF-1, 1239-1466-FIF-2, 1225-1466-FIF-1, 1227-1467-FIF-2, 1316-1469-FIF-1, 1313-1469-FIF-2, 1318-1469-FIF-8, 1319-1469-FIF-1, 1245-1471-FIF-1, 1248-1471-FIF-1, 1324-1479-FIF-1, 1268-1479-FIF-1",23,doːm (ONhb),NF,doːm // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+doym,døːm,doom,n,"1821-1488-FIF-3, 386-1482-AGS-1",4,doːm (ONhb),NF,doːm // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+"doym""",døːm-backStroke,doom,n,1258-1467-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+doyme,døːm-e,doom,n,360-1441-WLO-5,5,doːm (ONhb),NF,doːm // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+doym~,døːm-horizStroke,doom,n,"1260-1467-FIF-1, 1313-1469-FIF-1, 1314-1469-FIF-2, 1248-1471-FIF-1",5,doːm (ONhb),NF,doːm // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+doyvm~,døːm-horizStroke,doom,n,1249-1471-FIF-2,2,doːm (ONhb),NF,doːm // 2 - <oyv> - [øː] (N) - NF - [oː] (N) // 
+doywm~,døːm-horizStroke,doom,n,1249-1471-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <oyw> - [øː] (N) - NF - [oː] (N) // 
+"du""ym",døːm,doom,n,1274-1467-FIF-1,1,doːm (ONhb),NF,"doːm // 2 - <u""y> - [øː] (N) - NF - [oː] (N) // "
+lukand,løːk-#infl,look,vpsp,90-1442-BWK-1,1,loːk-an (ONhb),NF,loːk-an // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+lwkand,løːk-#infl,look,vpsp,90-1442-BWK-1,1,loːk-an (ONhb),NF,loːk-an // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+()lukyt,Root#-løːk-#infl,look,vpt,341-1459-AGS-1,1,loːk-an (ONhb),NF,loːk-an // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+sotht,søːθ,sooth,aj,746-1482-MRY-1,1,soːθ (ONhb),NF,soːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+suth,søːθ,sooth,n,91-1385-PTH-3,3,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+sutht,søːθ,sooth,n,60-1423-FIF-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+wod,wøːd,wood,n,"1627-1444-ABD-1, 1085-1449-AYR-1",2,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+wode,wøːd-e,wood,n,104-1388-ABD-2,2,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+woud,wøːd,wood,n,341-1459-AGS-1,1,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+wod,wøːd,wood,aj{o},"1113-1453-AYR-1, 1125-1455-AYR-2",3,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()wode,Root#-wøːd-e,wood,n{o},477-1426-AYR-1,1,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+uoud,wøːd,wood,n{o},702-1454-DMF-1,1,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+wod,wøːd,wood,n{o},322-1434-AGS-1,1,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+woud,wøːd,wood,n{o},702-1454-DMF-1,1,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+woude,wøːd-e,wood,n{o},"738-1498-XLC-1, 479-1498-XLC-1",2,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+wod(),wøːd-#Root,wood,n{o},1063-1443-AYR-1,1,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+vvod(is),wøːd-+abbrev/#infl,wood,npl,838-1472-XST-1,1,wud-u (ONhb),"NF, OSL","wud-u // 2 - <o> - [øː] (N) - OSL,NF - [u] (N) // "
+wodd(is),wøːd-+abbrev/#infl,wood,npl,"710-1490-LNK-1, 838-1472-XST-2",3,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+woddis,wøːd-#infl,wood,npl,"700-1398-MRY-1, 460-1414-DMF-1",2,wud-u (ONhb),"NF, OSL, SVL","wud-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brud,brøːd,brood,n,487-1438-WGT-2,2,broːd (OE),NF,broːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+()brvm,Root#-brøːm,broom,n{o},239-1440-FIF-1,1,broːm (OE),NF,broːm // 3 - <v> - [øː] (N) - NF - [oː] (N) // 
+flude,fløːd-e,flood,n,290-1459-AGS-1,1,floːd (ONhb),NF,floːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+flude,fløːd-e,flood,aj,9502-1469-XAP-1,1,floːd (ONhb),NF,floːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+fode,føːd-e,food,n,160-1360-PTH-1,1,foːd-ɑ (OE),NF,foːd-ɑ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+gws,gøːs,goose,n,487-1438-WGT-1,1,goːs (OE),NF,goːs // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+hude,høːd-e,hood,n,"325-1395-AGS-1, 1656-1446-ABD-1",2,hoːd (OE),NF,hoːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+moir,møːr,moor,n,1405-1477-AGS-3,3,moːr (OE),NF,moːr // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+more,møːr-e(abbrev),moor,n,330-1464-AGS-1,1,moːr (OE),NF,moːr // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mur,møːr,moor,n,"765-1475-PBL-1, 176-1446-ABD-1",2,moːr (OE),NF,moːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+mor(e),møːr-e(abbrev),moor,n,330-1464-AGS-1,1,moːr (OE),NF,moːr // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mur(e),møːr-e(abbrev),moor,n,179-1400-ABD-1,1,moːr (OE),NF,moːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+muyr,møːr,moor,n,339-1493-AGS-2,2,moːr (OE),NF,moːr // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+mwr~,møːr-horizStroke,moor,n,340-1458-AGS-1,1,moːr (OE),NF,moːr // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+mwyr,møːr,moor,n,1405-1477-AGS-1,1,moːr (OE),NF,moːr // 2 - <wy> - [øː] (N) - NF - [oː] (N) // 
+moir(),møːr-#Root,moor,aj,1405-1477-AGS-2,2,moːr (OE),NF,moːr // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+()more,Root#-møːr-e,moor,n{o},206-1425-FIF-5,5,moːr (OE),NF,moːr // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+more,møːr-e(abbrev),moor,n{o},"330-1464-AGS-4, 204-1425-FIF-1",5,moːr (OE),NF,moːr // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mur,møːr,moor,n{o},203-1425-FIF-2,2,moːr (OE),NF,moːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+mure,møːr-e(abbrev),moor,n{o},"759-1501-DNB-1, 203-1425-FIF-3",4,moːr (OE),NF,moːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+mwre,møːr-e,moor,n{o},760-1501-DNB-1,1,moːr (OE),NF,moːr // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+mwr(e),møːr-e(abbrev),moor,n{o},320-0-AGS-1,1,moːr (OE),NF,moːr // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+moris,møːr-#infl,moor,npl,835-1400-FIF-1,1,moːr (OE),NF,moːr // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+morys,møːr-#infl,moor,npl,238-1440-FIF-1,1,moːr (OE),NF,moːr // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+muris,møːr-#infl,moor,npl,460-1414-DMF-1,1,moːr (OE),NF,moːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+none,nøːn-e,noon,n,"354-1465-DNB-1, 64-1385-XDI-1, 1674-1447-ABD-1, 1679-1448-ABD-1, 1685-1449-ABD-1, 1760-1458-ABD-1, 1081-1448-AYR-1, 295-1460-AGS-1, 9503-1469-XAP-1",9,noːn (ONhb),NF,noːn // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+none~,nøːn-e,noon,n,"869-1470-XLC-1, 1122-1454-AYR-1",2,noːn (ONhb),NF,noːn // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+non~,nøːn-horizStroke,noon,n,"915-1487-PBL-1, 916-1487-PBL-1, 903-1484-PBL-1, 904-1484-PBL-1, 905-1484-PBL-1, 918-1488-PBL-1, 907-1484-PBL-1, 925-1490-PBL-1, 927-1490-PBL-1, 929-1491-PBL-1, 930-1491-PBL-1, 931-1491-PBL-1, 932-1492-PBL-1, 913-1485-PBL-1, 934-1492-PBL-1, 936-1493-PBL-1, 947-1496-PBL-1, 914-1487-PBL-1",18,noːn (ONhb),NF,noːn // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+novn,nøːn,noon,n,1586-1486-PBL-1,1,noːn (ONhb),NF,noːn // 2 - <ov> - [øː] (N) - NF - [oː] (N) // 
+nown~,nøːn-horizStroke,noon,n,"1857-1494-FIF-1, 1325-1479-FIF-1",2,noːn (ONhb),NF,noːn // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+noyn~,nøːn-horizStroke,noon,n,707-1494-LNK-1,1,noːn (ONhb),NF,noːn // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+nvne,nøːn-e,noon,n,473-1439-DMF-1,1,noːn (ONhb),NF,noːn // 2 - <v> - [øː] (N) - NF - [oː] (N) // 
+nvne~,nøːn-e,noon,n,338-1492-AGS-1,1,noːn (ONhb),NF,noːn // 2 - <v> - [øː] (N) - NF - [oː] (N) // 
+nwyne,nøːn-e,noon,n,1417-1450-AGS-1,1,noːn (ONhb),NF,noːn // 2 - <wy> - [øː] (N) - NF - [oː] (N) // 
+nwyn,nøːn,noon,n,1205-1460-FIF-1,1,noːn (ONhb),NF,noːn // 2 - <wy> - [øː] (N) - NF - [oː] (N) // 
+pwll~,pøːl-horizStroke,pool,n{o},342-1458-AGS-1,1,poːl-e (ONhb),NF,poːl-e // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+pwll~e,pøːl-horizStroke+e,pool,n{o},342-1458-AGS-1,1,poːl-e (ONhb),NF,poːl-e // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+dum~,døːm-horizStroke,doom,n,1289-1468-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+duvm~,døːm-horizStroke,doom,n,1295-1468-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <uv> - [øː] (N) - NF - [oː] (N) // 
+duym~,døːm-horizStroke,doom,n,"1253-1466-FIF-2, 1254-1466-FIF-1, 1277-1468-FIF-1",4,doːm (ONhb),NF,doːm // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+futt(is),føːt-+abbrev/#infl,foot,npl,"920-1488-PBL-2, 908-1484-PBL-3, 944-1495-PBL-2, 947-1496-PBL-3, 1583-1486-PBL-1",11,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+duym,døːm,doom,n,"1253-1466-FIF-1, 1255-1466-FIF-1, 1274-1467-FIF-2, 1275-1467-FIF-1, 1278-1468-FIF-2, 1279-1468-FIF-2",9,doːm (ONhb),NF,doːm // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+dwm,døːm,doom,n,1284-1468-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+"dwme""",døːm-e,doom,n,1840-1494-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+dwm~,døːm-horizStroke,doom,n,"1286-1468-FIF-3, 1290-1468-FIF-1, 1292-1468-FIF-3, 1295-1468-FIF-2",9,doːm (ONhb),NF,doːm // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+dym~,døːm-horizStroke,doom,n,"1275-1467-FIF-1, 1314-1469-FIF-1, 1317-1469-FIF-2",4,doːm (ONhb),"NF, PSE","doːm // 2 - <y> - [øː] (N) - NF,PSE - [oː] (N) // "
+dyom~,døːm-horizStroke,doom,n,1317-1469-FIF-1,1,doːm (ONhb),"GM, NF","doːm // 2 - <yo> - [øː] (N) - NF,GM - [oː] (N) // "
+dyvm~,døːm-horizStroke,doom,n,1313-1469-FIF-1,1,doːm (ONhb),"GM, NF","doːm // 2 - <yv> - [øː] (N) - NF,GM - [oː] (N) // "
+dywm~,døːm-horizStroke,doom,n,1317-1469-FIF-1,1,doːm (ONhb),"GM, NF","doːm // 2 - <yw> - [øː] (N) - NF,GM - [oː] (N) // "
+roid,røːd,rood,n,1233-1463-FIF-1,1,roːd-e (ONhb),NF,roːd-e // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+rud,røːd,rood,n,"1823-1489-FIF-1, 782-1486-MLO-1, 1258-1467-FIF-1, 1266-1480-FIF-1",4,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rude,røːd-e,rood,aj,"1120-1453-AYR-1, 1133-1457-AYR-1",2,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+roude,røːd-e,rood,npl,490-1490-ROS-7,7,roːd-e (ONhb),NF,roːd-e // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+rud,røːd,rood,npl,"782-1486-MLO-2, 834-1495-MLO-1",3,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rudd(is),røːd-+abbrev/#infl,rood,npl,"210-1437-FIF-1, 1298-1468-FIF-1, 1302-1469-FIF-1",3,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+ruf,røːf,roof,n,789-1489-MLO-1,1,hroːf-um (ONhb),NF,hroːf-um // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+ruth,røːt,root,n,165-1420-ROX-1,1,roːt (ON),NF,roːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rut(is),røːt-+abbrev/#infl,root,npl,867-1470-ELO-1,1,roːt (OE),NF,roːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+scule,skøːl-e,school,n,368-1450-PTH-1,1,skoːl (OE),NF,skoːl // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+skule,skøːl-e,school,n,1065-1444-AYR-1,1,skoːl (OE),NF,skoːl // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+souner,søːn-#infl,soon,aj-cpv,90-1442-BWK-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+son(er),søːn-+abbrev/#infl,soon,av-cpv,9511-1481-XAP-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+son,søːn,soon,av,205-1435-FIF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+sone,søːn-e,soon,av,"131-1406-DNB-2, 63-1386-XDI-2, 1782-1460-ABD-1",5,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+sone~,søːn-e,soon,av,957-1449-PTH-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+son~,søːn-horizStroke,soon,av,"165-1420-ROX-1, 205-1435-FIF-2, 116-1483-PTH-1",4,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+sown~,søːn-horizStroke,soon,av,964-1498-FIF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+spone,spøːn-e,spoon,n,1656-1446-ABD-1,1,spoːn (Ang),NF,spoːn // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+sponis,spøːn-#infl,spoon,npl,"1626-1443-ABD-1, 1015-1433-AYR-1",2,spoːn (Ang),NF,spoːn // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+spunys,spøːn-#infl,spoon,npl,1644-1445-ABD-2,2,spoːn (Ang),NF,spoːn // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+spune~,spøːn-e,spoon,npl,1087-1449-AYR-1,1,spoːn (Ang),NF,spoːn // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+stul(is),støːl-+abbrev/#infl,stool,npl,789-1489-MLO-1,1,stoːl (ONhb),NF,stoːl // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+to,tøː,too,av,"64-1385-XDI-1, 1702-1451-ABD-1",2,toː (ONhb),NF,toː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+sonar(e),søːn-#infl,soon,av-cpv,871-1474-MLO-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+son~ar(e),søːn-horizStroke/#infl,soon,aj-cpv,80-1443-BWK-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+rud,røːd,rood,aj,"904-1484-PBL-1, 910-1484-PBL-1, 774-1493-STG-1, 453-1491-STG-1, 452-1493-STG-1, 1504-1456-PBL-1, 1527-1457-PBL-2, 1582-1484-PBL-1",9,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+"dom""",døːm-backStroke,doom,n,1302-1469-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dou(m),døːm,doom,n,1238-1463-FIF-1,1,doːm (ONhb),NF,doːm // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+duy(m),døːm,doom,n,1279-1468-FIF-2,2,doːm (ONhb),NF,doːm // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+buk(is),bøːk-+abbrev/#infl,book,npl,9503-1469-XAP-1,1,boːk (OE),NF,boːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+goodeȝ,gøːd-e/#infl,good,npl,8001-1443-DURH-2,2,goːd (ONhb),NF,goːd // 2 - <oo> - [øː] (N) - NF - [oː] (N) // 
+godes,gøːd-#infl,good,npl,123-1398-XDI-1,1,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+gudes,gøːd-#infl,good,npl,"476-1381-XLC-2, 64-1385-XDI-1, 63-1386-XDI-2, 123-1398-XDI-1, 1717-1453-ABD-1, 1718-1453-ABD-1, 1749-1457-ABD-1",9,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudeȝ,gøːd-e/#infl,good,npl,"840-1399-ROX-1, 1618-1442-ABD-1, 1656-1446-ABD-2, 1693-1450-ABD-1, 1704-1451-ABD-1, 1717-1453-ABD-3, 1749-1457-ABD-1",10,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudis,gøːd-#infl,good,npl,"740-1494-XST-1, 128-1447-AGS-1, 496-1493-MLO-1, 54-1487-STG-1, 700-1398-MRY-1, 1424-1446-AGS-1, 733-1478-ELO-1, 161-1455-PTH-1, 352-1490-AGS-1, 329-1456-AGS-1, 334-1470-AGS-2, 344-1472-AGS-1, 346-1478-AGS-1, 100-1469-PTH-2, 110-1485-XLC-1, 125-1398-XDI-3, 9502-1469-XAP-5, 9519-1482-XAP-1, 9521-1482-XAP-7",33,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudȝ,gøːd-#infl,good,npl,"747-1476-MRY-1, 1064-1444-AYR-1, 1067-1444-AYR-1, 1071-1446-AYR-1, 1072-1446-AYR-7, 1075-1447-AYR-1, 1076-1448-AYR-1, 1093-1450-AYR-3, 1102-1451-AYR-1, 1104-1452-AYR-2, 1106-1452-AYR-3, 1116-1453-AYR-9, 1117-1453-AYR-1",32,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+guydes,gøːd-#infl,good,npl,63-1386-XDI-1,1,goːd (ONhb),NF,goːd // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+guidis,gøːd-#infl,good,npl,745-1490-NRN-1,1,goːd (ONhb),NF,goːd // 2 - <ui> - [øː] (N) - NF - [oː] (N) // 
+gudß,gøːd-#infl,good,npl,1229-1463-FIF-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+godbroy(er),gøːd-±Root,good,n,744-1488-NRN-1,1,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+gudbrothir(e),gøːd-±Root,good,n,1734-1455-ABD-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudfad(er),gøːd-±Root,good,n,"1278-1468-FIF-1, 1561-1477-PBL-1",2,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudefadir,gøːd-e/±Root,good,n,953-1454-FIF-3,3,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+godesist(er),gøːd-e/±Root,good,n,744-1488-NRN-1,1,goːd (ONhb),NF,goːd // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+gudelyness,gøːd-e/#deriv#deriv,good,n,194-1405-PTH-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudemen,gøːd-e/±Root,good,npl,1641-1445-ABD-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudso(n)nis,gøːd-±Root,good,npl,1561-1477-PBL-3,3,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudwil,gøːd-±Root,good,n,193-1399-STG-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudewil,gøːd-e/±Root,good,n,194-1405-PTH-2,2,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudewill,gøːd-e/±Root,good,n,81-1442-BWK-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gram(er)skule,Root±-skøːl-e,school,n,1103-1451-AYR-1,1,skoːl (OE),NF,skoːl // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+sangskule,Root±-skøːl-e,school,n,1103-1451-AYR-2,2,skoːl (OE),NF,skoːl // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+aleson~,Root±-søːn-horizStroke,soon,av,709-1492-RNF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alsson~,Root±-søːn-horizStroke,soon,av,770-1438-RNF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alssone,Root±-søːn-e,soon,av,489-1442-STH-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+howsone,Root#-søːn-e,soon,av,142-1459-STG-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+howsone,Root±-søːn-e,soon,av,962-1461-PTH-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+howson~,Root±-søːn-horizStroke,soon,av,775-1497-RNF-3,3,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+howsone~,Root±-søːn-e,soon,av,"759-1501-DNB-1, 857-1453-MLO-1",2,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+howswyne~,Root±-søːn-e,soon,av,482-1500-AYR-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <wy> - [øː] (N) - NF - [oː] (N) // 
+quhovsone,Root±-søːn-e,soon,av,196-1477-MLO-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+suthfastneß,søːθ-±deriv#deriv,sooth,n,324-1464-AGS-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+dome,døːm-e,doom,n,"740-1494-XST-6, 475-1465-WLO-2, 1856-1495-FIF-1, 365-1436-ABD-2, 91-1385-PTH-3, 1711-1453-ABD-1, 1743-1456-ABD-1, 1752-1457-ABD-1, 1786-1461-ABD-2, 1005-1431-AYR-1, 1058-1441-AYR-2, 9523-1484-XAP-3, 9524-1484-XAP-3, 9525-1484-XAP-3",31,doːm (ONhb),NF,doːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dome~,døːm-e,doom,n,"1853-1495-FIF-1, 1405-1477-AGS-2, 1405-1477-AGS-2, 1696-1450-ABD-1, 1747-1457-ABD-1, 1032-1435-AYR-1, 1034-1435-AYR-1, 1044-1437-AYR-1, 1045-1437-AYR-1, 1046-1437-AYR-2, 1068-1445-AYR-1, 1072-1446-AYR-1, 1074-1447-AYR-1, 1075-1447-AYR-2, 1081-1448-AYR-1, 1084-1449-AYR-1, 1085-1449-AYR-1, 1091-1450-AYR-1, 1091-1450-AYR-1, 1104-1452-AYR-1, 1109-1453-AYR-1, 1117-1453-AYR-1, 1125-1455-AYR-1, 1133-1457-AYR-1",31,doːm (ONhb),NF,doːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+rudis,røːd-#infl,rood,npl,"946-1496-PBL-3, 410-1500-ABD-1, 432-1432-STG-1",5,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rude,røːd-e,rood,n,"147-1431-ROX-1, 1050-1438-AYR-1, 1053-1439-AYR-1, 1081-1448-AYR-1, 1087-1449-AYR-1, 1112-1453-AYR-2, 1111-1453-AYR-2, 1114-1453-AYR-1, 1133-1457-AYR-1, 1296-1463-FIF-1, 1293-1463-FIF-1, 1267-1479-FIF-1, 1266-1480-FIF-3, 1271-1480-FIF-1",18,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rud(is),røːd-+abbrev/#infl,rood,npl,"250-1437-FIF-1, 1050-1438-AYR-6, 1060-1441-AYR-2, 1203-1459-FIF-1, 1205-1460-FIF-1, 1208-1460-FIF-3, 1229-1463-FIF-1, 1274-1467-FIF-1, 1280-1468-FIF-1, 1300-1469-FIF-1, 1307-1469-FIF-1, 1316-1469-FIF-1, 1319-1469-FIF-1, 1251-1471-FIF-1, 1266-1480-FIF-1, 1561-1477-PBL-1, 3011-1470-PBL-1",25,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rude,røːd-e,rood,npl,"78-1430-BWK-1, 1050-1438-AYR-3, 1051-1438-AYR-1, 1053-1439-AYR-1, 1063-1443-AYR-1, 1102-1451-AYR-1, 1113-1453-AYR-2, 308-1468-AGS-1",11,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tok,tøːk,take,vpt,66-1390-BWK-1,1,toːk (ON),NF,toːk // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+toke,tøːk-e,take,vpt,80-1443-BWK-1,1,toːk (ON),NF,toːk // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+towk,tøːk,take,vpt,1233-1463-FIF-1,1,toːk (ON),NF,toːk // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+tuik,tøːk,take,vpt,1424-1446-AGS-1,1,toːk (ON),NF,toːk // 2 - <ui> - [øː] (N) - NF - [oː] (N) // 
+tuk,tøːk,take,vpt,"90-1442-BWK-1, 1839-1494-FIF-1, 1840-1494-FIF-3, 1848-1495-FIF-1, 781-1486-MLO-2, 787-1488-MLO-1, 805-1491-MLO-2, 903-1484-PBL-1, 906-1484-PBL-1, 929-1491-PBL-1, 937-1493-PBL-1, 947-1496-PBL-1, 444-1433-BWK-1, 703-1455-XLC-1, 321-1497-AGS-1, 341-1459-AGS-1, 204-1425-FIF-1, 1621-1443-ABD-1, 1736-1456-ABD-1, 1755-1457-ABD-1, 1759-1457-ABD-1, 1765-1459-ABD-1, 1037-1436-AYR-1, 1044-1437-AYR-1, 1075-1447-AYR-1, 1081-1448-AYR-3, 1110-1453-AYR-1, 1213-1461-FIF-1, 1229-1463-FIF-1, 1227-1467-FIF-1, 1303-1469-FIF-1, 1306-1469-FIF-1, 1266-1480-FIF-3, 1540-1470-PBL-1, 1543-1470-PBL-3, 1549-1471-PBL-1, 1551-1471-PBL-2, 1555-1471-PBL-1, 1564-1477-PBL-1, 1565-1477-PBL-1, 1572-1477-PBL-1, 1583-1486-PBL-1, 9510-1471-XAP-1, 1234-1463-FIF-2",56,toːk (ON),NF,toːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tuke,tøːk-e,take,vpt,"85-1442-BWK-1, 496-1493-MLO-1, 145-1419-ROX-2, 146-1428-ELO-2, 72-1405-MLO-1, 1614-1440-ABD-1, 1783-1461-ABD-1, 9511-1481-XAP-2, 9512-1481-XAP-1",12,toːk (ON),NF,toːk // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+twke,tøːk-e,take,vpt,80-1443-BWK-1,1,toːk (ON),NF,toːk // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+twk,tøːk,take,vpt,"1630-1444-ABD-1, 1525-1457-PBL-1",2,toːk (ON),NF,toːk // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+wont,wøːnt,wont,aj,"104-1388-ABD-1, 1813-1489-FIF-1, 1827-1488-FIF-1, 819-1493-MLO-1, 870-1471-ELO-2, 1422-1417-AGS-1, 1402-1477-AGS-1, 1419-1417-AGS-1, 136-1461-WLO-1, 160-1360-PTH-1, 182-1417-XLC-1, 181-1448-XLC-1, 339-1493-AGS-1, 225-1437-FIF-1, 237-1440-FIF-1, 238-1440-FIF-2, 243-1441-FIF-1, 1713-1453-ABD-1, 1060-1441-AYR-1, 304-1462-AGS-1, 89-1443-FIF-1, 9501-1469-XAP-1, 9527-1487-XAP-1, 9528-1487-XAP-1",26,wunod (OE),"NF, OSL","wunod // 2 - <o> - [øː] (N) - OSL,NF - [u] (N) // "
+wount,wøːnt,wont,aj,"839-1490-ROX-1, 257-1490-FIF-1",2,wunod (OE),"NF, OSL","wunod // 2 - <ou> - [øː] (N) - OSL,NF - [u] (N) // "
+wont,wøːnt,wont,n,"870-1471-ELO-1, 229-1437-FIF-1, 230-1437-FIF-1, 231-1438-FIF-1",4,wunod (OE),"NF, OSL","wunod // 2 - <o> - [øː] (N) - OSL,NF - [u] (N) // "
+wont~,wøːnt-horizStroke,wont,n,1528-1470-PBL-1,1,wunod (OE),"NF, OSL","wunod // 2 - <o> - [øː] (N) - OSL,NF - [u] (N) // "
+almose,aʊlmøːs-e,alms,n,145-1419-ROX-2,2,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <o> - [øː] (V) - NF - [oː] (V) // 
+almous,aʊlmøːs,alms,n,"445-1458-BWK-1, 439-1461-BWK-1, 193-1399-STG-3",5,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <ou> - [øː] (V) - NF - [oː] (V) // 
+almouse,aʊlmøːs-e,alms,n,"171-1399-MLO-1, 432-1432-STG-1",2,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <ou> - [øː] (V) - NF - [oː] (V) // 
+almouß,aʊlmøːs,alms,n,"867-1470-ELO-2, 1106-1452-AYR-1",3,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <ou> - [øː] (V) - NF - [oː] (V) // 
+almowys,almøː[]s,alms,n,1104-1452-AYR-1,1,ɑelmoːɪs-ene (MD),NF,ɑelmoːɪs-ene // 4 - <ow> - [øː] (V) - NF - [oː] (V) // 
+almuß,aʊlmøːs,alms,n,1407-1429-AGS-1,1,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <u> - [øː] (V) - NF - [oː] (V) // 
+almus,aʊlmøːs,alms,aj,1807-1488-FIF-1,1,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <u> - [øː] (V) - NF - [oː] (V) // 
+glow,gløːv,glove,n,1006-1432-AYR-1,1,gloːf (OE),NF,gloːf // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+stowke,støːk-e,stook,n,820-1493-MLO-1,1,stuk (MD),NF,stuk // 3 - <ow> - [øː] (N) - NF - [u] (N) // 
+stovk(is),støːk-+abbrev/#infl,stook,npl,820-1493-MLO-1,1,stuk (MD),,stuk // 3 - <ov> - [øː] (N) -  - [u] (N) // 
+guddis,gøːd-#infl,good,npl,1235-1463-FIF-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsuch~,deriv±-søːθ-horizStroke,sooth,av,349-1486-AGS-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsuth,deriv±-søːθ,sooth,av,"1557-1477-PBL-1, 1645-1445-ABD-1",2,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsuthe,deriv±-søːθ-e,sooth,av,711-1483-ABD-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+pluchlande,pløːç-#Root,plough,n,"168-1392-STG-3, 169-1392-STG-1",4,ploːx (OE),NF,ploːx // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+plwthe,pløːç-e,plough,n,341-1459-AGS-1,1,ploːx (OE),NF,ploːx // 3 - <w> - [øː] (N) - NF - [oː] (N) // 
+pluth,pløːç,plough,n,1300-1469-FIF-1,1,ploːx (OE),NF,ploːx // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+plvis,pløː-#infl,plough,npl,148-1416-SLK-1,1,ploːx (OE),NF,ploːx // 3 - <v> - [øː] (N) - NF - [oː] (N) // 
+plwis,pløː-#infl,plough,npl,148-1416-SLK-2,2,ploːx (OE),NF,ploːx // 3 - <w> - [øː] (N) - NF - [oː] (N) // 
+socht,søːxt,seek,vpp,"1403-1477-AGS-1, 1404-1477-AGS-1, 9502-1469-XAP-1",3,soːxt-e (ONhb),NF,soːxt-e // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+chosin,ʧøːs-#infl,choose,venpp,"746-1482-MRY-2, 77-1434-BWK-1, 804-1491-MLO-1, 938-1493-PBL-1, 443-1433-BWK-1, 868-1470-XLC-1, 869-1470-XLC-1, 726-1472-KCD-1, 754-1498-XLC-1, 1603-1434-ABD-1, 1639-1445-ABD-2, 1647-1445-ABD-1, 1653-1446-ABD-1, 1660-1447-ABD-1, 1674-1447-ABD-1, 1677-1448-ABD-1, 1685-1449-ABD-1, 1689-1449-ABD-1, 1693-1450-ABD-1, 1664-1452-ABD-1, 1665-1452-ABD-1, 1706-1452-ABD-1, 1703-1451-ABD-1, 1716-1453-ABD-1, 1730-1455-ABD-1, 1749-1457-ABD-1, 1778-1460-ABD-1, 1792-1461-ABD-1, 1038-1436-AYR-1, 9512-1481-XAP-2, 9521-1482-XAP-1",34,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosine,ʧøːs-#infl,choose,venpp,"23-1466-ABD-1, 1610-1437-ABD-1, 1712-1453-ABD-1",3,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosing,ʧøːs-#infl,choose,venpp,9501-1469-XAP-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+"chosing""",ʧøːs-#infl,choose,venpp,746-1482-MRY-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosi(n),ʧøːs-#infl,choose,venpp,"746-1482-MRY-2, 830-1495-MLO-1, 9526-1487-XAP-2",5,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosne,ʧøːs-#infl,choose,venpp,727-1488-AGS-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosyn,ʧøːs-#infl,choose,venpp,"5-1480-BWK-1, 960-1455-XST-1, 963-1462-PTH-2, 149-1425-BWK-1, 176-1446-ABD-1, 753-1498-MLO-1, 453-1491-STG-3, 462-1428-XLC-1, 1605-1434-ABD-1, 1638-1445-ABD-1, 1719-1454-ABD-1",14,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosyne,ʧøːs-#infl,choose,venpp,"704-1486-FIF-1, 1793-1461-ABD-1",2,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+"chosyne""",ʧøːs-#infl,choose,venpp,"803-1490-MLO-1, 833-1495-MLO-1, 829-1495-MLO-1, 338-1492-AGS-1",4,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosyne~,ʧøːs-#infl,choose,venpp,1322-1479-FIF-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosyng,ʧøːs-#infl,choose,venpp,707-1494-LNK-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosynt,ʧøːs-#infl,choose,venpp,1705-1451-ABD-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosyn~,ʧøːs-#infl,choose,venpp,"709-1492-RNF-1, 1638-1445-ABD-1, 298-1461-AGS-1",3,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosþne,ʧøːs-#infl,choose,venpp,78-1430-BWK-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chossyn,ʧøːs-#infl,choose,venpp,1219-1461-FIF-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chossyng,ʧøːs-#infl,choose,venpp,1526-1457-PBL-2,2,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+"chossyng""",ʧøːs-#infl,choose,venpp,"1223-1468-FIF-1, 1544-1470-PBL-1",2,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chousyng,ʧøːs-#infl,choose,venpp,1732-1455-ABD-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chousi(n),ʧøːs-#infl,choose,venpp,746-1482-MRY-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chousing,ʧøːs-#infl,choose,venpp,1758-1457-ABD-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+schosyne,ʃøːs-#infl,choose,venpp,712-1499-ABD-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+josyn,ʧøːs-#infl,choose,venpp,"134-1460-WLO-2, 1016-1433-AYR-1",3,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosin,ʧøːs-#deriv,choose,aj,723-1495-MLO-1,1,kor-en (ONhb),"NF, OSL","kor-en // 2 - <o> - [øː] (N) - OSL,NF - [o] (N) // "
+"chosyng""",ʧøːs-#infl,choose,venpp,1324-1479-FIF-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosing,ʧøːs-#infl,choose,venpp,837-1473-BWK-1,1,ʧeːos-e (ONhb),"DAS, MONO, NF","ʧeːos-e // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+chosing,ʧøːs-#infl,choose,aj,1725-1455-ABD-1,1,kor-en (ONhb),"NF, OSL","kor-en // 2 - <o> - [øː] (N) - OSL,NF - [o] (N) // "
+horßscho,Root±-ʃøː,shoe,n,177-1400-ABD-1,1,ʃoː-es (ONhb),NF,ʃoː-es // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+schod,ʃøː-#infl,shoe,vpp,9528-1487-XAP-1,1,ʃoː-es (ONhb),NF,ʃoː-es // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+schone,ʃøː-#infl,shoe,npl,9528-1487-XAP-1,1,ʃoː-es (ONhb),NF,ʃoː-es // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+vnschod,deriv#-ʃøː-#deriv,shoe,aj,9528-1487-XAP-1,1,ʃoː-es (ONhb),NF,ʃoː-es // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+chot,ʃøːt,shoot,vpp,64-1385-XDI-1,1,unθurx-ʃeːot-endliʧre (Ang),"DAS, MONO, NF","unθurx-ʃeːot-endliʧre // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+schot,ʃøːt,shoot,v,"254-1467-FIF-1, 9510-1471-XAP-1",2,unθurx-ʃeːot-enliʧre (Ang),"DAS, MONO, NF","unθurx-ʃeːot-enliʧre // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+schute,ʃøːt-e,shoot,v,"1664-1452-ABD-2, 1665-1452-ABD-1",3,unθurx-ʃeːot-enliʧre (Ang),"DAS, MONO, NF","unθurx-ʃeːot-enliʧre // 2 - <u> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+both,bøːθ,booth,n,"1117-1453-AYR-1, 1506-1456-PBL-1",2,boːθ (ON),NF,boːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+boith~,bøːθ-horizStroke,booth,n,938-1493-PBL-2,2,boːθ (ON),NF,boːθ // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+bothis,bøːθ-#infl,booth,npl,1129-1456-AYR-1,1,boːθ (ON),NF,boːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+buthis,bøːθ-#infl,booth,npl,1104-1452-AYR-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+lwkynbothys,Root±-bøːθ-#infl,booth,npl{o},1504-1456-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+roth,røːθ,roth,n,45-1490-ORK-1,1,roːθ (ON),NF,roːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+forboith~,deriv±-bøːθ-horizStroke,booth,n,940-1493-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+forboth,deriv±-bøːθ,booth,n,1506-1456-PBL-2,2,boːθ (ON),NF,boːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+broik,brøːk,brouk,v,740-1494-XST-2,2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <oi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+broike,brøːk-e,brouk,v,9512-1481-XAP-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <oi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+broiking,brøːk-#deriv,brouk,n,9528-1487-XAP-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <oi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+ȝoile,jøːl-e,yule,n,824-1494-MLO-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <oi> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝoill,jøːl,yule,n,"802-1490-MLO-1, 814-1492-MLO-1",2,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <oi> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝoill,jøːl,yule,aj,825-1494-MLO-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <oi> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+goide,gøːd-e,god,n,1298-1468-FIF-1,1,god (ONhb),LA,god // 2 - <oi> - [øː] (N) - LA - [o] (N) // 
+goode,gøːd-e,god,n,205-1435-FIF-1,1,god (ONhb),LA,god // 2 - <oo> - [øː] (N) - LA - [o] (N) // 
+ȝoull~,jøːl-horizStroke,yule,n,1846-1495-FIF-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝule,jøːl-e,yule,n,"388-1484-ABD-1, 388-1484-ABD-1, 467-1486-XLC-1",4,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <u> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝol,jøːl,yule,n,1547-1471-PBL-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝouill,jøːl,yule,n,1585-1486-PBL-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <oui> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝoull,jøːl,yule,n,1709-1452-ABD-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝowyll,jøːl,yule,n,1318-1469-FIF-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <owy> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝuill,jøːl,yule,n,1405-1477-AGS-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <ui> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝuil,jøːl,yule,n,1405-1477-AGS-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <ui> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝull,jøːl,yule,n,1814-1488-FIF-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <u> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝoull,jøːl,yule,aj,1849-1495-FIF-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝole,jøːl-e,yule,n,"802-1490-MLO-1, 803-1490-MLO-2, 1545-1470-PBL-1",4,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+ȝwle,jøːl-e,yule,n,"141-1448-WLO-1, 1093-1450-AYR-2",3,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <w> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+yhole,jøːl-e,yule,n,"126-1397-XDI-1, 125-1398-XDI-3, 123-1398-XDI-1",5,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+yhoul,jøːl,yule,n,1759-1457-ABD-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <ou> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+yhoyll~,jøːl-horizStroke,yule,n,1646-1445-ABD-1,1,jeːol (OE),"DAS, MONO, NF","jeːol // 2 - <oy> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+brothir,brøːðɪr,brother,n,"80-1443-BWK-2, 76-1442-BWK-2, 40-1426-AYR-1, 476-1381-XLC-2, 74-1408-STG-6, 147-1431-ROX-1, 136-1461-WLO-1, 202-1416-AGS-1, 45-1490-ORK-1, 227-1437-FIF-1",18,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+broder,brøːð/dər,brother,n,870-1471-ELO-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brodir,brøːð/dɪr,brother,n,"858-1454-MLO-1, 753-1498-MLO-1, 470-1494-XDI-1",3,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brodyr,brøːð/dɪr,brother,n,"778-1485-RNF-1, 870-1471-ELO-1, 415-1487-AYR-1, 405-1495-XLC-1, 106-1475-PTH-1",5,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brod(er),brøːð/d[][],brother,n,"745-1490-NRN-1, 480-1465-AYR-1, 405-1495-XLC-1, 750-1483-MLO-1, 186-1472-XLC-1, 109-1484-XLC-1, 286-1458-AGS-1",7,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brod(er)is,brøːð/d[][]-#infl,brother,nG,286-1458-AGS-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brother,brøːðər,brother,n,1527-1457-PBL-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brothir(e),brøːðɪr-e(abbrev),brother,n,"1680-1448-ABD-1, 1706-1452-ABD-1, 1743-1456-ABD-1, 3001-1456-ABD-1, 1745-1456-ABD-1, 3004-1458-ABD-1",6,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+broyir,brøːðɪr,brother,n,465-1485-DMF-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+broy(er),brøːð[][],brother,n,"61-1428-WLO-5, 124-1496-MLO-1, 929-1491-PBL-1, 446-1455-BWK-1, 764-1472-AYR-1, 867-1470-ELO-1, 1405-1477-AGS-1, 704-1486-FIF-1, 380-1466-XLC-2, 731-1481-ORK-2, 338-1492-AGS-1, 749-1483-MLO-1, 751-1483-MLO-1, 453-1491-STG-1, 99-1469-PTH-1, 100-1469-PTH-1, 260-1474-MLO-1, 465-1485-DMF-1, 467-1486-XLC-1, 44-1447-ORK-1, 1688-1449-ABD-1, 286-1458-AGS-1, 1525-1457-PBL-2, 1538-1470-PBL-1, 1540-1470-PBL-1, 1554-1471-PBL-1",33,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+broy(er)sonis,brøːð[][]-±Root,brother,nG,955-1444-PTH-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+broy(er)sone,brøːð[][]-±Root,brother,n,955-1444-PTH-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+broy(er)son~,brøːð[][]-±Root,brother,n,332-1464-AGS-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brothir(is),brøːðɪr-+abbrev/#infl,brother,nG,368-1450-PTH-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brothiryt,brøːðɪr-#deriv,brother,vpp,327-1428-AGS-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+brud(er),brøːð/d[][],brother,n,"773-1486-STG-2, 408-1497-PTH-1, 353-1490-AGS-1, 1253-1466-FIF-1",5,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruthir,brøːðɪr,brother,n,"1412-1450-AGS-1, 228-1437-FIF-1",2,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruthyr,brøːðɪr,brother,n,1694-1450-ABD-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruyir,brøːðɪr,brother,n,81-1442-BWK-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruy(er),brøːð[][],brother,n,"791-1489-MLO-3, 793-1489-MLO-1, 796-1489-MLO-1, 802-1490-MLO-1, 822-1494-MLO-5, 9521-1482-XAP-1, 9522-1484-XAP-1",13,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruy(er),brøːð[][],brother,nG,827-1495-MLO-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruth(er),brøːð[][],brother,n,227-1437-FIF-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruth(ur),brøːð[][],brother,n,341-1459-AGS-2,2,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruthirhede,brøːðɪr-#deriv,brother,n,345-1479-AGS-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruthirheid,brøːðɪr-#deriv,brother,n,329-1456-AGS-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+bruy(er)is,brøːð[][]-#infl,brother,nG,816-1493-MLO-1,1,broːðer (ONhb),NF,broːðer // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+godbroy(er),Root±-brøːð[][],brother,n,744-1488-NRN-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+gudbrothir(e),Root±-brøːðɪr-e(abbrev),brother,n,1734-1455-ABD-1,1,broːðer (ONhb),NF,broːðer // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+moder(is),møːdər-+abbrev/#infl,mother,nG,931-1491-PBL-1,1,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mod(er)r(is),møːd[]r-+abbrev/#infl,mother,nG,1548-1471-PBL-1,1,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mod(er)is,møːd[][]-#infl,mother,nG,"1846-1495-FIF-2, 1853-1495-FIF-1, 496-1493-MLO-2, 48-1450-PBL-1",6,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mod(er)s,møːd[][]-#infl,mother,nG,1251-1471-FIF-1,1,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+modir,møːdɪr,mother,nG,"783-1486-MLO-1, 738-1498-XLC-1, 479-1498-XLC-1",3,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+modir,møːdɪr,mother,aj,"203-1425-FIF-1, 206-1425-FIF-3",4,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+modir(e),møːdɪr-e(abbrev),mother,aj,206-1425-FIF-1,1,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mudir(e),møːdɪr-e(abbrev),mother,nG,477-1426-AYR-1,1,moːder (ONhb),NF,moːder // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+mudir,møːdɪr,mother,aj,203-1425-FIF-1,1,moːder (ONhb),NF,moːder // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+mudir,møːdɪr,mother,n,133-1406-PTH-2,2,moːder (ONhb),NF,moːder // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+modyr,møːdɪr,mother,n,99-1469-PTH-1,1,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+modyr,møːdɪr,mother,aj,203-1425-FIF-1,1,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mod(er),møːd[][],mother,aj,203-1425-FIF-2,2,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mod(er),møːd[][],mother,n,"4-1479-FIF-3, 36-1447-ELO-1, 1854-1495-FIF-1, 1856-1495-FIF-1, 496-1493-MLO-1, 441-1461-BWK-1, 365-1436-ABD-1, 175-1400-ABD-1, 434-1466-STG-1, 185-1396-WLO-1, 264-1498-FIF-3, 48-1450-PBL-1, 1652-1446-ABD-1, 1759-1457-ABD-1, 1074-1447-AYR-1, 1112-1453-AYR-1, 1264-1466-FIF-1, 1515-1457-PBL-1, 1539-1470-PBL-1",23,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+modir,møːdɪr,mother,n,"792-1489-MLO-2, 148-1416-SLK-1",3,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mothir,møːðɪr,mother,n,"1407-1429-AGS-1, 1421-1446-AGS-1",2,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+modre,møːdr-e,mother,n,1698-1451-ABD-1,1,moːder (ONhb),,moːder // 2 - <o> - [øː] (N) -  - [oː] (N) // 
+modr(e),møːdr-e(abbrev),mother,n,1712-1453-ABD-1,1,moːder (ONhb),,moːder // 2 - <o> - [øː] (N) -  - [oː] (N) // 
+mwd(er),møːd[][],mother,n,1280-1468-FIF-1,1,moːder (ONhb),NF,moːder // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+mod(er),møːd[][],mother,nG,"783-1486-MLO-1, 837-1473-BWK-1, 416-1487-XLC-1, 1783-1461-ABD-1",4,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+eldmodir(e),Root#-møːdɪr-e(abbrev),mother,n,67-1400-ELO-2,2,moːder (ONhb),NF,moːder // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+futbal,føːt-#Root,foot,n,9510-1471-XAP-1,1,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+owthir,øːðɪr,either,aj,125-1398-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+owthyre,øːðɪr-e,either,aj,149-1425-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+noynsankys,nøːn-#Root,noon,n,325-1395-AGS-1,1,noːn (ONhb),NF,noːn // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+the±toy(er),Root#-øːð[][],other,aj,"830-1495-MLO-1, 1405-1477-AGS-1, 328-1450-AGS-1, 335-1459-AGS-1, 345-1479-AGS-1, 753-1498-MLO-1, 464-1482-XLC-1, 1650-1446-ABD-1, 1652-1446-ABD-2, 1756-1457-ABD-1, 9519-1482-XAP-2, 9520-1482-XAP-1, 9528-1487-XAP-1",15,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+()y^e±toyir(e),Root#-øːðɪr-e(abbrev),other,aj,1272-1480-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+the±toyir,Root#-øːðɪr,other,aj,329-1456-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+the±tothir,Root#-øːðɪr,other,aj,"761-1477-XST-1, 125-1398-XDI-3",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+the±tother,Root#-øːðər,other,aj,63-1386-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+the±todir,Root#-øːð/dɪr,other,aj,355-1466-STG-1,1,oːðɪr (ONhb),NF,oːðɪr // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±todir,Root#-øːð/dɪr,other,aj,734-1493-LNK-1,1,oːðɪr (ONhb),NF,oːðɪr // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±todyr,Root#-øːð/dɪr,other,aj,265-1498-ROX-1,1,oːðɪr (ONhb),NF,oːðɪr // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tod(er),Root#-øːð/d[][],other,aj,"745-1490-NRN-2, 964-1498-FIF-1, 190-1433-ARG-1, 1330-1479-FIF-1",5,oːðer (ONhb),,oːðer // 1 - <o> - [øː] (N) -  - [oː] (N) // 
+ye±toy(er),Root#-øːð[][],other,aj,"744-1488-NRN-1, 746-1482-MRY-1, 84-1426-BWK-1, 474-1464-WLO-1, 1804-1478-FIF-1, 1831-1480-FIF-1, 1832-1489-FIF-1, 1814-1488-FIF-1, 1813-1489-FIF-1, 1857-1494-FIF-1, 1856-1495-FIF-1, 1827-1488-FIF-1, 496-1493-MLO-1, 497-1493-MLO-1, 717-1493-MLO-1, 495-1493-MLO-1, 723-1495-MLO-2, 780-1486-MLO-1, 789-1489-MLO-2, 790-1489-MLO-2, 791-1489-MLO-1, 792-1489-MLO-2, 793-1489-MLO-1, 794-1489-MLO-1, 795-1489-MLO-1, 796-1489-MLO-1, 797-1490-MLO-1, 788-1489-MLO-1, 798-1489-MLO-1, 803-1490-MLO-1, 807-1491-MLO-2, 808-1491-MLO-1, 799-1490-MLO-1, 810-1492-MLO-2, 814-1492-MLO-1, 817-1493-MLO-1, 819-1493-MLO-2, 820-1493-MLO-1, 809-1492-MLO-1, 821-1493-MLO-2, 822-1494-MLO-1, 828-1495-MLO-1, 829-1495-MLO-1, 829-1495-MLO-3, 830-1495-MLO-1, 831-1495-MLO-1, 832-1495-MLO-1, 937-1493-PBL-1, 938-1493-PBL-2, 168-1392-STG-1, 120-1392-DNB-1, 111-1405-DNB-1, 770-1438-RNF-1, 763-1471-STG-1, 767-1473-XLC-2, 772-1478-AYR-1, 710-1490-LNK-1, 707-1494-LNK-1, 951-1427-PTH-1, 957-1449-PTH-1, 861-1464-PBL-1, 866-1469-XST-1, 867-1470-ELO-1, 869-1470-XLC-1, 871-1474-MLO-1, 856-1449-XLC-1, 738-1498-XLC-1, 714-1408-BNF-1, 1423-1477-AGS-1, 1405-1477-AGS-1, 145-1419-ROX-2, 147-1431-ROX-1, 726-1472-KCD-1, 704-1486-FIF-1, 415-1487-AYR-1, 391-1485-FIF-2, 401-1490-LNK-1, 373-1457-PTH-1, 378-1461-ABD-1, 139-1437-MLO-1, 266-1497-FIF-1, 176-1446-ABD-1, 252-1457-FIF-1, 325-1395-AGS-1, 327-1428-AGS-2, 339-1493-AGS-1, 165-1420-ROX-1, 453-1491-STG-1, 452-1493-STG-2, 193-1399-STG-1, 194-1405-PTH-1, 354-1465-DNB-3, 196-1477-MLO-1, 207-1432-FIF-1, 208-1437-FIF-1, 209-1437-FIF-1, 186-1472-XLC-1, 99-1469-PTH-1, 100-1469-PTH-1, 119-1493-PTH-1, 465-1485-DMF-1, 470-1494-XDI-1, 72-1405-MLO-1, 63-1386-XDI-2, 48-1450-PBL-1, 91-1385-PTH-1, 220-1435-FIF-1, 231-1438-FIF-1, 236-1440-FIF-1, 1627-1444-ABD-1, 1634-1444-ABD-1, 1642-1445-ABD-1, 1649-1446-ABD-3, 3003-1457-ABD-1, 1053-1439-AYR-1, 1060-1441-AYR-1, 1085-1449-AYR-1, 1102-1451-AYR-1, 1117-1453-AYR-1, 1125-1455-AYR-1, 294-1460-AGS-1, 300-1462-AGS-1, 1325-1479-FIF-1, 1582-1484-PBL-1, 1586-1486-PBL-1, 9512-1481-XAP-1, 9519-1482-XAP-1, 479-1498-XLC-1",149,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±to±y(er),Root#-øːð[][],other,aj,866-1469-XST-1,1,oːðer (ONhb),NF,oːðer // 1 - <o±> - [øː] (N) - NF - [oː] (N) // 
+ye±toy(er)(),Root#-øːð[][]-#Root,other,aj,254-1467-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tuy(er),Root#-øːð[][],other,aj,"1403-1477-AGS-1, 1404-1477-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+y^e±thoy(er),Root#-øːð[][],other,aj,149-1425-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^e±toy(er),Root#-øːð[][],other,aj,"61-1428-WLO-1, 1557-1477-PBL-1, 1528-1471-PBL-2, 709-1492-RNF-1, 774-1493-STG-2, 861-1464-PBL-1, 1412-1450-AGS-1, 146-1428-ELO-1, 727-1488-AGS-1, 493-1495-AGS-1, 324-1464-AGS-1, 165-1420-ROX-1, 95-1468-PTH-1, 119-1493-PTH-1, 462-1428-XLC-1, 1661-1447-ABD-1, 1003-1430-AYR-1, 1029-1435-AYR-1, 1030-1435-AYR-2, 1045-1437-AYR-1, 1046-1437-AYR-2, 1053-1439-AYR-1, 1055-1440-AYR-5, 1075-1447-AYR-1, 1081-1448-AYR-1, 1091-1450-AYR-1, 1092-1450-AYR-1, 1102-1451-AYR-2, 1103-1451-AYR-1, 1104-1452-AYR-1, 1107-1452-AYR-1, 3008-1454-AYR-1, 1123-1454-AYR-1, 1125-1455-AYR-5, 1128-1456-AYR-2, 1135-1457-AYR-1, 1505-1456-PBL-1, 1506-1456-PBL-1, 1510-1457-PBL-1, 1511-1457-PBL-2, 1513-1457-PBL-1, 1516-1457-PBL-1, 1517-1457-PBL-1, 1520-1457-PBL-1, 1525-1457-PBL-1, 1527-1457-PBL-5, 1536-1470-PBL-1, 1537-1470-PBL-1, 1538-1470-PBL-1, 1539-1470-PBL-1, 1543-1470-PBL-3, 1546-1470-PBL-1, 1548-1471-PBL-1, 1549-1471-PBL-1, 1550-1471-PBL-1, 1551-1471-PBL-1, 1553-1471-PBL-1, 1554-1471-PBL-1, 1555-1471-PBL-1, 1558-1477-PBL-1, 1561-1477-PBL-1, 1565-1477-PBL-1, 1568-1477-PBL-1, 1569-1477-PBL-1, 1573-1477-PBL-1, 1574-1477-PBL-1, 3011-1470-PBL-3",90,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^e±toþ(er),Root#-øːð[][],other,aj,78-1430-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^e±yoy(er),Root#-øːð[][],other,aj,467-1486-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tother,Root#-øːðər,other,aj,71-1401-ELO-2,2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tothir,Root#-øːðɪr,other,aj,"700-1398-MRY-1, 868-1470-XLC-3, 869-1470-XLC-2, 1410-1433-AGS-1, 148-1416-SLK-1, 180-1400-ABD-1, 250-1437-FIF-1, 354-1465-DNB-1, 434-1466-STG-1, 210-1437-FIF-1, 185-1396-WLO-1, 126-1397-XDI-1, 63-1386-XDI-1, 1611-1437-ABD-1, 3003-1457-ABD-1, 1042-1436-AYR-1",19,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tothir(e),Root#-øːðɪr-e(abbrev),other,aj,"747-1476-MRY-1, 92-1427-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tothyr,Root#-øːðɪr,other,aj,462-1428-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toyer,Root#-øːðər,other,aj,"325-1395-AGS-1, 165-1420-ROX-1, 102-1471-PTH-1, 64-1385-XDI-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toyir,Root#-øːðɪr,other,aj,"104-1388-ABD-3, 127-1402-XST-1, 74-1408-STG-1, 133-1406-PTH-1, 139-1437-MLO-1, 351-1489-AGS-1, 432-1432-STG-2, 433-1473-STG-1, 1269-1479-FIF-1",12,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toyir(),Root#-øːðɪr-#Root,other,aj,127-1402-XST-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±tuyir,Root#-øːðɪr,other,aj,"1603-1434-ABD-1, 1607-1435-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+y^e±tothir,Root#-øːðɪr,other,aj,"1410-1433-AGS-1, 1414-1450-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^e±tothyr,Root#-øːðɪr,other,aj,462-1428-XLC-2,2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^e±toyir,Root#-øːðɪr,other,aj,"1267-1479-FIF-1, 1266-1480-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+þe±tothir,Root#-øːðɪr,other,aj,"130-1410-XDI-3, 64-1385-XDI-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+þe±toþir,Root#-øːðɪr,other,aj,64-1385-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+þ^e±toþ(er),Root#-øːð[][],other,aj,78-1430-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toyir(e),Root#-øːðɪr-e(abbrev),other,aj,477-1426-AYR-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vthir,øːðɪr,other,aj,"744-1488-NRN-1, 128-1447-AGS-5, 85-1422-BWK-3, 77-1434-BWK-1, 761-1477-XST-1, 700-1398-MRY-1, 74-1408-STG-1, 868-1470-XLC-1, 869-1470-XLC-1, 871-1474-MLO-1, 113-1409-ELO-1, 1422-1417-AGS-1, 1411-1446-AGS-1, 1412-1450-AGS-1, 146-1428-ELO-2, 147-1431-ROX-1, 838-1472-XST-1, 411-1500-MLO-2, 133-1406-PTH-1, 181-1448-XLC-2, 257-1490-FIF-1, 334-1470-AGS-1, 460-1414-DMF-2, 131-1406-DNB-1, 126-1397-XDI-1, 1604-1434-ABD-2, 9501-1469-XAP-3, 9502-1469-XAP-6, 9503-1469-XAP-5, 9519-1482-XAP-2, 9521-1482-XAP-3, 9527-1487-XAP-1, 9528-1487-XAP-3",60,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+quhat±su(m)vthir,Root±-øːðɪr,other,aj,352-1490-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+oder,øːð/dər,other,aj,304-1462-AGS-1,1,oːð/der (ONhb),NF,oːð/der // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+od(er),øːð/d[][],other,aj,"745-1490-NRN-1, 453-1491-STG-1, 279-1456-AGS-1, 282-1457-AGS-2, 292-1460-AGS-1, 303-1462-AGS-1",7,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oth(er),øːð[][],other,aj,"80-1443-BWK-1, 76-1442-BWK-2, 1533-1470-PBL-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+other,øːðər,other,aj,"42-1497-RNF-1, 35-1497-RNF-1, 710-1490-LNK-1, 65-1390-BWK-1, 71-1401-ELO-1",5,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othere,øːðər-e,other,aj,8001-1443-DURH-2,2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir,øːðɪr,other,aj,"80-1443-BWK-1, 76-1442-BWK-1, 40-1426-AYR-1, 710-1490-LNK-1, 953-1454-FIF-1, 957-1449-PTH-1, 1407-1429-AGS-1, 148-1416-SLK-1, 140-1438-MLO-1, 126-1397-XDI-1, 125-1398-XDI-5, 1639-1445-ABD-1, 1705-1451-ABD-1, 1707-1452-ABD-1, 3006-1461-ABD-1",19,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+"othir""",øːðɪr-backStroke,other,aj,959-1453-FIF-5,5,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(e),øːðɪr-e(abbrev),other,aj,"76-1442-BWK-1, 59-1408-MLO-1, 474-1464-WLO-1, 957-1449-PTH-1, 329-1456-AGS-1, 205-1435-FIF-1, 125-1398-XDI-1, 1616-1441-ABD-2, 1670-1447-ABD-1, 1681-1448-ABD-1, 1692-1450-ABD-2, 1728-1455-ABD-1, 1729-1455-ABD-1, 1739-1456-ABD-1, 1780-1460-ABD-1",17,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othor,øːðər,other,aj,66-1390-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othyr,øːðɪr,other,aj,"708-1493-LNK-1, 462-1428-XLC-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oth(ur),øːð[][],other,aj,342-1458-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oudd(er),øːð/d[][],other,aj,490-1490-ROS-4,4,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+ouy(er),øːð[][],other,aj,"63-1386-XDI-1, 1255-1466-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+owth(ur),øːð[][],other,aj,341-1459-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+oydir,øːð/dɪr,other,aj,266-1497-FIF-1,1,oːðɪr (ONhb),NF,oːðɪr // 1 - <oy> - [øː] (N) - NF - [oː] (N) // 
+oyer,øːðər,other,aj,"36-1447-ELO-1, 417-1498-MLO-1, 1052-1438-AYR-1",3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir,øːðɪr,other,aj,"104-1388-ABD-1, 476-1381-XLC-1, 93-1384-FIF-1, 447-1473-ELO-1, 858-1454-MLO-1, 859-1454-MLO-1, 196-1477-MLO-1, 63-1386-XDI-1, 44-1447-ORK-1",9,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir(e),øːðɪr-e(abbrev),other,aj,"746-1482-MRY-1, 779-1493-XLC-1, 703-1455-XLC-1",3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],other,aj,"743-1499-NRN-3, 741-1497-NRN-3, 79-1439-BWK-1, 88-1443-FIF-2, 41-1493-AYR-1, 7-1493-AYR-1, 61-1428-WLO-1, 736-1478-FIF-1, 1823-1489-FIF-1, 1801-1478-FIF-1, 1813-1489-FIF-1, 1827-1488-FIF-1, 917-1487-PBL-1, 921-1488-PBL-1, 922-1488-PBL-1, 923-1490-PBL-2, 934-1492-PBL-1, 941-1494-PBL-1, 914-1487-PBL-1, 446-1455-BWK-1, 836-1449-FIF-4, 169-1392-STG-1, 111-1405-DNB-2, 762-1470-XLC-1, 765-1475-PBL-1, 710-1490-LNK-1, 709-1492-RNF-1, 774-1493-STG-1, 955-1444-PTH-1, 964-1498-FIF-1, 859-1454-MLO-1, 867-1470-ELO-1, 870-1471-ELO-4, 482-1500-AYR-1, 716-1444-ABD-1, 1406-1500-AGS-2, 1402-1477-AGS-1, 1405-1477-AGS-1, 1419-1417-AGS-2, 47-1450-PTH-2, 145-1419-ROX-4, 726-1472-KCD-4, 417-1498-MLO-1, 373-1457-PTH-1, 450-1460-XLC-2, 380-1466-XLC-2, 136-1461-WLO-1, 137-1464-WLO-1, 132-1400-LNK-1, 728-1475-AGS-2, 182-1417-XLC-2, 176-1446-ABD-1, 165-1420-ROX-1, 452-1493-STG-1, 194-1405-PTH-2, 354-1465-DNB-1, 205-1435-FIF-1, 96-1469-PTH-2, 117-1486-PTH-2, 264-1498-FIF-1, 72-1405-MLO-3, 63-1386-XDI-2, 48-1450-PBL-2, 221-1437-FIF-3, 222-1436-FIF-1, 224-1440-FIF-1, 227-1437-FIF-1, 229-1437-FIF-1, 231-1438-FIF-1, 236-1440-FIF-1, 237-1440-FIF-1, 1689-1449-ABD-1, 1766-1459-ABD-1, 1776-1460-ABD-1, 1779-1460-ABD-1, 1784-1461-ABD-2, 3006-1461-ABD-1, 1793-1461-ABD-1, 1008-1432-AYR-1, 1029-1435-AYR-1, 1048-1437-AYR-1, 1050-1438-AYR-1, 1055-1440-AYR-4, 1060-1441-AYR-1, 1074-1447-AYR-1, 1093-1450-AYR-1, 1105-1452-AYR-1, 1116-1453-AYR-2, 1122-1454-AYR-2, 1129-1456-AYR-1, 1316-1469-FIF-1, 89-1443-FIF-2, 1513-1457-PBL-1, 1514-1457-PBL-1, 1526-1457-PBL-1, 1547-1471-PBL-2, 1551-1471-PBL-1, 1552-1471-PBL-3, 1556-1471-PBL-1, 1564-1477-PBL-1",145,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)(),øːð[][]-#Root,other,aj,160-1360-PTH-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oȝyr,øːðɪr,other,aj,134-1460-WLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+toy(er),Root#-øːð[][],other,aj,1830-1488-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+uthir,øːðɪr,other,aj,1601-1434-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+vd(er),øːð/d[][],other,aj,"745-1490-NRN-2, 1277-1468-FIF-2",4,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vther(e),øːðər-e(abbrev),other,aj,189-1490-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthire,øːðɪr-e,other,aj,270-1473-STG-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthir(e),øːðɪr-e(abbrev),other,aj,"82-1440-BWK-1, 83-1440-BWK-1, 730-1465-BWK-1, 871-1474-MLO-1, 113-1409-ELO-1, 402-1494-ABD-1, 330-1464-AGS-1, 70-1393-MRY-1, 1604-1434-ABD-1, 1666-1447-ABD-1",10,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthyr,øːðɪr,other,aj,"708-1493-LNK-1, 707-1494-LNK-2, 141-1448-WLO-1",4,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthyr(e),øːðɪr-e(abbrev),other,aj,"428-1497-WGT-1, 334-1470-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vyir(e),øːðɪr-e(abbrev),other,aj,345-1479-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vyir,øːðɪr,other,aj,"196-1477-MLO-1, 9510-1471-XAP-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er),øːð[][],other,aj,"746-1482-MRY-2, 4-1479-FIF-2, 718-1493-MLO-2, 498-1493-MLO-1, 781-1486-MLO-1, 782-1486-MLO-1, 785-1488-MLO-1, 789-1489-MLO-1, 792-1489-MLO-1, 794-1489-MLO-1, 796-1489-MLO-1, 805-1491-MLO-1, 811-1492-MLO-2, 817-1493-MLO-1, 824-1494-MLO-1, 826-1495-MLO-1, 827-1495-MLO-3, 828-1495-MLO-1, 445-1458-BWK-1, 439-1461-BWK-1, 425-1475-MLO-1, 766-1472-MLO-5, 767-1473-XLC-2, 779-1493-XLC-1, 962-1461-PTH-1, 866-1469-XST-1, 867-1470-ELO-3, 871-1474-MLO-1, 711-1483-ABD-1, 27-1491-XLC-1, 416-1487-XLC-1, 417-1498-MLO-1, 385-1482-ABD-1, 391-1485-FIF-2, 394-1487-AGS-3, 411-1500-MLO-1, 367-1450-PTH-1, 378-1461-ABD-1, 254-1467-FIF-1, 453-1491-STG-2, 452-1493-STG-1, 196-1477-MLO-2, 198-1497-KCD-2, 204-1425-FIF-2, 116-1483-PTH-1, 262-1483-MLO-1, 464-1482-XLC-1, 467-1486-XLC-1, 470-1494-XDI-1, 170-1457-AGS-1, 9501-1469-XAP-1, 9502-1469-XAP-2, 9503-1469-XAP-2, 9510-1471-XAP-8, 9511-1481-XAP-2, 9512-1481-XAP-4, 9513-1481-XAP-1, 9514-1481-XAP-2, 9515-1481-XAP-1, 9516-1481-XAP-1, 9517-1482-XAP-1, 9519-1482-XAP-1, 9520-1482-XAP-2, 9521-1482-XAP-1, 9523-1484-XAP-1, 9524-1484-XAP-1, 9525-1484-XAP-1, 9526-1487-XAP-3, 9528-1487-XAP-8",113,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+wd(er),øːð/d[][],other,aj,"408-1497-PTH-2, 1295-1468-FIF-1, 1298-1468-FIF-1",4,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wy(er),øːð[][],other,aj,"775-1497-RNF-1, 346-1478-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+thatothir,Root±-øːðɪr,other,aj,"1647-1445-ABD-3, 1719-1454-ABD-1, 1725-1455-ABD-1",5,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+thatothir(e),Root±-øːðɪr-e(abbrev),other,aj,"1637-1444-ABD-1, 1657-1446-ABD-1, 1660-1447-ABD-1, 1693-1450-ABD-1, 1702-1451-ABD-1, 1704-1451-ABD-1, 1664-1452-ABD-1, 1706-1452-ABD-1, 1703-1451-ABD-1, 1722-1454-ABD-1, 1723-1454-ABD-1, 1727-1455-ABD-1, 1729-1455-ABD-1, 1730-1455-ABD-1, 1737-1456-ABD-1, 3001-1456-ABD-1, 1764-1459-ABD-1, 1768-1459-ABD-2, 1780-1460-ABD-1",20,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+thatoy(er),Root±-øːð[][],other,aj,"1757-1457-ABD-1, 1761-1458-ABD-1, 1773-1459-ABD-1, 1784-1461-ABD-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+thatwy(er),Root±-øːð[][],other,aj,754-1498-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+yatwy(er),Root±-øːð[][],other,aj,724-1482-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+y^twy(er),Root±-øːð[][],other,aj,27-1491-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+y^tvy(er),Root±-øːð[][],other,aj,416-1487-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+y^toy(er),Root±-øːð[][],other,aj,"1406-1500-AGS-1, 1762-1459-ABD-1, 1789-1461-ABD-1, 1791-1461-ABD-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+yatoy(er),Root±-øːð[][],other,aj,"1763-1459-ABD-1, 1765-1459-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^t±t±oy(er),Root±-øːð[][],other,aj,"23-1466-ABD-1, 338-1492-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+yatoyir,Root±-øːðɪr,other,aj,354-1465-DNB-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+yatvthir,Root±-øːðɪr,other,aj,712-1499-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+yatvy(er),Root±-øːð[][],other,aj,266-1497-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+anoy(er),Root#-øːð[][],other,aj,1576-1486-PBL-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+anwd(er),Root#-øːð/d[][],other,aj,"1282-1468-FIF-1, 1291-1468-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+anowd(er),Root±-øːð/d[][],other,aj,1213-1461-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+anoy(er),Root±-øːð[][],other,aj,"1829-1489-FIF-1, 174-1446-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+"ane""oy(er)",Root±-øːð[][],other,aj,1826-1488-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+"ane""vy(er)",Root±-øːð[][],other,aj,9501-1469-XAP-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+"ane""vthir",Root±-øːðɪr,other,aj,9501-1469-XAP-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+anenoyer,Root±-øːðər,other,aj,291-1460-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+aneother,Root±-øːðər,other,aj,71-1401-ELO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+aneothir(e),Root±-øːðɪr-e(abbrev),other,aj,1680-1448-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+aneoy(er),Root±-øːð[][],other,aj,"1831-1480-FIF-1, 1806-1479-FIF-1, 1807-1488-FIF-1, 1812-1488-FIF-1, 93-1384-FIF-1, 857-1453-MLO-1, 354-1465-DNB-1, 221-1437-FIF-1, 1128-1456-AYR-1, 1582-1484-PBL-1",10,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+anevthir,Root±-øːðɪr,other,aj,"1696-1450-ABD-1, 9527-1487-XAP-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+anevy(er),Root±-øːð[][],other,aj,"791-1489-MLO-1, 788-1489-MLO-1, 810-1492-MLO-1, 816-1493-MLO-1, 833-1495-MLO-1, 821-1493-MLO-2, 830-1495-MLO-1, 867-1470-ELO-1, 352-1490-AGS-1, 9512-1481-XAP-1",11,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+anewy(er),Root±-øːð[][],other,aj,724-1482-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+ane~vy(er),Root±-øːð[][],other,aj,352-1490-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+an~od(er),Root±-øːð/d[][],other,aj,1840-1494-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+an~wd(er),Root±-øːð/d[][],other,aj,1840-1494-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+an~oy(er),Root±-øːð[][],other,aj,1840-1494-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+an~othyr,Root±-øːðɪr,other,aj,341-1459-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+an~oth(ur),Root±-øːð[][],other,aj,341-1459-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+aynevd(er),Root±-øːð/d[][],other,aj,745-1490-NRN-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+ane~othir,Root±-øːðɪr,other,aj,1405-1477-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ane~oy(er),Root±-øːð[][],other,aj,1405-1477-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+od(er)is,øːð/d[][]-#infl,other,ajpl,261-1477-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+other(is),øːðər-+abbrev/#infl,other,ajpl,"959-1453-FIF-1, 1685-1449-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(is),øːðɪr-+abbrev/#infl,other,ajpl,"1614-1440-ABD-1, 1641-1445-ABD-1, 1683-1449-ABD-1, 1723-1454-ABD-1, 1758-1457-ABD-1",5,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyer(is),øːðər-+abbrev/#infl,other,ajpl,182-1417-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+outh(ur)(is),øːð[][]-+abbrev/#infl,other,ajpl,341-1459-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+oy(er)is,øːð[][]-#infl,other,ajpl,"774-1493-STG-1, 701-1483-ABD-1, 857-1453-MLO-1, 1403-1477-AGS-1, 1402-1477-AGS-1, 1411-1446-AGS-2, 1404-1477-AGS-1, 753-1498-MLO-1, 224-1440-FIF-1, 1774-1460-ABD-1, 1116-1453-AYR-1",12,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vtheris,øːðər-#infl,other,ajpl,"740-1494-XST-1, 9503-1469-XAP-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vther(is),øːðər-+abbrev/#infl,other,ajpl,"124-1496-MLO-1, 956-1452-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vth(er)is,øːð[][]-#infl,other,ajpl,60-1423-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthiris,øːðɪr-#infl,other,ajpl,1422-1417-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthir(is),øːðɪr-+abbrev/#infl,other,ajpl,77-1434-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthirr(is),øːðɪr-+abbrev/#infl,other,ajpl,78-1430-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)is,øːð[][]-#infl,other,ajpl,"740-1494-XST-2, 789-1489-MLO-1, 791-1489-MLO-1, 827-1495-MLO-1, 866-1469-XST-1, 183-1492-XST-1, 329-1456-AGS-1, 753-1498-MLO-1, 116-1483-PTH-1, 467-1486-XLC-1, 471-1495-DMF-2, 9501-1469-XAP-2, 9510-1471-XAP-1, 9519-1482-XAP-1, 9521-1482-XAP-1, 9528-1487-XAP-2",20,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+wy(er)is,øːð[][]-#infl,other,ajpl,"746-1482-MRY-1, 266-1497-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wthirlie,øːðɪr-#deriv,other,av,747-1476-MRY-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+hod(er),høːð/d[][],other,n,386-1482-AGS-1,1,[]oːðer (ONhb),NF,[]oːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+othere,øːðər-e,other,n,8001-1443-DURH-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(e),øːðɪr-e(abbrev),other,n,837-1473-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oud(er),øːð/d[][],other,n,1310-1469-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+oyir,øːðɪr,other,n,"104-1388-ABD-1, 180-1400-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],other,n,"743-1499-NRN-1, 168-1392-STG-1, 227-1437-FIF-1, 1548-1471-PBL-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vthir,øːðɪr,other,n,871-1474-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthyr,øːðɪr,other,n,732-1466-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er),øːð[][],other,n,"766-1472-MLO-3, 1203-1459-FIF-1, 1208-1460-FIF-1",5,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+iwd(er),øːð/d[][],other,npl,1301-1469-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <iw> - [øː] (N) - NF - [oː] (N) // 
+od(er),øːð/d[][],other,npl,"480-1465-AYR-1, 485-1460-WGT-1, 272-1455-AGS-1, 292-1460-AGS-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+od(er)is,øːð/d[][]-#infl,other,npl,303-1462-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+od(er)ys,øːð/d[][]-#infl,other,npl,190-1433-ARG-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+other,øːðər,other,npl,171-1399-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+other(is),øːðər-+abbrev/#infl,other,npl,"710-1490-LNK-2, 405-1495-XLC-1",3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(is),øːðɪr-+abbrev/#infl,other,npl,"959-1453-FIF-1, 1411-1446-AGS-1, 1768-1459-ABD-1",3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othyr(is),øːðɪr-+abbrev/#infl,other,npl,100-1469-PTH-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othirriß,øːðɪr-#infl,other,npl,109-1484-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir,øːðɪr,other,npl,"76-1442-BWK-1, 948-1399-MLO-1, 1416-1450-AGS-1, 368-1450-PTH-1, 185-1396-WLO-1, 171-1399-MLO-1",6,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(e),øːðɪr-e(abbrev),other,npl,"108-1478-PTH-1, 114-1495-PTH-1, 1618-1442-ABD-1, 1730-1455-ABD-1, 1735-1455-ABD-2",6,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othyr,øːðɪr,other,npl,"770-1438-RNF-1, 99-1469-PTH-1, 462-1428-XLC-1",3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oth(er)is,øːð[][]-#infl,other,npl,76-1442-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oth(ur)(is),øːð[][]-+abbrev/#infl,other,npl,341-1459-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+outh(er),øːð[][],other,npl,1506-1456-PBL-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+ouddris,øːð/dr-#infl,other,npl,490-1490-ROS-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+ouyirr(is),øːðɪr-+abbrev/#infl,other,npl,463-1474-DMF-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+owder(is),øːð/dər-+abbrev/#infl,other,npl,734-1493-LNK-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+owd(er),øːð/d[][],other,npl,"1310-1469-FIF-1, 1272-1480-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+owyir,øːðɪr,other,npl,1271-1480-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+owy(er),øːð[][],other,npl,"1267-1479-FIF-1, 1262-1466-FIF-1",2,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+oyeris,øːðər-#infl,other,npl,857-1453-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyer(is),øːðər-+abbrev/#infl,other,npl,"870-1471-ELO-1, 182-1417-XLC-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir(is),øːðɪr-+abbrev/#infl,other,npl,"774-1493-STG-1, 432-1432-STG-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir,øːðɪr,other,npl,"944-1495-PBL-1, 858-1454-MLO-1, 859-1454-MLO-1, 1325-1479-FIF-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir(e),øːðɪr-e(abbrev),other,npl,"111-1405-DNB-1, 349-1486-AGS-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],other,npl,"87-1422-BWK-1, 41-1493-AYR-1, 7-1493-AYR-1, 474-1464-WLO-1, 1802-1478-FIF-1, 1804-1478-FIF-1, 1831-1480-FIF-1, 1830-1488-FIF-1, 1858-1494-FIF-1, 1836-1494-FIF-1, 1842-1494-FIF-1, 1826-1488-FIF-1, 793-1489-MLO-1, 811-1492-MLO-1, 915-1487-PBL-1, 917-1487-PBL-1, 903-1484-PBL-1, 904-1484-PBL-1, 905-1484-PBL-1, 918-1488-PBL-1, 919-1488-PBL-1, 920-1488-PBL-1, 921-1488-PBL-1, 922-1488-PBL-1, 923-1490-PBL-1, 906-1484-PBL-1, 907-1484-PBL-1, 908-1484-PBL-1, 924-1490-PBL-1, 925-1490-PBL-1, 926-1490-PBL-1, 927-1490-PBL-1, 928-1491-PBL-1, 909-1484-PBL-1, 910-1484-PBL-1, 911-1485-PBL-1, 929-1491-PBL-1, 930-1491-PBL-1, 931-1491-PBL-1, 932-1492-PBL-1, 912-1485-PBL-1, 913-1485-PBL-1, 934-1492-PBL-1, 935-1493-PBL-1, 936-1493-PBL-1, 937-1493-PBL-1, 938-1493-PBL-1, 940-1493-PBL-1, 941-1494-PBL-1, 943-1494-PBL-1, 945-1495-PBL-1, 946-1496-PBL-1, 947-1496-PBL-1, 914-1487-PBL-1, 1557-1477-PBL-1, 484-1455-WGT-1, 836-1449-FIF-1, 169-1392-STG-1, 764-1472-AYR-1, 774-1493-STG-1, 952-1430-PBL-1, 960-1455-XST-1, 964-1498-FIF-1, 861-1464-PBL-1, 867-1470-ELO-1, 850-1435-PBL-1, 851-1435-MLO-1, 1415-1451-AGS-1, 449-1457-ABD-1, 137-1464-WLO-1, 132-1400-LNK-1, 725-1462-AYR-1, 728-1475-AGS-1, 731-1481-ORK-1, 191-1436-FIF-1, 354-1465-DNB-1, 187-1479-FIF-1, 173-1393-MLO-1, 264-1498-FIF-1, 45-1490-ORK-1, 1781-1460-ABD-1, 1792-1461-ABD-1, 1104-1452-AYR-1, 1122-1454-AYR-1, 1123-1454-AYR-1, 1125-1455-AYR-2, 1135-1457-AYR-1, 1330-1479-FIF-1, 1266-1480-FIF-1, 1504-1456-PBL-1, 1513-1457-PBL-1, 1515-1457-PBL-1, 1521-1457-PBL-1, 1531-1470-PBL-1, 1536-1470-PBL-1, 1537-1470-PBL-1, 1538-1470-PBL-1, 1539-1470-PBL-1, 1540-1470-PBL-1, 1543-1470-PBL-1, 1545-1470-PBL-1, 1546-1470-PBL-1, 1548-1471-PBL-1, 1549-1471-PBL-1, 1550-1471-PBL-1, 1551-1471-PBL-1, 1556-1471-PBL-1, 1558-1477-PBL-1, 1561-1477-PBL-2, 1564-1477-PBL-1, 1565-1477-PBL-1, 1566-1477-PBL-1, 1567-1477-PBL-1, 1568-1477-PBL-1, 1569-1477-PBL-1, 1570-1477-PBL-1, 1571-1477-PBL-1, 1572-1477-PBL-1, 1573-1477-PBL-1, 1574-1477-PBL-2, 1575-1477-PBL-1, 1577-1486-PBL-1, 1582-1484-PBL-1, 1583-1486-PBL-1, 1584-1486-PBL-1, 1586-1486-PBL-1, 1587-1486-PBL-1, 3011-1470-PBL-1",131,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)is,øːð[][]-#infl,other,npl,"743-1499-NRN-2, 741-1497-NRN-2, 736-1478-FIF-1, 1842-1494-FIF-1, 835-1400-FIF-1, 772-1478-AYR-1, 709-1492-RNF-1, 774-1493-STG-1, 701-1483-ABD-1, 961-1458-AGS-1, 857-1453-MLO-1, 482-1500-AYR-2, 1406-1500-AGS-1, 1402-1477-AGS-1, 1420-1448-AGS-1, 1419-1417-AGS-1, 837-1473-BWK-2, 146-1428-ELO-1, 487-1438-WGT-1, 371-1455-XLC-1, 733-1478-ELO-2, 335-1459-AGS-1, 344-1472-AGS-1, 345-1479-AGS-1, 354-1465-DNB-1, 117-1486-PTH-2, 228-1437-FIF-1, 236-1440-FIF-1, 1063-1443-AYR-2, 1082-1449-AYR-1, 1113-1453-AYR-1, 1112-1453-AYR-1, 1115-1453-AYR-1, 1111-1453-AYR-1, 1114-1453-AYR-1, 1117-1453-AYR-1, 1127-1455-AYR-1, 1133-1457-AYR-1, 1564-1477-PBL-1",46,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)s,øːð[][]-#infl,other,npl,742-1498-NRN-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)(is),øːð[][]-+abbrev/#infl,other,npl,"746-1482-MRY-1, 1760-1458-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vdir(is),øːð/dɪr-+abbrev/#infl,other,npl,355-1466-STG-4,4,oːðɪr (ONhb),NF,oːðɪr // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vd(er)is,øːð/d[][]-#infl,other,npl,745-1490-NRN-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vd(er)ys,øːð/d[][]-#infl,other,npl,480-1465-AYR-2,2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vth(er)is,øːð[][]-#infl,other,npl,"746-1482-MRY-1, 452-1493-STG-1, 220-1435-FIF-1",3,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vt(er)ys,øːt[][]-#infl,other,npl,480-1465-AYR-1,1,uːtter-ɑ (OE),"PCS, SVL","uːtter-ɑ // 1 - <v> - [øː] (N) - PCS,SVL - [uː] (N) // "
+vd(er),øːð/d[][],other,npl,"1296-1463-FIF-1, 1274-1467-FIF-1, 1307-1469-FIF-1",3,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vtheris,øːðər-#infl,other,npl,9521-1482-XAP-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vther(is),øːðər-+abbrev/#infl,other,npl,"5-1480-BWK-1, 473-1439-DMF-1, 783-1486-MLO-1, 446-1455-BWK-1, 761-1477-XST-1, 713-1469-ABD-1, 418-1500-DNB-1, 452-1493-STG-2, 467-1486-XLC-1, 131-1406-DNB-1",11,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthir(is),øːðɪr-+abbrev/#infl,other,npl,"744-1488-NRN-1, 1849-1495-FIF-1, 425-1475-MLO-1, 871-1474-MLO-2",5,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthirr(is),øːðɪr-+abbrev/#infl,other,npl,"769-1455-PTH-1, 146-1428-ELO-2, 330-1464-AGS-1, 332-1464-AGS-1",5,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthyr(is),øːðɪr-+abbrev/#infl,other,npl,"428-1497-WGT-1, 142-1459-STG-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthir(e),øːðɪr-e(abbrev),other,npl,251-1457-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vthris,øːðr-#infl,other,npl,84-1426-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vyeris,øːðər-#infl,other,npl,27-1491-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vyer(is),øːðər-+abbrev/#infl,other,npl,711-1483-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)(is),øːð[][]-+abbrev/#infl,other,npl,416-1487-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)is,øːð[][]-#infl,other,npl,"746-1482-MRY-2, 740-1494-XST-1, 496-1493-MLO-1, 718-1493-MLO-1, 788-1489-MLO-1, 441-1461-BWK-1, 27-1491-XLC-1, 26-1490-XLC-2, 394-1487-AGS-1, 492-1495-AGS-1, 753-1498-MLO-1, 434-1466-STG-2, 116-1483-PTH-1, 118-1494-PTH-1, 119-1493-PTH-2, 115-1497-PTH-1, 262-1483-MLO-1, 466-1486-DMF-2, 467-1486-XLC-6, 469-1491-DMF-1, 170-1457-AGS-1, 9501-1469-XAP-1, 9514-1481-XAP-1, 9519-1482-XAP-1, 9521-1482-XAP-1, 9528-1487-XAP-2",37,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er),øːð[][],other,npl,"4-1479-FIF-1, 425-1475-MLO-1, 760-1501-DNB-1, 962-1461-PTH-1, 860-1458-XLC-1, 871-1474-MLO-1, 855-1443-ELO-1, 25-1489-MRY-1, 391-1485-FIF-1, 394-1487-AGS-1, 402-1494-ABD-1, 729-1471-BWK-1, 112-1489-PTH-1, 254-1467-FIF-1, 755-1498-MLO-1, 198-1497-KCD-1, 262-1483-MLO-1, 263-1482-MLO-1, 1251-1471-FIF-1, 9522-1484-XAP-4, 9523-1484-XAP-1, 9524-1484-XAP-1",25,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+wy(er),øːð[][],other,npl,"775-1497-RNF-1, 271-1475-MLO-1, 346-1478-AGS-1, 260-1474-MLO-1, 1633-1444-ABD-1",5,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wy(er)is,øːð[][]-#infl,other,npl,"746-1482-MRY-4, 54-1487-STG-1, 724-1482-ABD-1, 27-1491-XLC-2",8,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wy(er)(is),øːð[][]-+abbrev/#infl,other,npl,27-1491-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+yy(er)is,øːð[][]-#infl,other,npl,335-1459-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <y> - [øː] (N) - NF - [oː] (N) // 
+wyir,øːðɪr,other,npl,951-1427-PTH-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wd(er),øːð/d[][],other,npl,1303-1469-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wth(er)(is),øːð[][]-+abbrev/#infl,other,npl,414-1480-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wthir,øːðɪr,other,npl,730-1465-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wthirr(is),øːðɪr-+abbrev/#infl,other,npl,1424-1446-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+vthir,øːðɪr,other,npl,"957-1449-PTH-1, 714-1408-BNF-1, 1422-1417-AGS-1, 147-1431-ROX-1, 1611-1437-ABD-1",5,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)is,øːð[][]-#infl,other,nG,746-1482-MRY-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+oy(er)is,øːð[][]-#infl,other,nGpl,"350-1489-AGS-1, 1518-1457-PBL-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)s,øːð[][]-#infl,other,nGpl,63-1386-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(is),øːðɪr-+abbrev/#infl,other,nGpl,1692-1450-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+otherwyse,øːðər-±deriv,other,av,8001-1443-DURH-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othirewijs,øːðɪr-e/#deriv,other,av,3001-1456-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vthirwais,øːðɪr-±deriv,other,av,838-1472-XST-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+othirwais,øːðɪr-±deriv,other,av,148-1416-SLK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othirwaijs,øːðɪr-±deriv,other,av,1640-1445-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othirwaijs,øːðɪr-#deriv,other,av,1640-1445-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(e)waijs,øːðɪr-e(abbrev)/#deriv,other,av,1769-1459-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(e)waijs,øːðɪr-e(abbrev)/±deriv,other,av,1745-1456-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)waijs,øːð[][]-±deriv,other,av,1640-1445-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)wais,øːð[][]-±deriv,other,av,435-1466-DNB-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)ways,øːð[][]-±deriv,other,av,221-1437-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)wais,øːð[][]-#deriv,other,av,"361-1466-DNB-1, 437-1466-DNB-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er)wayis,øːð[][]-#deriv,other,av,132-1400-LNK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ud(er)wayis,øːð/d[][]-±deriv,other,av,286-1458-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+uther(e)wais,øːðər-e(abbrev)/±deriv,other,av,189-1490-MLO-2,2,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+uthirways,øːðɪr-±deriv,other,av,9502-1469-XAP-1,1,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+uy(er)wayß,øːð[][]-±deriv,other,av,453-1491-STG-1,1,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+wy(er)wais,øːð[][]-±deriv,other,av,338-1492-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wy(er)ways,øːð[][]-±deriv,other,av,338-1492-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+vy(er)wais,øːð[][]-#deriv,other,av,"792-1489-MLO-1, 817-1493-MLO-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)wayis,øːð[][]-#deriv,other,av,866-1469-XST-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+othirways,øːðɪr-±deriv,other,av,710-1490-LNK-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vy(er)lyk,øːð[][]-±deriv,other,n,767-1473-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+sclumast(er),skløː-#Root,school,n,1562-1477-PBL-1,1,skul (OE),NF,skul // 4 - <u> - [øː] (N) - NF - [u] (N) // 
+sculmast(er),skøːl-#Root,school,n,1562-1477-PBL-1,1,skoːl (OE),NF,skoːl // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+besocht,deriv#-søːxt,seek,vpt,76-1442-BWK-1,1,soːxt-e (ONhb),NF,soːxt-e // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+besoich~,deriv#-søːx-horizStroke,seek,vpt,928-1491-PBL-1,1,soːxt (ONhb),NF,soːxt // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+besoth~,deriv#-søːx-horizStroke,seek,vpt,1585-1486-PBL-1,1,soːxt (ONhb),NF,soːxt // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+beso^t,deriv#-søːt,seek,vpt,475-1465-WLO-1,1,soːxt (ONhb),NF,soːxt // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+forsuth~,deriv#-søːθ-horizStroke,sooth,av,"730-1465-BWK-1, 779-1493-XLC-1, 1693-1450-ABD-1",3,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsowth,deriv#-søːθ,sooth,av,964-1498-FIF-1,1,soːθ (ONhb),NF,soːθ // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+forsuch,deriv#-søːθ,sooth,av,"765-1475-PBL-1, 1742-1456-ABD-1",2,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsucht,deriv#-søːθ,sooth,av,773-1486-STG-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsuth,deriv#-søːθ,sooth,av,"705-1420-ARG-1, 1557-1477-PBL-1, 835-1400-FIF-1, 93-1384-FIF-1, 425-1475-MLO-1, 949-1412-FIF-1, 858-1454-MLO-1, 870-1471-ELO-1, 851-1435-MLO-1, 855-1443-ELO-1, 415-1487-AYR-1, 366-1437-PTH-1, 349-1486-AGS-1, 1531-1470-PBL-2, 1534-1470-PBL-1, 1563-1476-PBL-2",18,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsuyth,deriv#-søːθ,sooth,av,428-1497-WGT-1,1,soːθ (ONhb),NF,soːθ // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+forsutht,deriv#-søːθ,sooth,av,736-1478-FIF-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forsuthe,deriv#-søːθ-e,sooth,av,473-1439-DMF-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthfastnes,søːθ-#deriv#deriv,sooth,n,"93-1384-FIF-1, 444-1433-BWK-2, 441-1461-BWK-1, 950-1418-AGS-1, 713-1469-ABD-1, 146-1428-ELO-1, 147-1431-ROX-1, 180-1400-ABD-1, 200-1393-XLC-1, 203-1425-FIF-1, 471-1495-DMF-1, 170-1457-AGS-1",13,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthfastness,søːθ-#deriv#deriv,sooth,n,137-1464-WLO-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthfastnesß,søːθ-#deriv#deriv,sooth,n,202-1416-AGS-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthfastneß,søːθ-#deriv#deriv,sooth,n,351-1489-AGS-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthfastneȝ,søːθ-#deriv#deriv,sooth,n,205-1435-FIF-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthfastnas,søːθ-#deriv#deriv,sooth,n,365-1436-ABD-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthtfastnes,søːθ-#deriv#deriv,sooth,n,332-1464-AGS-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthtfastneß,søːθ-#deriv#deriv,sooth,n,837-1473-BWK-2,2,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suchfastneß,søːθ-#deriv#deriv,sooth,n,867-1470-ELO-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suy^tfastneß,søːθ-#deriv#deriv,sooth,n,1405-1477-AGS-1,1,soːθ (ONhb),NF,soːθ // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+swthfastneß,søːθ-#deriv#deriv,sooth,n,959-1453-FIF-1,1,soːθ (ONhb),NF,soːθ // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+sothfastnes,søːθ-#deriv#deriv,sooth,n,"442-1433-BWK-1, 836-1449-FIF-2",3,soːθ (ONhb),NF,soːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+suth~fastnes,søːθ-horizStroke/#deriv#deriv,sooth,n,26-1490-XLC-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+suthefastnes,søːθ-e/#deriv#deriv,sooth,n,711-1483-ABD-1,1,soːθ (ONhb),NF,soːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudma(n),gøːd-#Root,good,n,1579-1486-PBL-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudmen,gøːd-#Root,good,npl,168-1392-STG-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+guchar,gøːʧ-#Root,good,n,1229-1463-FIF-1,1,goːd (OE),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudschyr,gøːd-#Root,good,n,1839-1494-FIF-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+guds(er)is,gøːd-#Root,good,nG,1332-1479-FIF-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudso(n)nis,gøːd-#Root,good,npl,1561-1477-PBL-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudwill,gøːd-#Root,good,n,81-1442-BWK-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudwyll,gøːd-#Root,good,n,190-1433-ARG-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudwyle,gøːd-#Root,good,n,190-1433-ARG-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gudewif(is),gøːd-#Root,good,nG,1735-1455-ABD-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+schul,ʃøːl,shovel,n,1841-1494-FIF-1,1,ʃovl (Ang),"NF, VV","ʃovl // 2 - <u> - [øː] (N) - VV,NF - [o] (N) // "
+schule,ʃøːl-e,shovel,n,1087-1449-AYR-1,1,ʃovl (Ang),"NF, VV","ʃovl // 2 - <u> - [øː] (N) - VV,NF - [o] (N) // "
+schul(is),ʃøːl-+abbrev/#infl,shovel,npl,"1087-1449-AYR-1, 1106-1452-AYR-1",2,ʃovl (Ang),"NF, VV","ʃovl // 2 - <u> - [øː] (N) - VV,NF - [o] (N) // "
+vne~,øːn-e,oven,n,1105-1452-AYR-1,1,ovn (OE),"NF, VV","ovn // 1 - <v> - [øː] (N) - VV,NF - [o] (N) // "
+luf,løːf,love,n,"746-1482-MRY-2, 445-1458-BWK-1, 439-1461-BWK-1, 341-1459-AGS-1, 1610-1437-ABD-1, 1727-1455-ABD-1, 1535-1470-PBL-1",8,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+luff,løːf,love,n,747-1476-MRY-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lufe,løːf-e,love,n,"868-1470-XLC-1, 869-1470-XLC-1, 132-1400-LNK-2, 9519-1482-XAP-2",6,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+luwe,løːv-e,love,n,368-1450-PTH-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+loffyt,løːf-#deriv,love,aj,485-1460-WGT-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+luffyt,løːf-#deriv,love,aj,"747-1476-MRY-1, 733-1478-ELO-1",2,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lufyt,løːf-#deriv,love,aj,"870-1471-ELO-1, 202-1416-AGS-1, 185-1396-WLO-1",3,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lufit,løːf-#deriv,love,aj,"835-1400-FIF-1, 481-1389-XLC-1, 211-1439-FIF-1, 73-1406-XLC-1, 225-1437-FIF-1",5,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+luffit,løːf-#deriv,love,aj,"484-1455-WGT-1, 735-1466-ORK-1, 733-1478-ELO-1",3,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lufid,løːf-#deriv,love,aj,40-1426-AYR-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lufed,løːf-#deriv,love,aj,862-1466-XST-2,2,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+loued,løːv-#deriv,love,aj,451-1460-XST-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louet,løːv-#deriv,love,aj,"441-1461-BWK-2, 761-1477-XST-1, 866-1469-XST-1, 411-1500-MLO-1, 349-1486-AGS-1",6,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louete,løːv-#deriv,love,aj,"763-1471-STG-1, 866-1469-XST-1, 269-1484-XST-2",4,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louit,løːv-#deriv,love,aj,117-1486-PTH-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louid,løːv-#deriv,love,aj,367-1450-PTH-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lovid,løːv-#deriv,love,aj,1680-1448-ABD-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lowyt,løːv-#deriv,love,aj,701-1483-ABD-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()louit,Root#-løːv-#deriv,love,aj,"762-1470-XLC-1, 237-1440-FIF-1",2,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+luff^t,løːf-#deriv,love,aj,"1531-1470-PBL-1, 1534-1470-PBL-1, 1540-1470-PBL-1",3,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louit(is),løːv-#deriv#infl,love,ajpl,"39-1489-FIF-1, 257-1490-FIF-1",2,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louitt(is),løːv-#deriv#infl,love,ajpl,708-1493-LNK-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+louett(is),løːv-#deriv#infl,love,ajpl,269-1484-XST-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+lowed(is),løːv-#deriv#infl,love,ajpl,960-1455-XST-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+luf,løːf,love,vps02,131-1406-DNB-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belouett(is),deriv#-løːv-#deriv#infl,love,ajpl,4-1479-FIF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belwiffit(is),deriv#-løːf-#deriv#infl,love,ajpl,35-1497-RNF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <wi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belwiffit(is),deriv#-løːf-#deriv#infl,love,ajpl,42-1497-RNF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <wi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"()bel""wyt",deriv#-løː-#deriv,love,aj,35-1497-RNF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belwyt,deriv#-løː-#deriv,love,aj,42-1497-RNF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belowit,deriv#-løːv-#deriv,love,aj,941-1494-PBL-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belouit,deriv#-løːv-#deriv,love,aj,773-1486-STG-2,2,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belouit,deriv#-løːv-#deriv,love,aj,"721-1490-MLO-1, 270-1473-STG-1",2,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()beloued,deriv#-løːv-#deriv,love,aj,451-1460-XST-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belouet,deriv#-løːv-#deriv,love,aj,494-1493-MLO-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+beloiuit,deriv#-løːv-#deriv,love,aj,490-1490-ROS-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <oi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belufit,deriv#-løːf-#deriv,love,aj,"36-1447-ELO-1, 963-1462-PTH-1, 47-1450-PTH-1",3,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belufyt,deriv#-løːf-#deriv,love,aj,"855-1443-ELO-1, 371-1455-XLC-1, 195-1458-PTH-1, 1563-1476-PBL-1",4,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belufyt,deriv#-løːf-#deriv,love,aj,1557-1477-PBL-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belufit,deriv#-løːf-#deriv,love,aj,"708-1493-LNK-1, 415-1487-AYR-1, 222-1436-FIF-1, 226-1437-FIF-1, 227-1437-FIF-2, 229-1437-FIF-1, 232-1438-FIF-1, 238-1440-FIF-1, 240-1440-FIF-1, 243-1441-FIF-1",11,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()beluf^t,deriv#-løːf-#deriv,love,aj,224-1440-FIF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+()belufet,deriv#-løːf-#deriv,love,aj,234-1440-FIF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belofit,deriv#-løːf-#deriv,love,aj,75-1412-XLC-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+belouyde,deriv±-løːv-#deriv,love,aj,461-1407-XLC-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+be±huf,bəhøːf,behoof,n,778-1485-RNF-1,1,behoːf (OE),NF,behoːf // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+be±hufe,bəhøːf-e,behoof,n,1131-1456-AYR-1,1,behoːf (OE),NF,behoːf // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behufe,bəhøːf-e,behoof,n,1048-1437-AYR-1,1,behoːf (OE),NF,behoːf // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behuve,bəhøːv-e,behoof,n,410-1500-ABD-1,1,behoːf (OE),NF,behoːf // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behuf,bəhøːf,behoof,n,1116-1453-AYR-1,1,behoːf (OE),NF,behoːf // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behufful,bəhøːf-#deriv,behove,aj,1040-1436-AYR-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behuful,bəhøːf-#deriv,behove,aj,211-1439-FIF-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behufys,bəhøːf-#infl,behove,vps13,477-1426-AYR-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behuwys,bəhøːv-#infl,behove,vps13,479-1498-XLC-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behuwys,bəhøːv-#infl,behove,vps03,738-1498-XLC-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behowit,bəhøːv-#infl,behove,vpt,89-1443-FIF-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <o> - [øː] (N) - NF - [oː] (N) // 
+behuvit,bəhøːv-#infl,behove,vpt,93-1384-FIF-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+behufis,bəhøːf-#infl,behove,v,80-1443-BWK-1,1,behoːv-ian (ONhb),NF,behoːv-ian // 4 - <u> - [øː] (N) - NF - [oː] (N) // 
+abone~,abøːn-e,above,av,"707-1494-LNK-1, 266-1497-FIF-2, 350-1489-AGS-1, 1543-1470-PBL-1",5,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abone,abøːn-e,above,av,"7-1493-AYR-1, 124-1496-MLO-4, 790-1489-MLO-1, 756-1463-XST-1, 27-1491-XLC-1, 411-1500-MLO-1, 270-1473-STG-1, 753-1498-MLO-1, 9512-1481-XAP-3, 9513-1481-XAP-1, 9515-1481-XAP-1, 9516-1481-XAP-1, 9517-1482-XAP-1, 9519-1482-XAP-2, 9522-1484-XAP-2, 9523-1484-XAP-2, 9524-1484-XAP-1, 9525-1484-XAP-1",26,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"abone""",abøːn-e,above,av,"736-1478-FIF-1, 1840-1494-FIF-1, 1856-1495-FIF-1, 789-1489-MLO-1, 788-1489-MLO-1, 807-1491-MLO-1, 816-1493-MLO-1, 817-1493-MLO-1, 820-1493-MLO-1, 827-1495-MLO-1, 776-1498-AYR-1, 707-1494-LNK-2, 25-1489-MRY-1, 428-1497-WGT-5, 266-1497-FIF-1, 434-1466-STG-1, 142-1459-STG-1, 1582-1484-PBL-1, 1583-1486-PBL-1, 1585-1486-PBL-1, 9502-1469-XAP-1, 9514-1481-XAP-2",28,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"abone""()",abøːn-e/#Root,above,av,821-1493-MLO-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abone(),abøːn-e/#Root,above,av,9522-1484-XAP-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abvn(),abøːn-#Root,above,av,415-1487-AYR-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <v> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abu(n),abøːn,above,av,779-1493-XLC-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abon,abøːn,above,av,"945-1495-PBL-1, 1584-1486-PBL-1, 1586-1486-PBL-1",3,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abon~,abøːn-horizStroke,above,av,"1828-1489-FIF-1, 917-1487-PBL-1, 922-1488-PBL-2, 931-1491-PBL-1, 933-1492-PBL-2, 938-1493-PBL-6, 943-1494-PBL-1, 1528-1471-PBL-1, 766-1472-MLO-1, 710-1490-LNK-1, 254-1467-FIF-1, 1533-1470-PBL-1, 1555-1471-PBL-1, 1586-1486-PBL-2",22,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abon(),abøːn-#Root,above,av,"9523-1484-XAP-1, 9524-1484-XAP-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"a±bon""",abøːn-backStroke,above,av,467-1486-XLC-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bon~,abøːn-horizStroke,above,av,"871-1474-MLO-1, 149-1425-BWK-1, 391-1485-FIF-1",3,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"a±bone""",abøːn-e,above,av,"736-1478-FIF-3, 1846-1495-FIF-2, 1853-1495-FIF-1, 463-1474-DMF-1",7,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"a±boyne""",abøːn-e,above,av,1802-1478-FIF-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <oy> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"a±bovne""",abøːn-e,above,av,1840-1494-FIF-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ov> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"a±bowne""",abøːn-e,above,av,9510-1471-XAP-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bown,abøːn,above,av,1533-1470-PBL-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bown~,abøːn-horizStroke,above,av,767-1473-XLC-2,2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bowin,abøːvɪn,above,av,491-1495-AGS-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bwin,abøːn,above,av,839-1490-ROX-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <wi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bove,abøːv-e,above,av,373-1457-PTH-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bufe,abøːf-e,above,av,"726-1472-KCD-1, 352-1490-AGS-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±buf,abøːf,above,av,"1561-1477-PBL-1, 1563-1476-PBL-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abeuf,abøːf,above,av,745-1490-NRN-2,2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <eu> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abeuff,abøːf,above,av,745-1490-NRN-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <eu> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abuff,abøːf,above,av,744-1488-NRN-2,2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abouf,abøːf,above,av,746-1482-MRY-6,6,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+aboue,abøːv-e,above,av,"460-1414-DMF-1, 126-1397-XDI-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+above,abøːv-e,above,av,125-1398-XDI-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"abwiff""",abøːf-backStroke,above,av,293-1460-AGS-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <wi> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abeovin,abøːvɪn,above,av,1665-1452-ABD-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <eo> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abeowy(n),abøːvɪn,above,av,1642-1445-ABD-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <eo> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+aboue(n),abøːvən,above,av,189-1490-MLO-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+aboven,abøːvən,above,av,125-1398-XDI-2,2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abovin,abøːvɪn,above,av,1613-1440-ABD-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abovyn,abøːvɪn,above,av,113-1409-ELO-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abovn,abøːn,above,av,355-1466-STG-2,2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ov> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abown,abøːn,above,av,861-1464-PBL-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abown~,abøːn-horizStroke,above,av,"734-1493-LNK-1, 1004-1431-AYR-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abufin,abøːfɪn,above,av,120-1392-DNB-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abufe,abøːf-e,above,av,"480-1465-AYR-1, 731-1481-ORK-1, 352-1490-AGS-3, 108-1478-PTH-1, 114-1495-PTH-1, 263-1482-MLO-3, 235-1440-FIF-1, 236-1440-FIF-2, 237-1440-FIF-1, 238-1440-FIF-1, 240-1440-FIF-1",16,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abuf,abøːf,above,av,"401-1490-LNK-2, 221-1437-FIF-1",3,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+almouse,aʊlmøːs-e,alms,n,954-1439-XLC-1,1,ɑelmoːs-ene (MD),NF,ɑelmoːs-ene // 4 - <ou> - [øː] (V) - NF - [oː] (V) // 
+()brewk,Root#-brøːk,brouk,v,452-1493-STG-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ew> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brewk,brøːk,brouk,v,452-1493-STG-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ew> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brouk,brøːk,brouk,v,"941-1494-PBL-1, 425-1475-MLO-3, 857-1453-MLO-1, 738-1498-XLC-1, 485-1460-WGT-1, 725-1462-AYR-1, 728-1475-AGS-2, 189-1490-MLO-1, 196-1477-MLO-1, 1534-1470-PBL-1, 1582-1484-PBL-1, 479-1498-XLC-1",15,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brovk,brøːk,brouk,v,415-1487-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ov> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browk,brøːk,brouk,v,"104-1388-ABD-1, 41-1493-AYR-1, 7-1493-AYR-1, 774-1493-STG-1",4,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruik,brøːk,brouk,v,1413-1457-AGS-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ui> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruk,brøːk,brouk,v,"796-1489-MLO-1, 808-1491-MLO-1, 1501-1457-PBL-1, 774-1493-STG-1, 732-1466-AGS-2, 96-1469-PTH-1, 117-1486-PTH-3, 1088-1449-AYR-3, 1531-1470-PBL-1, 1563-1476-PBL-1, 9510-1471-XAP-1",16,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brwk,brøːk,brouk,v,"1501-1457-PBL-1, 402-1494-ABD-1",2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruke,brøːk-e,brouk,v,"829-1495-MLO-1, 394-1487-AGS-1, 349-1486-AGS-1, 493-1495-AGS-1, 1694-1450-ABD-1",5,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browke,brøːk-e,brouk,v,477-1426-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brouke,brøːk-e,brouk,v,"124-1496-MLO-1, 764-1472-AYR-1",2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brevking,brøːk-#deriv,brouk,n,452-1493-STG-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ev> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brouking,brøːk-#deriv,brouk,n,"425-1475-MLO-1, 774-1493-STG-1, 857-1453-MLO-1, 189-1490-MLO-2",5,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+broukin[],brøːk-#deriv,brouk,n,480-1465-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brukin,brøːk-#deriv,brouk,n,795-1489-MLO-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruking,brøːk-#deriv,brouk,n,"414-1480-XLC-1, 117-1486-PTH-1",2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruki(n),brøːk-#deriv,brouk,n,796-1489-MLO-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brouky(n),brøːk-#deriv,brouk,n,485-1460-WGT-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"brukyng""",brøːk-#deriv,brouk,n,710-1490-LNK-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brwking,brøːk-#deriv,brouk,n,428-1497-WGT-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browking(is),brøːk-#deriv#infl,brouk,npl,857-1453-MLO-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browkys,brøːk-#infl,brouk,vps21,261-1477-MLO-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browk(is),brøːk-+abbrev/#infl,brouk,vps13,1563-1476-PBL-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brouk(is),brøːk-+abbrev/#infl,brouk,vps13,"778-1485-RNF-1, 1531-1470-PBL-1, 1534-1470-PBL-1",3,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruk(is),brøːk-+abbrev/#infl,brouk,vps13,1069-1445-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bro(k)k(is),brøːk-+abbrev/#infl,brouk,vps13,1091-1450-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruk(is),brøːk-+abbrev/#infl,brouk,vps23,203-1425-FIF-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browk(is),brøːk-+abbrev/#infl,brouk,vps23,415-1487-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brokit,brøːk-#infl,brouk,vpp,425-1475-MLO-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brukit,brøːk-#infl,brouk,vpp,"799-1490-MLO-1, 330-1464-AGS-1",2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brukyt,brøːk-#infl,brouk,vpp,341-1459-AGS-2,2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browkyt,brøːk-#infl,brouk,vpp,"445-1458-BWK-1, 482-1500-AYR-1, 731-1481-ORK-1",3,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brokyt,brøːk-#infl,brouk,vpt,486-1479-WGT-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+broukyt,brøːk-#infl,brouk,vpt,764-1472-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brukit,brøːk-#infl,brouk,vpt,"720-1494-MLO-1, 797-1490-MLO-1, 813-1492-MLO-1, 142-1459-STG-2",5,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruk^t,brøːk-#infl,brouk,vpt,1105-1452-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+breukit,brøːk-#infl,brouk,vpt,416-1487-XLC-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <eu> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+broukand,brøːk-#infl,brouk,vpsp,"439-1461-BWK-1, 730-1465-BWK-1",2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+browkand,brøːk-#infl,brouk,vpsp,"910-1484-PBL-1, 728-1475-AGS-1",2,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ow> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brukand,brøːk-#infl,brouk,vpsp,736-1478-FIF-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brukkand,brøːk-#infl,brouk,vpsp,1112-1453-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brwkand,brøːk-#infl,brouk,vpsp,141-1448-WLO-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brovkande,brøːk-#infl,brouk,vpsp,415-1487-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ov> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+brouk,brøːk,brouk,vsjps23,480-1465-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruk,brøːk,brouk,vsjps23,"474-1464-WLO-2, 1086-1449-AYR-1, 1102-1451-AYR-1",4,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruyk,brøːk,brouk,vsjps23,258-1484-FIF-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <uy> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+bruk,brøːk,brouk,vsjps13,1063-1443-AYR-1,1,bruk-on (OE),"NF, OSL, SVL","bruk-on // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+futfell(is),føːt-#Root,foot,npl,1626-1443-ABD-1,1,foːt (ONhb),NF,foːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+furlot,føːrlɔt,firlot,n,"820-1493-MLO-1, 141-1448-WLO-1",2,feːorðɑhlot (OE),"DAS, MONO, NF","feːorðɑhlot // 2 - <u> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+forlat,føːrlɐt,firlot,n,1236-1463-FIF-1,1,feːorðɑhlot (OE),"DAS, MONO, NF","feːorðɑhlot // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+forlot(is),føːrlɔt-+abbrev/#infl,firlot,npl,836-1449-FIF-1,1,feːorðɑhlot (OE),"DAS, MONO, NF","feːorðɑhlot // 2 - <o> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+furlott(is),føːrlɔt-+abbrev/#infl,firlot,npl,141-1448-WLO-1,1,feːorðɑhlot (OE),"DAS, MONO, NF","feːorðɑhlot // 2 - <u> - [øː] (N) - DAS,MONO,NF - [eːo] (N) // "
+colehuch,Root#-høːç,heuch,n,460-1414-DMF-1,1,hoːx (OE),NF,hoːx // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+eneuch,ənøːx,enough,aj,445-1458-BWK-1,1,jenoːx (ONhb),NF,jenoːx // 3 - <eu> - [øː] (N) - NF - [oː] (N) // 
+furing,føːr-#deriv,fure,n,1647-1445-ABD-1,1,foːr (OE),NF,foːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+furyng,føːr-#deriv,fure,n,"1647-1445-ABD-2, 1683-1449-ABD-2",4,foːr (OE),NF,foːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+furying,føːr-#deriv,fure,n,1647-1445-ABD-1,1,foːr (OE),NF,foːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+furyng(is),føːr-#deriv#infl,fure,npl,1683-1449-ABD-2,2,foːr (OE),NF,foːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+()fur(e),Root#-føːr-e(abbrev),fure,v,866-1469-XST-1,1,foːr (OE),NF,foːr // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+fuyr(e),føːr-e(abbrev),fure,v,1707-1452-ABD-1,1,foːr (OE),NF,foːr // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+grot,grøːt,groat,n,"789-1489-MLO-1, 9510-1471-XAP-1",2,groːt (MD),NF,groːt // 3 - <o> - [øː] (N) - NF - [oː] (N) // 
+()poike,Root#-pøːk-e,poke,n,812-1492-MLO-1,1,poːk (MD),NF,poːk // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+soyn,søːn,son,n,386-1482-AGS-2,2,sun-o (ONhb),SVL,sun-o // 2 - <oy> - [øː] (N) - SVL - [u] (N) // 
+alson~,deriv#-søːn-horizStroke,soon,av,"871-1474-MLO-3, 188-1462-AGS-1",4,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alson,deriv#-søːn,soon,av,165-1420-ROX-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alsone,deriv#-søːn-e,soon,av,"41-1493-AYR-1, 131-1406-DNB-1",2,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alssone~,deriv#-søːn-e,soon,av,434-1466-STG-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alssone,deriv#-søːn-e,soon,av,473-1439-DMF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alsson,deriv#-søːn,soon,av,391-1485-FIF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alsson~,deriv#-søːn-horizStroke,soon,av,391-1485-FIF-1,1,soːn-a (ONhb),NF,soːn-a // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+alyouch~,Root±-ðøːx-horizStroke,though,cj,850-1435-PBL-1,1,θoːx (ON),NF,θoːx // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+becom,bəkøːm,become,vpt,1631-1444-ABD-1,1,bekoːm (ONhb),NF,bekoːm // 4 - <o> - [øː] (N) - NF - [oː] (N) // 
+become,bəkøːm-e,become,vpt,"1672-1447-ABD-1, 1703-1451-ABD-1, 1756-1457-ABD-1, 1769-1459-ABD-1",4,bekoːm (ONhb),NF,bekoːm // 4 - <o> - [øː] (N) - NF - [oː] (N) // 
+burd,bøːrd,board,n,"789-1489-MLO-1, 1656-1446-ABD-1, 1689-1449-ABD-1, 1079-1448-AYR-1",4,bord (OE),"HL, NF","bord // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+burd(is),bøːrd-+abbrev/#infl,board,npl,"128-1447-AGS-1, 1823-1489-FIF-1, 826-1495-MLO-1, 871-1474-MLO-1, 268-1483-PTH-2, 1087-1449-AYR-2",8,bord (OE),"HL, NF","bord // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+burde,bøːrd-e,board,n,"268-1483-PTH-1, 1656-1446-ABD-1",2,bord (OE),"HL, NF","bord // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+vmbouth,ʊmbøːθ,umboth,n,45-1490-ORK-1,1,umboð-i (ON),"NF, OSL","umboð-i // 4 - <ou> - [øː] (N) - OSL,NF - [o] (N) // "
+vnd(er)stude,ʊnd[][]støːd-e,understand,vpt,146-1428-ELO-1,1,understɑnd (ONhb),AF,understɑnd // 8 - <u> - [øː] (N) - AF - [ɑ] (N) // 
+vorde,wøːrd-e,word,n,768-1413-DNB-1,1,word (ONhb),"HL, NF","word // 2 - <o> - [øː] (N) - HL,NF - [o] (N) // "
+worde,wøːrd-e,word,n,"170-1457-AGS-1, 1689-1449-ABD-1, 1295-1468-FIF-1, 89-1443-FIF-1",4,word (ONhb),"HL, NF","word // 2 - <o> - [øː] (N) - HL,NF - [o] (N) // "
+wourde,wøːrd-e,word,n,740-1494-XST-1,1,word (ONhb),"HL, NF","word // 2 - <ou> - [øː] (N) - HL,NF - [o] (N) // "
+wourd,wøːrd,word,n,"1405-1477-AGS-1, 1239-1466-FIF-1, 9519-1482-XAP-1",3,word (ONhb),"HL, NF","word // 2 - <ou> - [øː] (N) - HL,NF - [o] (N) // "
+word,wøːrd,word,n,"786-1488-MLO-2, 806-1491-MLO-2, 170-1457-AGS-1, 1631-1444-ABD-1, 1783-1461-ABD-1, 1203-1459-FIF-1",8,word (ONhb),"HL, NF","word // 2 - <o> - [øː] (N) - HL,NF - [o] (N) // "
+wordis,wøːrd-#infl,word,npl,462-1428-XLC-2,2,word (ONhb),"HL, NF","word // 2 - <o> - [øː] (N) - HL,NF - [o] (N) // "
+wourd(is),wøːrd-+abbrev/#infl,word,npl,1239-1466-FIF-1,1,word (ONhb),"HL, NF","word // 2 - <ou> - [øː] (N) - HL,NF - [o] (N) // "
+word(is),wøːrd-+abbrev/#infl,word,npl,"80-1443-BWK-1, 1405-1477-AGS-1",2,word (ONhb),"HL, NF","word // 2 - <o> - [øː] (N) - HL,NF - [o] (N) // "
+bejound,deriv±-jøːnd,yond,pr,789-1489-MLO-1,1,jeond (ONhb),"DAS, HL, MONO, NF","jeond // 2 - <ou> - [øː] (N) - DAS,MONO,HL,NF - [eo] (N) // "
+beȝownd,deriv#-jøːnd,yond,pr,341-1459-AGS-1,1,jeond (ONhb),"DAS, HL, MONO, NF","jeond // 2 - <ow> - [øː] (N) - DAS,MONO,HL,NF - [eo] (N) // "
+stude,støːd-e,stand,vpt,"365-1436-ABD-1, 341-1459-AGS-1, 1298-1468-FIF-1, 9519-1482-XAP-1",4,stoːd (ONhb),NF,stoːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+stud,støːd,stand,vpt,"76-1442-BWK-1, 1839-1494-FIF-1, 442-1433-BWK-1, 205-1435-FIF-2, 1026-1434-AYR-1, 1288-1457-FIF-1, 1322-1479-FIF-1, 1323-1479-FIF-1, 1513-1457-PBL-1",10,stoːd (ONhb),NF,stoːd // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+coup(er),køːp[][],cooper,n,"833-1495-MLO-1, 831-1495-MLO-1",2,køyper (MD),MONO,køyper // 2 - <ou> - [øː] (N) - MONO - [øy] (N) // 
+kruk,krøːk,crook,n,"789-1489-MLO-1, 941-1494-PBL-1",2,kroːk-r (ON),NF,kroːk-r // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+krukit,krøːk-#deriv,crook,aj{o},1760-1458-ABD-1,1,kroːk-r (ON),NF,kroːk-r // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+krukkit,krøːk-#deriv,crook,aj{o},414-1480-XLC-1,1,kroːk-r (ON),NF,kroːk-r // 3 - <u> - [øː] (N) - NF - [oː] (N) // 
+dor,døːr,door,n,1501-1457-PBL-1,1,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+dur,døːr,door,n,"904-1484-PBL-1, 905-1484-PBL-1, 927-1490-PBL-1, 945-1495-PBL-1, 1572-1477-PBL-2, 1587-1486-PBL-1",7,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+dur(is),døːr-#infl,door,npl,871-1474-MLO-1,1,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+durr(is),døːr-#infl,door,npl,"830-1495-MLO-2, 1685-1449-ABD-1",3,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+dur(e),døːr-e(abbrev),door,n,"1840-1494-FIF-1, 1853-1495-FIF-1",2,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+dwr,døːr,door,n,141-1448-WLO-1,1,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+durcheyk,døːr-±Root,door,n,924-1490-PBL-1,1,dur-u (OE),"NF, OSL, SVL","dur-u // 2 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+noy(er),Root#-øːð[][],other,aj,193-1399-STG-3,3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+noy(er),Root#-øːð[][],other,n,1689-1449-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+noy(er)is,Root#-øːð[][]-#infl,other,nG,1652-1446-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y[]±toy(er),Root#-øːð[][],other,aj,778-1485-RNF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+[y]^e±toyir,Root#-øːðɪr,other,aj,1269-1479-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+>y^e>±toy(er),Root#-øːð[][],other,aj,1133-1457-AYR-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vd(er)y[s],øːð/d[][]-#infl,other,npl,480-1465-AYR-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+a±noy(er),Root#-øːð[][],other,aj,"193-1399-STG-2, 205-1435-FIF-1, 1643-1445-ABD-1, 1765-1459-ABD-1, 1511-1457-PBL-2",7,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+a±nuy(er),Root#-øːð[][],other,aj,835-1400-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <u> - [øː] (N) - NF - [oː] (N) // 
+a±nod(er),Root#-øːð/d[][],other,aj,1275-1467-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+a±nowd(er),Root#-øːð/d[][],other,aj,1282-1468-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+a±noyir,Root#-øːðɪr,other,aj,146-1428-ELO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+()furd,Root#-føːrd,ford,n{o},342-1458-AGS-1,1,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+()furde,Root#-føːrd-e,ford,n{o},"174-1446-ABD-2, 175-1400-ABD-1, 179-1400-ABD-1, 322-1434-AGS-1",5,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+furde,føːrd-e,ford,n{o},"179-1400-ABD-2, 322-1434-AGS-2",4,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+furde,føːrd-e,ford,n,"179-1400-ABD-1, 322-1434-AGS-2",3,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+furd,føːrd,ford,n,204-1425-FIF-3,3,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+furd,føːrd,ford,n{o},"712-1499-ABD-3, 149-1425-BWK-1, 702-1454-DMF-1, 414-1480-XLC-1, 340-1458-AGS-1, 342-1458-AGS-2, 1063-1443-AYR-1",10,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+fwrd,føːrd,ford,n{o},342-1458-AGS-1,1,ford (OE),"HL, NF","ford // 2 - <w> - [øː] (N) - HL,NF - [o] (N) // "
+furd(is),føːrd-+abbrev/#infl,ford,npl,1665-1452-ABD-1,1,ford (OE),"HL, NF","ford // 2 - <u> - [øː] (N) - HL,NF - [o] (N) // "
+othir,øːðɪr,either,cj,"59-1408-MLO-1, 9501-1469-XAP-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+outhir,øːðɪr,either,cj,"700-1398-MRY-1, 948-1399-MLO-1, 748-1380-XLC-1",3,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+owthir,øːðɪr,either,cj,125-1398-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+owthir(e),øːðɪr-e(abbrev),either,cj,81-1442-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+othir(e),øːðɪr-e(abbrev),either,cj,"402-1494-ABD-1, 1727-1455-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+outher,øːðər,either,cj,66-1390-BWK-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+ouy(er),øːð[][],either,cj,"87-1422-BWK-1, 270-1473-STG-1, 9510-1471-XAP-1",3,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+owd(er),øːð/d[][],either,cj,1265-1479-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+owy(er),øːð[][],either,cj,"857-1453-MLO-1, 264-1498-FIF-1, 9510-1471-XAP-1, 9519-1482-XAP-3, 9521-1482-XAP-1, 9526-1487-XAP-3",10,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],either,cj,"795-1489-MLO-2, 796-1489-MLO-1, 803-1490-MLO-1, 962-1461-PTH-1, 415-1487-AYR-1, 391-1485-FIF-1, 1327-1479-FIF-1, 1543-1470-PBL-1, 1556-1471-PBL-1, 9502-1469-XAP-2",12,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyer,øːðər,either,cj,494-1493-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir,øːðɪr,either,cj,328-1450-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],either,aj,"333-1466-AGS-1, 165-1420-ROX-1, 117-1486-PTH-1",3,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],either,pn,803-1490-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+owy(er),øːð[][],either,pn,9512-1481-XAP-1,1,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+ouy(er),øːð[][],either,pn,63-1386-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+othir,øːðɪr,either,pn,957-1449-PTH-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+owdyr,øːð/dɪr,either,pn,"778-1485-RNF-1, 709-1492-RNF-1",2,oːðer (ONhb),NF,oːðer // 1 - <ow> - [øː] (N) - NF - [oː] (N) // 
+noth(er),nøːð[][],neither,pn,3006-1461-ABD-1,1,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+nod(er),nøːð/d[][],neither,cj,1511-1457-PBL-1,1,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+noy(er),nøːð[][],neither,cj,"1833-1494-FIF-1, 781-1486-MLO-1, 1405-1477-AGS-1, 837-1473-BWK-1, 380-1466-XLC-1, 270-1473-STG-1, 728-1475-AGS-1, 112-1489-PTH-1, 107-1476-PTH-1, 261-1477-MLO-1, 263-1482-MLO-1, 468-1490-XLC-1, 469-1491-DMF-1, 1642-1445-ABD-1, 1782-1460-ABD-1, 1783-1461-ABD-1, 282-1457-AGS-1, 1511-1457-PBL-1, 1513-1457-PBL-2, 1515-1457-PBL-1, 1539-1470-PBL-1, 1587-1486-PBL-1",23,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+nothir,nøːðɪr,neither,cj,"59-1408-MLO-1, 1420-1448-AGS-1, 1641-1445-ABD-1, 1647-1445-ABD-1",4,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+nothyr,nøːðɪr,neither,cj,341-1459-AGS-1,1,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+nodir,nøːð/dɪr,neither,cj,355-1466-STG-1,1,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+nodyr,nøːð/dɪr,neither,av,1289-1468-FIF-1,1,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+noy(er)ane~,nøːð[][]-#Root,neither,cj,361-1466-DNB-1,1,noːðer (OE),NF,noːðer // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],other,pnpl,"941-1494-PBL-1, 960-1455-XST-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vthir(is),øːðɪr-+abbrev/#infl,other,pnpl,1420-1448-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+wther(is),øːðər-+abbrev/#infl,other,pnpl,747-1476-MRY-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+wy(er)is,øːð[][]-#infl,other,pnpl,"746-1482-MRY-2, 754-1498-XLC-2",4,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+vy(er)is,øːð[][]-#infl,other,pnpl,"746-1482-MRY-2, 789-1489-MLO-1, 824-1494-MLO-1, 753-1498-MLO-2, 9510-1471-XAP-3, 9515-1481-XAP-1, 9516-1481-XAP-1",11,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er),øːð[][],other,pnpl,9510-1471-XAP-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)is,øːð[][]-#infl,other,pnGpl,"27-1491-XLC-1, 196-1477-MLO-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er)is,øːð[][]-#infl,other,pnG,804-1491-MLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+kynbuyt,Root#-bøːt,boot,n,405-1495-XLC-2,2,boːt (OE),NF,boːt // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+kynbut,Root#-bøːt,boot,n,"783-1486-MLO-1, 709-1492-RNF-1, 405-1495-XLC-1",3,boːt (OE),NF,boːt // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+()nod(er),Root#-øːð/d[][],other,pn,190-1433-ARG-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+nothyr,Root#-øːðɪr,other,pn,481-1389-XLC-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+noȝyr,Root#-øːðɪr,other,pn,134-1460-WLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+noud(er),Root#-øːð/d[][],other,pn,1511-1457-PBL-1,1,oːðer (ONhb),NF,oːðer // 1 - <ou> - [øː] (N) - NF - [oː] (N) // 
+y^e±to±y(er),Root#-øːð[][],other,n,850-1435-PBL-1,1,oːðer (ONhb),NF,oːðer // 1 - <o±> - [øː] (N) - NF - [oː] (N) // 
+y^e±toy(er),Root#-øːð[][],other,n,835-1400-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+y^e±toyir,Root#-øːðɪr,other,pn,146-1428-ELO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,v,"747-1476-MRY-2, 740-1494-XST-1, 80-1443-BWK-1, 81-1442-BWK-2, 42-1497-RNF-1, 33-1488-WLO-1, 35-1497-RNF-1, 39-1489-FIF-3, 1846-1495-FIF-1, 718-1493-MLO-1, 721-1490-MLO-1, 812-1492-MLO-2, 813-1492-MLO-1, 815-1492-MLO-2, 827-1495-MLO-1, 829-1495-MLO-1, 941-1494-PBL-2, 1501-1457-PBL-2, 442-1433-BWK-1, 445-1458-BWK-1, 441-1461-BWK-1, 168-1392-STG-1, 762-1470-XLC-3, 779-1493-XLC-1, 708-1493-LNK-2, 951-1427-PTH-1, 957-1449-PTH-2, 959-1453-FIF-2, 960-1455-XST-1, 962-1461-PTH-1, 857-1453-MLO-1, 859-1454-MLO-1, 870-1471-ELO-1, 25-1489-MRY-1, 27-1491-XLC-1, 1401-1477-AGS-1, 1424-1446-AGS-1, 1408-1415-AGS-1, 1405-1477-AGS-1, 837-1473-BWK-1, 47-1450-PTH-2, 146-1428-ELO-1, 148-1416-SLK-1, 838-1472-XST-1, 704-1486-FIF-1, 486-1479-WGT-1, 394-1487-AGS-1, 411-1500-MLO-1, 368-1450-PTH-1, 449-1457-ABD-1, 451-1460-XST-1, 269-1484-XST-1, 134-1460-WLO-1, 135-1460-STG-1, 732-1466-AGS-1, 733-1478-ELO-2, 160-1360-PTH-1, 112-1489-PTH-1, 251-1457-FIF-1, 351-1489-AGS-1, 343-1478-AGS-1, 346-1478-AGS-2, 165-1420-ROX-1, 749-1483-MLO-1, 750-1483-MLO-1, 751-1483-MLO-1, 753-1498-MLO-1, 192-1497-AGS-1, 354-1465-DNB-1, 196-1477-MLO-1, 197-1483-MLO-1, 198-1497-KCD-2, 95-1468-PTH-3, 98-1469-PTH-2, 101-1470-PTH-2, 117-1486-PTH-1, 263-1482-MLO-1, 264-1498-FIF-1, 467-1486-XLC-1, 461-1407-XLC-1, 471-1495-DMF-1, 65-1390-BWK-1, 66-1390-BWK-4, 72-1405-MLO-3, 71-1401-ELO-1, 131-1406-DNB-1, 125-1398-XDI-6, 64-1385-XDI-2, 63-1386-XDI-3, 91-1385-PTH-1, 221-1437-FIF-1, 222-1436-FIF-1, 227-1437-FIF-2, 237-1440-FIF-1, 238-1440-FIF-2, 243-1441-FIF-1, 1604-1434-ABD-2, 1627-1444-ABD-1, 1650-1446-ABD-1, 1655-1446-ABD-1, 1658-1446-ABD-1, 1665-1452-ABD-1, 1737-1456-ABD-1, 1741-1456-ABD-1, 1756-1457-ABD-1, 1058-1441-AYR-1, 1063-1443-AYR-1, 1256-1466-FIF-1, 1227-1467-FIF-1, 1312-1469-FIF-1, 1313-1469-FIF-1, 1320-1470-FIF-2, 1331-1479-FIF-1, 89-1443-FIF-4, 89-1443-FIF-1, 1509-1456-PBL-2, 1524-1457-PBL-1, 1561-1477-PBL-1, 9502-1469-XAP-1, 9521-1482-XAP-1, 9526-1487-XAP-2",164,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vsjps13,"86-1407-BWK-1, 8001-1443-DURH-1, 40-1426-AYR-2, 791-1489-MLO-1, 425-1475-MLO-1, 766-1472-MLO-1, 770-1438-RNF-1, 773-1486-STG-1, 774-1493-STG-1, 700-1398-MRY-1, 957-1449-PTH-1, 480-1465-AYR-1, 414-1480-XLC-1, 371-1455-XLC-1, 161-1455-PTH-1, 344-1472-AGS-1, 189-1490-MLO-1, 452-1493-STG-1, 354-1465-DNB-1, 110-1485-XLC-1, 117-1486-PTH-1, 460-1414-DMF-1, 221-1437-FIF-1, 240-1440-FIF-1, 1769-1459-ABD-1, 1016-1433-AYR-1, 1074-1447-AYR-1, 1133-1457-AYR-1, 1218-1461-FIF-1, 142-1459-STG-1, 1508-1456-PBL-1, 1561-1477-PBL-1, 9501-1469-XAP-1",34,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vps21,"775-1497-RNF-1, 1686-1449-ABD-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doar(e),døː-#deriv,do,n,"81-1442-BWK-1, 704-1486-FIF-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dois,døː-#infl,do,vps13,"90-1442-BWK-1, 1801-1478-FIF-1, 799-1490-MLO-1, 165-1420-ROX-1, 72-1405-MLO-1, 126-1397-XDI-1, 125-1398-XDI-1, 227-1437-FIF-1, 1637-1444-ABD-1, 1667-1447-ABD-1, 1702-1451-ABD-1, 1720-1454-ABD-1, 1724-1455-ABD-1, 274-1450-AGS-1, 9501-1469-XAP-1, 9503-1469-XAP-1, 9510-1471-XAP-1",17,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dois,døː-#infl,do,vps23,"76-1442-BWK-1, 8001-1443-DURH-1, 867-1470-ELO-1, 334-1470-AGS-1, 471-1495-DMF-1, 231-1438-FIF-1, 1721-1454-ABD-1, 9510-1471-XAP-1, 9511-1481-XAP-1",9,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+done,døː-#infl,do,venpp,"740-1494-XST-1, 79-1439-BWK-3, 80-1443-BWK-1, 80-1443-BWK-2, 86-1407-BWK-2, 88-1443-FIF-2, 76-1442-BWK-2, 59-1408-MLO-1, 60-1423-FIF-1, 474-1464-WLO-1, 445-1458-BWK-1, 439-1461-BWK-3, 756-1463-XST-3, 954-1439-XLC-1, 859-1454-MLO-1, 113-1409-ELO-1, 1411-1446-AGS-1, 1416-1450-AGS-1, 1417-1450-AGS-1, 47-1450-PTH-1, 145-1419-ROX-2, 146-1428-ELO-1, 147-1431-ROX-1, 417-1498-MLO-4, 411-1500-MLO-1, 364-1425-ABD-1, 365-1436-ABD-1, 366-1437-PTH-1, 267-1472-ELO-1, 191-1437-FIF-1, 194-1405-PTH-1, 460-1414-DMF-1, 65-1390-BWK-1, 130-1410-XDI-1, 72-1405-MLO-8, 71-1401-ELO-2, 131-1406-DNB-2, 125-1398-XDI-1, 125-1398-XDI-5, 73-1406-XLC-2, 91-1385-PTH-1, 1647-1445-ABD-1, 1660-1447-ABD-1, 1680-1448-ABD-1, 1692-1450-ABD-1, 1722-1454-ABD-1, 1737-1456-ABD-1, 3001-1456-ABD-1, 1745-1456-ABD-1, 1756-1457-ABD-2, 1065-1444-AYR-1, 9511-1481-XAP-1, 9518-1482-XAP-1, 9519-1482-XAP-3, 9521-1482-XAP-5, 9522-1484-XAP-3, 9523-1484-XAP-4, 9524-1484-XAP-3, 9525-1484-XAP-3, 9526-1487-XAP-1, 9527-1487-XAP-1, 9528-1487-XAP-1",106,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"done""",døː-#infl,do,venpp,"746-1482-MRY-2, 747-1476-MRY-1, 1814-1488-FIF-1, 1842-1494-FIF-1, 1822-1489-FIF-1, 783-1486-MLO-2, 805-1491-MLO-3, 806-1491-MLO-1, 799-1490-MLO-2, 829-1495-MLO-1, 832-1495-MLO-1, 905-1484-PBL-3, 927-1490-PBL-1, 928-1491-PBL-1, 910-1484-PBL-1, 931-1491-PBL-2, 941-1494-PBL-1, 946-1496-PBL-1, 26-1490-XLC-1, 402-1494-ABD-1, 268-1483-PTH-1, 196-1477-MLO-1, 471-1495-DMF-1, 65-1390-BWK-1, 1681-1448-ABD-1, 9502-1469-XAP-1, 9510-1471-XAP-1",35,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+don~,døː-#infl,do,vpp,89-1443-FIF-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doys,døː-#infl,do,vps13,"394-1487-AGS-1, 66-1390-BWK-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dune,døː-#infl,do,venpp,"91-1385-PTH-1, 91-1385-PTH-2",3,doː (ONhb),NF,doː // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+don,døː-#infl,do,venpp,"90-1442-BWK-1, 442-1433-BWK-1, 134-1460-WLO-1, 257-1490-FIF-1, 355-1466-STG-4, 361-1466-DNB-1, 435-1466-DNB-1, 437-1466-DNB-1, 72-1405-MLO-1, 126-1397-XDI-1, 48-1450-PBL-6, 1332-1479-FIF-1, 1526-1457-PBL-1, 1527-1457-PBL-1",22,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"don""",døː-#infl,do,venpp,959-1453-FIF-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+done~,døː-#infl,do,venpp,"747-1476-MRY-1, 90-1442-BWK-1, 93-1384-FIF-1, 701-1483-ABD-2, 956-1452-AGS-3, 1405-1477-AGS-1, 146-1428-ELO-1, 402-1494-ABD-1, 410-1500-ABD-1, 365-1436-ABD-1, 139-1437-MLO-1, 1409-1459-AGS-1, 357-1499-AGS-1, 346-1478-AGS-1, 118-1494-PTH-1, 103-1472-PTH-1, 470-1494-XDI-1, 1732-1455-ABD-1, 1781-1460-ABD-1, 1063-1443-AYR-1, 1076-1448-AYR-1, 1091-1450-AYR-1, 1104-1452-AYR-2, 1122-1454-AYR-2, 1125-1455-AYR-1, 1126-1455-AYR-2, 1133-1457-AYR-1, 9510-1471-XAP-1",34,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+don[e],døː-#infl,do,venpp,123-1398-XDI-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+don~,døː-#infl,do,venpp,"88-1443-FIF-1, 829-1495-MLO-1, 778-1485-RNF-1, 709-1492-RNF-5, 951-1427-PTH-1, 868-1470-XLC-1, 869-1470-XLC-1, 871-1474-MLO-1, 394-1487-AGS-1, 401-1490-LNK-2, 253-1466-FIF-1, 332-1464-AGS-1, 453-1491-STG-1, 211-1439-FIF-2, 103-1472-PTH-1, 105-1473-PTH-2, 106-1475-PTH-2, 119-1493-PTH-1, 265-1498-ROX-1, 467-1486-XLC-1, 64-1385-XDI-1, 1642-1445-ABD-1, 1117-1453-AYR-1, 1202-1460-FIF-1, 1295-1468-FIF-1, 1298-1468-FIF-1, 1539-1470-PBL-1, 1562-1477-PBL-1, 1563-1476-PBL-1, 1572-1477-PBL-1, 9522-1484-XAP-1",39,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doin,døː-#infl,do,venpp,"231-1438-FIF-1, 237-1440-FIF-1, 238-1440-FIF-1, 243-1441-FIF-1, 279-1456-AGS-1, 294-1460-AGS-2",7,doː (ONhb),NF,doː // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+doun,døː-#infl,do,venpp,81-1442-BWK-1,1,doː (ONhb),NF,doː // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+"doun""",døː-#infl,do,venpp,959-1453-FIF-1,1,doː (ONhb),NF,doː // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+doune~,døː-#infl,do,venpp,756-1463-XST-1,1,doː (ONhb),NF,doː // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+doun~e,døː-#infl,do,venpp,346-1478-AGS-1,1,doː (ONhb),NF,doː // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+dovne,døː-#infl,do,venpp,746-1482-MRY-1,1,doː (ONhb),NF,doː // 2 - <ov> - [øː] (N) - NF - [oː] (N) // 
+downe,døː-#infl,do,venpp,464-1482-XLC-1,1,doː (ONhb),NF,doː // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+down,døː-#infl,do,venpp,1079-1448-AYR-1,1,doː (ONhb),NF,doː // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+down~,døː-#infl,do,venpp,"343-1478-AGS-1, 1239-1466-FIF-1, 1298-1468-FIF-1",3,doː (ONhb),NF,doː // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+doyn~,døː-#infl,do,venpp,"708-1493-LNK-1, 95-1468-PTH-1",2,doː (ONhb),NF,doː // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+doyn,døː-#infl,do,venpp,"386-1482-AGS-2, 221-1437-FIF-2",4,doː (ONhb),NF,doː // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+doyne,døː-#infl,do,venpp,1691-1450-ABD-2,2,doː (ONhb),NF,doː // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+do(u)n,døː-#infl,do,venpp,861-1464-PBL-1,1,doː (ONhb),NF,doː // 2 - <o(u)> - [øː] (N) - NF - [oː] (N) // 
+dwne,døː-#infl,do,venpp,"762-1470-XLC-1, 341-1459-AGS-1",2,doː (ONhb),NF,doː // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+dwne~,døː-#infl,do,venpp,341-1459-AGS-1,1,doː (ONhb),NF,doː // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+ondon~,deriv±-døː-#infl,do,venpp,1625-1443-ABD-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+vndone,deriv#-døː-#infl,do,venpp,"80-1443-BWK-1, 1416-1450-AGS-1, 182-1417-XLC-1",3,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"vndone""",deriv#-døː-#infl,do,venpp,"39-1489-FIF-1, 441-1461-BWK-1, 749-1483-MLO-1, 750-1483-MLO-1, 751-1483-MLO-1, 197-1483-MLO-1",6,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+vndon~,deriv#-døː-#infl,do,venpp,"90-1442-BWK-1, 1408-1415-AGS-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+vndoune,deriv#-døː-#infl,do,venpp,201-1404-PTH-1,1,doː (ONhb),NF,doː // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+wndo(u)ne,deriv#-døː-#infl,do,venpp,960-1455-XST-1,1,doː (ONhb),NF,doː // 2 - <o(u)> - [øː] (N) - NF - [oː] (N) // 
+wndone~,deriv#-døː-#infl,do,venpp,1401-1477-AGS-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vsjps01,"858-1454-MLO-1, 148-1416-SLK-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vsjps02,706-1429-XLC-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vsjps11,419-1428-BWK-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vsjps22,"740-1494-XST-1, 183-1492-XST-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vsjps23,"8001-1443-DURH-1, 959-1453-FIF-1, 470-1494-XDI-1, 1013-1432-AYR-1, 1042-1436-AYR-1, 9511-1481-XAP-1, 9521-1482-XAP-1",7,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vps23,"453-1491-STG-1, 355-1466-STG-1, 1666-1447-ABD-1, 1713-1453-ABD-2, 1323-1479-FIF-1",6,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vps22,1680-1448-ABD-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vps11,769-1455-PTH-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do,døː,do,vps02,"1416-1450-AGS-1, 131-1406-DNB-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+do(),døː-#Root,do,v,243-1441-FIF-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doand,døː-#infl,do,vpsp,"476-1381-XLC-1, 827-1495-MLO-1, 904-1484-PBL-1, 928-1491-PBL-1, 909-1484-PBL-1, 945-1495-PBL-1, 867-1470-ELO-2, 193-1399-STG-3, 221-1437-FIF-1, 1664-1452-ABD-1, 1013-1432-AYR-1, 1582-1484-PBL-1",15,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doande,døː-#infl,do,vpsp,168-1392-STG-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doarys,døː-#infl,do,npl,72-1405-MLO-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doar(is),døː-#infl,do,npl,"355-1466-STG-2, 48-1450-PBL-1",3,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dois,døː-#infl,do,vps02,80-1443-BWK-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dois,døː-#infl,do,vps03,"1607-1435-ABD-1, 282-1457-AGS-1",2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dois,døː-#infl,do,vps21,334-1470-AGS-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dois,døː-#infl,do,vps22,706-1429-XLC-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+dose,døː-#infl,do,vps13,126-1397-XDI-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"doyng""",døː-#deriv,do,n,1642-1445-ABD-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doynges,døː-#deriv,do,npl,63-1386-XDI-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doys,døː-#infl,do,vps23,"708-1493-LNK-1, 870-1471-ELO-1, 415-1487-AYR-1",3,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doit,døː-#infl,do,vpt,1332-1479-FIF-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+done,døː-#infl,do,v,63-1386-XDI-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+doo,døː,do,v,471-1495-DMF-1,1,doː (ONhb),NF,doː // 2 - <oo> - [øː] (N) - NF - [oː] (N) // 
+dov,døː,do,v,745-1490-NRN-1,1,doː (ONhb),NF,doː // 2 - <ov> - [øː] (N) - NF - [oː] (N) // 
+dov,døː,do,vsjps13,745-1490-NRN-1,1,doː (ONhb),NF,doː // 2 - <ov> - [øː] (N) - NF - [oː] (N) // 
+doyis,døː-#infl,do,vps03,1779-1460-ABD-1,1,doː (ONhb),NF,doː // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+du(),døː-#Root,do,v,1291-1468-FIF-1,1,doː (ONhb),NF,doː // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+duyt,døː-#infl,do,vps23,1277-1468-FIF-1,1,doː (ONhb),NF,doː // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+duyis,døː-#infl,do,vps23,1277-1468-FIF-1,1,doː (ONhb),NF,doː // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+dw,døː,do,v,"324-1464-AGS-1, 1280-1468-FIF-1",2,doː (ONhb),NF,doː // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+vndoand,deriv#-døː-#infl,do,vpsp,1412-1450-AGS-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+com,køːm,come,vpt,"1821-1488-FIF-1, 204-1425-FIF-6, 1644-1445-ABD-2, 1659-1446-ABD-1, 1322-1479-FIF-1, 1266-1480-FIF-3, 1272-1480-FIF-1, 1504-1456-PBL-1, 1509-1456-PBL-4, 1535-1470-PBL-2, 1567-1477-PBL-1",23,koːm (ONhb),NF,koːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+come,køːm-e,come,vpt,"80-1443-BWK-1, 81-1442-BWK-1, 76-1442-BWK-3, 445-1458-BWK-1, 756-1463-XST-1, 146-1428-ELO-1, 147-1431-ROX-1, 365-1436-ABD-1, 176-1446-ABD-1, 72-1405-MLO-2, 123-1398-XDI-1, 1614-1440-ABD-1, 1651-1446-ABD-1, 1667-1447-ABD-1, 1696-1450-ABD-1, 1266-1480-FIF-1",19,koːm (ONhb),NF,koːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+"come""",køːm-e,come,vpt,"1634-1444-ABD-1, 1651-1446-ABD-1",2,koːm (ONhb),NF,koːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+come~,køːm-e,come,vpt,"132-1400-LNK-1, 748-1380-XLC-1, 1784-1461-ABD-1, 1036-1435-AYR-1, 1039-1436-AYR-1, 1110-1453-AYR-1, 1122-1454-AYR-1",7,koːm (ONhb),NF,koːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+com~,køːm-horizStroke,come,vpt,"90-1442-BWK-2, 1854-1495-FIF-1, 341-1459-AGS-1, 1008-1432-AYR-1, 1018-1433-AYR-1, 1026-1434-AYR-1, 1298-1468-FIF-1, 1325-1479-FIF-1, 1527-1457-PBL-1",10,koːm (ONhb),NF,koːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+coym,køːm,come,vpt,"1205-1460-FIF-1, 1251-1471-FIF-1",2,koːm (ONhb),NF,koːm // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+co(m),køː[],come,vpt,"1507-1456-PBL-1, 1527-1457-PBL-1",2,koːm (ONhb),NF,koːm // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+ȝoma(n),jøːma[],yeoman,n,9510-1471-XAP-1,1,juŋgmæn (ONhb),"NF, OSL, SVL","juŋgmæn // 2 - <o> - [øː] (N) - SVL,NF,OSL - [u] (N) // "
+mysdoar,deriv#-døː-#deriv,do,n,125-1398-XDI-1,1,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+mysdoar(is),deriv#-døː-#deriv#infl,do,npl,125-1398-XDI-2,2,doː (ONhb),NF,doː // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+a±bofe,abøːf-e,above,pr,165-1420-ROX-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abufe,abøːf-e,above,pr,731-1481-ORK-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±bufyne,abøːfɪn-e,above,pr,835-1400-FIF-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <u> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+aboun~e,abøːn-horizStroke+e,above,pr,346-1478-AGS-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ou> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abwne~,abøːn-e,above,pr,342-1458-AGS-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <w> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abone~,abøːn-e,above,pr,1063-1443-AYR-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abovne,abøːn-e,above,pr,490-1490-ROS-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <ov> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"abone""",abøːn-e,above,pr,"804-1491-MLO-1, 813-1492-MLO-1, 816-1493-MLO-1, 266-1497-FIF-1, 1652-1446-ABD-1, 1584-1486-PBL-1",6,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+"a±bone""",abøːn-e,above,pr,736-1478-FIF-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abone,abøːn-e,above,pr,9521-1482-XAP-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abon,abøːn,above,pr,"765-1475-PBL-1, 1587-1486-PBL-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abon~,abøːn-horizStroke,above,pr,"915-1487-PBL-1, 921-1488-PBL-1, 922-1488-PBL-1, 912-1485-PBL-1, 938-1493-PBL-2, 946-1496-PBL-1, 947-1496-PBL-1, 914-1487-PBL-1, 425-1475-MLO-1, 868-1470-XLC-1, 1533-1470-PBL-2",13,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+a±boyn~,abøːn-horizStroke,above,pr,869-1470-XLC-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <oy> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abowyn~,abøːvɪn-horizStroke,above,pr,1807-1488-FIF-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abowy(n),abøːvɪn,above,pr,254-1467-FIF-1,1,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+abowin,abøːvɪn,above,pr,"402-1494-ABD-1, 165-1420-ROX-1",2,ɑːbuvɑn (OE),"NF, OSL, SVL","ɑːbuvɑn // 3 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+gud(is),gøːd-+abbrev/#infl,good,npl,"744-1488-NRN-1, 740-1494-XST-2, 743-1499-NRN-1, 741-1497-NRN-1, 128-1447-AGS-1, 80-1443-BWK-3, 4-1479-FIF-3, 60-1423-FIF-1, 61-1428-WLO-1, 1861-1494-FIF-1, 1840-1494-FIF-2, 1845-1495-FIF-1, 496-1493-MLO-3, 718-1493-MLO-1, 494-1493-MLO-1, 495-1493-MLO-1, 124-1496-MLO-2, 781-1486-MLO-1, 783-1486-MLO-1, 791-1489-MLO-4, 794-1489-MLO-1, 788-1489-MLO-1, 806-1491-MLO-5, 799-1490-MLO-1, 810-1492-MLO-1, 812-1492-MLO-1, 817-1493-MLO-1, 826-1495-MLO-1, 1528-1471-PBL-1, 759-1501-DNB-1, 769-1455-PTH-1, 771-1474-STG-1, 957-1449-PTH-7, 960-1455-XST-1, 961-1458-AGS-1, 962-1461-PTH-2, 859-1454-MLO-2, 860-1458-XLC-2, 863-1468-ELO-1, 864-1468-ELO-1, 480-1465-AYR-1, 25-1489-MRY-1, 27-1491-XLC-4, 1424-1446-AGS-1, 1421-1446-AGS-1, 838-1472-XST-2, 414-1480-XLC-1, 704-1486-FIF-4, 416-1487-XLC-1, 385-1482-ABD-2, 388-1484-ABD-1, 402-1494-ABD-1, 371-1455-XLC-1, 436-1455-PTH-1, 449-1457-ABD-1, 376-1457-ABD-1, 137-1464-WLO-2, 271-1475-MLO-1, 728-1475-AGS-1, 733-1478-ELO-3, 268-1483-PTH-2, 251-1457-FIF-1, 345-1479-AGS-1, 347-1482-AGS-1, 753-1498-MLO-4, 754-1498-XLC-1, 189-1490-MLO-1, 198-1497-KCD-1, 188-1462-AGS-1, 118-1494-PTH-1, 117-1486-PTH-1, 467-1486-XLC-3, 468-1490-XLC-1, 470-1494-XDI-1, 471-1495-DMF-1, 131-1406-DNB-6, 433-1473-STG-1, 236-1440-FIF-2, 1604-1434-ABD-4, 1656-1446-ABD-1, 1683-1449-ABD-1, 1710-1453-ABD-1, 1723-1454-ABD-1, 1726-1445-ABD-3, 1731-1455-ABD-1, 1732-1455-ABD-2, 1734-1455-ABD-1, 1738-1456-ABD-1, 1751-1457-ABD-2, 1773-1459-ABD-1, 1778-1460-ABD-1, 1779-1460-ABD-3, 1780-1460-ABD-1, 1784-1461-ABD-2, 1015-1433-AYR-1, 1032-1435-AYR-1, 1040-1436-AYR-1, 1042-1436-AYR-1, 1065-1444-AYR-1, 1091-1450-AYR-1, 1122-1454-AYR-3, 290-1459-AGS-2, 291-1460-AGS-1, 295-1460-AGS-1, 307-1468-AGS-1, 1217-1461-FIF-1, 1279-1468-FIF-2, 1310-1469-FIF-1, 1252-1471-FIF-1, 1327-1479-FIF-1, 706-1429-XLC-3, 1524-1457-PBL-1, 1535-1470-PBL-1, 1548-1471-PBL-1, 1556-1471-PBL-1, 1561-1477-PBL-2, 1563-1476-PBL-1, 9502-1469-XAP-2, 9510-1471-XAP-1, 9511-1481-XAP-2, 9512-1481-XAP-2, 9518-1482-XAP-1, 9521-1482-XAP-2, 9523-1484-XAP-1, 9524-1484-XAP-1, 9525-1484-XAP-1, 9528-1487-XAP-2",197,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+gude[],gøːd-e/#infl,good,npl,123-1398-XDI-1,1,goːd (ONhb),NF,goːd // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+rude±landis,røːd-e/±Root,rood,npl,460-1414-DMF-1,1,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+metlowm~,Root#-løːm-horizStroke,lume,n,1222-1468-FIF-1,1,ge-loːm-e (OE),NF,ge-loːm-e // 2 - <ow> - [øː] (N) - NF - [oː] (N) // 
+below[],deriv#-løːv-#deriv,love,aj,242-1440-FIF-1,1,luv-o (ONhb),"NF, OSL, SVL","luv-o // 2 - <o> - [øː] (N) - SVL,OSL,NF - [u] (N) // "
+rud[(is)],røːd-+abbrev/#infl,rood,npl,1050-1438-AYR-1,1,roːd-e (ONhb),NF,roːd-e // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forboith~,deriv#-bøːθ-horizStroke,booth,n,938-1493-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+forbuch~,deriv#-bøːθ-horizStroke,booth,n,794-1489-MLO-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forbuch,deriv#-bøːθ,booth,n,804-1491-MLO-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+forbuche,deriv#-bøːθ-e,booth,n,804-1491-MLO-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+"tolbouth""",Root#-bøːθ-backStroke,booth,n,959-1453-FIF-1,1,boːθ (ON),NF,boːθ // 2 - <ou> - [øː] (N) - NF - [oː] (N) // 
+tolbuth,Root#-bøːθ,booth,n,"1842-1494-FIF-1, 1842-1494-FIF-1, 1843-1494-FIF-1, 1845-1495-FIF-1, 1849-1495-FIF-1, 723-1495-MLO-1, 1501-1457-PBL-1, 715-1446-ABD-1, 254-1467-FIF-1, 493-1495-AGS-1, 330-1464-AGS-1, 1636-1444-ABD-1, 1652-1446-ABD-1, 1689-1449-ABD-1, 1692-1450-ABD-1, 1741-1456-ABD-1, 1792-1461-ABD-1, 1062-1442-AYR-1, 1076-1448-AYR-1, 1083-1449-AYR-1, 1087-1449-AYR-1, 1088-1449-AYR-1, 1104-1452-AYR-1, 1106-1452-AYR-1, 1117-1453-AYR-1, 1119-1453-AYR-1, 1127-1455-AYR-1, 1129-1456-AYR-2, 279-1456-AGS-1, 308-1468-AGS-2, 1541-1470-PBL-1, 1547-1471-PBL-2, 1556-1471-PBL-1, 1562-1477-PBL-1, 1563-1476-PBL-1, 1568-1477-PBL-1, 1572-1477-PBL-1",41,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolboht,Root±-bøːθ,booth,n,1025-1434-AYR-1,1,boːθ (ON),NF,boːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+tolboith,Root#-bøːθ,booth,n,933-1492-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+tolboith~,Root#-bøːθ-horizStroke,booth,n,"928-1491-PBL-2, 939-1493-PBL-1, 942-1494-PBL-1, 947-1496-PBL-1",5,boːθ (ON),NF,boːθ // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+tolboth,Root#-bøːθ,booth,n,1504-1456-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+tolboyth~,Root#-bøːθ-horizStroke,booth,n,1585-1486-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <oy> - [øː] (N) - NF - [oː] (N) // 
+tolbuch,Root#-bøːθ,booth,n,"1821-1488-FIF-1, 1777-1460-ABD-1",2,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolbucht,Root#-bøːθ,booth,n,"1823-1489-FIF-1, 1829-1489-FIF-1, 1810-1488-FIF-1, 1811-1488-FIF-1, 1816-1488-FIF-1, 1817-1488-FIF-1, 1819-1488-FIF-1, 1820-1488-FIF-1, 1833-1494-FIF-1, 1834-1494-FIF-1, 1822-1489-FIF-1, 1824-1484-FIF-1, 3007-1489-FIF-1, 1828-1489-FIF-1, 1818-1488-FIF-1",15,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolbuch~,Root#-bøːθ-horizStroke,booth,n,"1857-1494-FIF-1, 1836-1494-FIF-1, 1840-1494-FIF-1, 1841-1494-FIF-1",4,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolbuthe,Root#-bøːθ-e,booth,n,1667-1447-ABD-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolbuth^t,Root#-bøː[],booth,n,464-1482-XLC-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolbuth~,Root#-bøːθ-horizStroke,booth,n,"1854-1495-FIF-1, 1844-1494-FIF-1, 1846-1495-FIF-1, 1847-1495-FIF-1, 781-1486-MLO-1, 1614-1440-ABD-1, 1615-1440-ABD-1, 1640-1445-ABD-1, 1641-1445-ABD-1, 1655-1446-ABD-1, 1658-1446-ABD-1, 1670-1447-ABD-1, 1685-1449-ABD-1, 1718-1453-ABD-1, 1769-1459-ABD-1, 9525-1484-XAP-1",16,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolbuyth,Root#-bøːθ,booth,n,"723-1495-MLO-1, 837-1473-BWK-1",2,boːθ (ON),NF,boːθ // 2 - <uy> - [øː] (N) - NF - [oː] (N) // 
+tolbwth,Root#-bøːθ,booth,n,1627-1444-ABD-1,1,boːθ (ON),NF,boːθ // 2 - <w> - [øː] (N) - NF - [oː] (N) // 
+tolebuth,Root±-bøːθ,booth,n,462-1428-XLC-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tolebuthe,Root#-bøːθ-e,booth,n,462-1428-XLC-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+tollbuth,Root#-bøːθ,booth,n,"1644-1445-ABD-1, 1564-1477-PBL-1",2,toll (OE),SVL,toll // 2 - <u> - [øː] (N) - SVL - [o] (N) // 
+tollbwth,Root#-bøːθ,booth,n,306-1468-AGS-1,1,toll (OE),SVL,toll // 2 - <w> - [øː] (N) - SVL - [o] (N) // 
+tollboht,Root±-bøːθ,booth,n,1025-1434-AYR-1,1,toll (OE),SVL,toll // 2 - <o> - [øː] (N) - SVL - [o] (N) // 
+towbuth,Root#-bøːθ,booth,n,1838-1494-FIF-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+towbu^t,Root#-bøːθ,booth,n,"1838-1494-FIF-2, 1839-1494-FIF-1",3,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+toyboith,Root#-bøːθ-horizStroke,booth,n,1583-1486-PBL-1,1,boːθ (ON),NF,boːθ // 2 - <oi> - [øː] (N) - NF - [oː] (N) // 
+t[ol]buth,Root#-bøːθ,booth,n,354-1465-DNB-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+[]owbuthe,Root#-bøːθ-e,booth,n,1289-1468-FIF-1,1,boːθ (ON),NF,boːθ // 2 - <u> - [øː] (N) - NF - [oː] (N) // 
+a±nothir,Root#-øːðɪr,other,pn,1042-1436-AYR-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+aneothir,Root±-øːðɪr,other,pn,475-1465-WLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ane±noy(er),Root#-øːð[][],other,pn,1644-1445-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ane~oyir,Root#-øːðɪr,other,pn,329-1456-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ane~oy(er),Root±-øːð[][],other,pn,338-1492-AGS-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+anoy(er),Root#-øːð[][],other,pn,1661-1447-ABD-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toy(er),Root#-øːð[][],other,pn,"829-1495-MLO-1, 830-1495-MLO-1, 120-1392-DNB-1, 963-1462-PTH-2, 176-1446-ABD-1, 1663-1447-ABD-1",7,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toþer,Root#-øːðər,other,pn,64-1385-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toyer,Root#-øːðər,other,pn,391-1485-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ye±toyir,Root#-øːðɪr,other,pn,147-1431-ROX-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+the±toyir,Root#-øːðɪr,other,pn,64-1385-XDI-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir,øːðɪr,other,pn,"354-1465-DNB-1, 126-1397-XDI-1, 125-1398-XDI-2, 1640-1445-ABD-1, 1042-1436-AYR-1",6,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+"othir""",øːðɪr-backStroke,other,pn,959-1453-FIF-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vthir,øːðɪr,other,pn,"59-1408-MLO-1, 700-1398-MRY-1, 957-1449-PTH-1, 868-1470-XLC-1, 869-1470-XLC-1, 250-1437-FIF-2, 210-1437-FIF-2, 9502-1469-XAP-1",10,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+wthtir,øːðɪr,other,pn,354-1465-DNB-1,1,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+oyir,øːðɪr,other,pn,"709-1492-RNF-1, 63-1386-XDI-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oyir(e),øːðɪr-e(abbrev),other,pn,477-1426-AYR-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+othir(e),øːðɪr-e(abbrev),other,pn,"125-1398-XDI-1, 1655-1446-ABD-1, 1656-1446-ABD-1, 1729-1455-ABD-1",4,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vthir(e),øːðɪr-e(abbrev),other,pn,"1849-1495-FIF-1, 1628-1444-ABD-1",2,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+othyr,øːðɪr,other,pn,"770-1438-RNF-2, 99-1469-PTH-1, 462-1428-XLC-1, 91-1385-PTH-1",5,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+oȝyr,øːðɪr,other,pn,134-1460-WLO-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+other,øːðər,other,pn,"65-1390-BWK-1, 71-1401-ELO-1",2,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+od(er),øːð/d[][],other,pn,480-1465-AYR-1,1,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+vd(er),øːð/d[][],other,pn,702-1454-DMF-1,1,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+vy(er),øːð[][],other,pn,"497-1493-MLO-1, 804-1491-MLO-1, 766-1472-MLO-1, 391-1485-FIF-1, 378-1461-ABD-1, 161-1455-PTH-1, 211-1439-FIF-1, 186-1472-XLC-1",8,oːðer (ONhb),NF,oːðer // 1 - <v> - [øː] (N) - NF - [oː] (N) // 
+wy(er),øːð[][],other,pn,"724-1482-ABD-1, 27-1491-XLC-1, 161-1455-PTH-1",3,oːðer (ONhb),NF,oːðer // 1 - <w> - [øː] (N) - NF - [oː] (N) // 
+oy(er),øːð[][],other,pn,"90-1442-BWK-1, 88-1443-FIF-1, 41-1493-AYR-1, 1844-1494-FIF-1, 912-1485-PBL-1, 23-1466-ABD-1, 48-1450-PBL-1, 1634-1444-ABD-1, 1773-1459-ABD-1, 1791-1461-ABD-1, 1521-1457-PBL-1, 1556-1471-PBL-1",12,oːðer (ONhb),NF,oːðer // 1 - <o> - [øː] (N) - NF - [oː] (N) // 
+ad(er),øːð/d[][],other,pn,190-1433-ARG-1,1,oːðer (ONhb),PSE,oːðer // 1 - <a> - [øː] (N) - PSE - [oː] (N) // 
+tho^t,ðøː[],though,cj,88-1443-FIF-1,1,θoːx (ON),NF,θoːx // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+yotht,ðøːx,though,cj,116-1483-PTH-1,1,θoːx (ON),NF,θoːx // 2 - <o> - [øː] (N) - NF - [oː] (N) // 
+moder,møːdər,mother,n,495-1493-MLO-1,1,moːdər (ONhb),NF,moːdər // 2 - <o> - [øː] (N) - NF - [oː] (N) // 

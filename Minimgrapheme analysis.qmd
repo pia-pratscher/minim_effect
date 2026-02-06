@@ -1,0 +1,458 @@
+---
+title: "Minimgrapheme analysis"
+author: "Pia Pratscher"
+format: html
+---
+
+#Data Preparation
+
+```{r}
+library(tidyverse)  
+library(brms)
+library(tidybayes)
+```
+
+```{r}
+#|label: loading data 
+#renaming for typeability
+o <- read.csv("./data/lowo.csv")
+o_prec <- read.csv("./data/ɔ preceding.csv")
+o_fol <- read.csv("./data/ɔ following.csv")
+o_sur <- read.csv("./data/ɔ surrounding.csv") |> 
+   separate(Minimgrapheme, into = c("Minimgrapheme.1", "Minimgrapheme.2"), sep = ",")
+
+u <- read.csv("./data/ʊ.csv")
+u_fol <- read.csv("./data/ʊ following.csv")
+u_prec <- read.csv("./data/ʊ preceding.csv")
+u_sur <- read.csv("./data/ʊ surrounding.csv")
+
+oe <- read.csv("./data/ø.csv")
+oe_prec <- read.csv("./data/ø preceding.csv")
+oe_fol <- read.csv("./data/ø following.csv")
+oe_sur <- read.csv("./data/ø surrounding.csv")
+
+ul <- read.csv("./data/u.csv")
+ul_fol <- read.csv("./data/u following.csv")
+ul_prec <- read.csv("./data/u preceding.csv")
+
+oe_laos <- read.csv("./data/LAOS oe.csv")
+u_laos <- read.csv("./data/LAOS u.csv")|>
+  filter(!lexel == "power")
+```
+
+```{r}
+#|label: creating minim-poor dfs
+
+o_fol<- anti_join(o_fol, o_sur, by = "Spelling")
+o_prec<- anti_join(o_prec, o_sur, by = "Spelling")
+
+u_fol<- anti_join(u_fol, u_sur, by = "Spelling")
+u_prec<- anti_join(u_prec, u_sur, by = "Spelling")
+
+
+o_poor <- anti_join(o, o_prec, by = "Spelling")
+o_poor <- anti_join(o_poor, o_fol, by = "Spelling")
+o_poor <- anti_join(o_poor, o_sur, by = "Spelling")
+
+u_poor <- anti_join(u, u_sur, by = "Spelling")
+u_poor <- anti_join(u_poor, u_prec, by = "Spelling")
+u_poor <- anti_join(u_poor, u_fol, by = "Spelling")
+
+
+oe_fol<- anti_join(oe_fol, oe_sur, by = "Spelling")
+oe_prec<- anti_join(oe_prec, oe_sur, by = "Spelling")
+
+
+oe_poor <- anti_join(oe, oe_prec, by = "Spelling")
+oe_poor <- anti_join(oe_poor, oe_fol, by = "Spelling")
+oe_poor <- anti_join(oe_poor, oe_sur, by = "Spelling")
+
+ul_poor <- anti_join(ul, ul_prec, by = "Spelling")
+ul_poor <- anti_join(ul_poor, ul_fol, by = "Spelling")
+```
+
+```{r}
+#|label: putting minim-rich inflections in the right dataframe 
+#done in oe_poor should be in oe_fol
+#creates a sub data frame with only the minim inflections 
+oe_fol_infl <- oe_poor |> 
+  slice(c(539:543, 545:572, 587:590, 595:596, 600, 603))
+#deletes these rows in the original df 
+oe_poor <- oe_poor |> 
+  slice(-c(539:543, 545:572, 587:590, 595:596, 600, 603))
+#combines 
+oe_fol <- bind_rows(oe_fol, oe_fol_infl)
+```
+
+```{r}
+#|label: creating new columns to indicate minim environment (poor vs rich only) and Minim_Position (none, following, preceding and surrounding)
+
+o_poor$Minim_Position <- "none"
+o_fol$Minim_Position <- "following"
+o_prec$Minim_Position <- "preceding"
+o_sur$Minim_Position <- "surrounding"
+
+u_poor$Minim_Position <- "none"
+u_fol$Minim_Position <- "following"
+u_prec$Minim_Position <- "preceding"
+u_sur$Minim_Position <- "surrounding"
+
+o1 <- bind_rows(o_poor, o_fol)
+o2 <- bind_rows(o1, o_prec)
+o <- bind_rows(o2, o_sur)
+
+u1 <- bind_rows(u_poor, u_fol)
+u2 <- bind_rows(u1, u_prec)
+u <- bind_rows(u2, u_sur)
+
+oe_poor$Minim_Position <- "none"
+oe_fol$Minim_Position <- "following"
+oe_prec$Minim_Position <- "preceding"
+oe_sur$Minim_Position <- "surrounding"
+
+ul_poor$Minim_Position <- "none"
+ul_fol$Minim_Position <- "following"
+ul_prec$Minim_Position <- "preceding"
+
+#binding the dataframes into one big df for each vowel
+oe1 <- bind_rows(oe_poor, oe_fol)
+oe2 <- bind_rows(oe1, oe_prec)
+oe <- bind_rows(oe2, oe_sur)
+
+ul1 <- bind_rows(ul_poor, ul_fol)
+ul <- bind_rows(ul1, ul_prec)
+
+#removing abbreviations for now - only abbreviations that could affect the minim effect or vowel spelling
+ul <- ul |> 
+  filter(!Spelling %in% c("tow^n", "ho(us)", "ro(m)is", "tho(n)", "nychirto(n)", "pu(n)de", "()po(n)de", "pou(n)de", "pu(n)d(is)", "pou(n)d(is)", "pu(n)dis", "pou(n)d", "pou(n)d", "pu(n)d", "pu(n)de", "to(u)nys", "to^un", "to(u)n", "forho(us)", "po(u)nd(is)"))
+  
+oe <- oe |> 
+  filter(!Spelling %in% c("dou(m)", "duy(m)", "quhat±su(m)vthir", "abu(n)", "co(m)", "aboue(n)"))
+```
+
+```{r}
+#|label:renaming lengthy columns
+
+colnames(o)[colnames(o) == "Segments.one.block.per.source.form...scots.position...graphemic.value...sound.value..sound.type....sound.changes...source.sound.value..source.sound.type."] <- "Segments"
+colnames(o)[colnames(o) == "Texts..Text.id.Year.County.Tokens."] <- "ID"
+
+colnames(u)[colnames(u) == "Segments.one.block.per.source.form...scots.position...graphemic.value...sound.value..sound.type....sound.changes...source.sound.value..source.sound.type."] <- "Segments"
+colnames(u)[colnames(u) == "Texts..Text.id.Year.County.Tokens."] <- "ID"
+
+colnames(oe)[colnames(oe) == "Segments.one.block.per.source.form...scots.position...graphemic.value...sound.value..sound.type....sound.changes...source.sound.value..source.sound.type."] <- "Segments"
+colnames(oe)[colnames(oe) == "Texts..Text.id.Year.County.Tokens."] <- "ID"
+
+colnames(ul)[colnames(ul) == "Segments.one.block.per.source.form...scots.position...graphemic.value...sound.value..sound.type....sound.changes...source.sound.value..source.sound.type."] <- "Segments"
+colnames(ul)[colnames(ul) == "Texts..Text.id.Year.County.Tokens."] <- "ID"
+```
+
+In FITS, when searching for a specific phoneme, the resulting csv file will always have <grapheme> as the first in the Segments column. So the normal str_extract(u\$Segments, "(?\<=\<)(.\*?)(?=\>)") function works fine for vowel searches. However, if minim-rich environments are searched, <l> etc will be the first or one of the graphemes in \<.\>. This means, we need a different specifier to extract the VOWEL spelling, not simply the first spelling of each Segment line. Or, for surrounding and preceding dfs are edited manually in the source csv file
+
+```{r}
+#|label: adding a spelling only column
+o <- o |> 
+  mutate(oSpelling = str_extract(Segments, "(?<=<)(.*?)(?=>)"))
+u <- u |> 
+  mutate(uSpelling = str_extract(Segments, "(?<=<)(.*?)(?=>)"))
+oe <- oe |> 
+  mutate(oeSpelling = str_extract(Segments, "(?<=<)(.*?)(?=>)"))
+ul <- ul |> 
+  mutate(ulSpelling = str_extract(Segments, "(?<=<)(.*?)(?=>)"))
+```
+The following chunk unfolds types. FITS puts all text IDs and dates and locations in the same row, if they share their exact spelling. The following chunk separates them out so one text=one row. It also goes from type to token frequency by duplicating any rows by the number of text tokens, i.e. how often this spelling occurs in a text. It also deletes the total tokens column, since that is redundant now. Lastly, it also separates the ID column into date, location and text ID.
+
+The following oe Spellings can be found: "a"    "eo"   "eu"   "ev"   "ew"   "i"    "iw"   "o"    "o(u)" "o±"   "oi"   "oo"   "ou"   "oui"  "ov"   "ow"   "owy"  "oy"  "oyv"  "oyw"  "u"    "y" "ui"   "uv"   "uy"   "v"    "w"   "wi"   "wy"  "yo"   "yv"   "yw"
+
+The groupings should reflect the potential minim effect: 
+- One group that breaks up minims in both directions, o-type: "o", "o±", "oo", "oy", "y", "yo", "eo", "owy", "o(u)"
+- One group that breaks preceding minims, but not following: "eu", "ev", "ew", "ow", "oyv", "oyw", "yv", "yw", "oi", "ou", "oui", "ov"
+- One group that breaks following minims, but not preceding: "wy", "uy"
+- One group that continues the minim chain entirely: "i", "iw", "u", "ui", "uv", "v", "w", "wi"
+
+The following ulSpellings can be found: "ew"  "o"   "o(u" "oi"  "ol"  "ou"  "ou±" "oul" "ov"  "ovv" "ow"  "owe" "u"   "ue"  "ui"  "ul"  "ull" "uw"  "uwy" "uy"  "vv"  "w"  
+- One group that breaks up minims in both directions, o-type: "o", "o(u", "owe"
+- One group that breaks preceding minims, but not following, ow-type: "ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow"
+- One group that breaks following minims, but not preceding, uo-type : "ue", "uwy", "uy"
+- One group that continues the minim chain entirely, u-type: "u", "ui", "ul", "ull", "uw", "vv", "w"
+
+```{r}
+#|label: type to token frequency, unfolding FITS data, grouping spelling in new column
+ut <- u |> 
+    separate_rows(ID, sep = ", ") |> 
+    mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
+    uncount(Texttokens) |> 
+    select(-Total.tokens)|> 
+    separate(ID, into = c("Text", "Year", "Location"), sep = "-")|> 
+    mutate(Group = case_when(
+    uSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
+    uSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
+    uSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
+    uSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
+    TRUE ~ "Other"))
+
+
+ot <- o |>
+    separate_rows(ID, sep = ", ") |> 
+    mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
+    uncount(Texttokens) |> 
+    select(-Total.tokens)|> 
+    separate(ID, into = c("Text", "Year", "Location"), sep = "-")|> 
+    mutate(Group = case_when(
+    oSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
+    oSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
+    oSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
+    oSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
+    TRUE ~ "Other"))
+
+oet <- oe |>
+    separate_rows(ID, sep = ", ") |> 
+    mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
+    uncount(Texttokens) |> 
+    select(-Total.tokens)|> 
+    separate(ID, into = c("Text", "Year", "Location"), sep = "-") |>
+    bind_rows(oe_laos)#add laos data
+
+oet <- oet|> 
+    mutate(Group = case_when(
+    oeSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
+    oeSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
+    oeSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
+    oeSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
+    TRUE ~ "Other"))
+
+ult <- ul |>
+    separate_rows(ID, sep = ", ") |> 
+    mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
+    uncount(Texttokens) |> 
+    select(-Total.tokens)|> 
+    separate(ID, into = c("Text", "Year", "Location"), sep = "-")|>
+    bind_rows(u_laos) #add laos data
+
+ult <- ult|> 
+  mutate(Group = case_when(
+    ulSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
+    ulSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
+    ulSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
+    ulSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
+    TRUE ~ "Other"))
+```
+
+
+
+##Finding minim examples in manuscripts
+```{r}
+manuscripts_o <- ot |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7")) |> 
+  filter(!Minim_Position == "None")
+
+manuscripts_u <- ut |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
+  filter(!Minim_Position == "None")
+
+manuscripts_ul <- ult |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
+  filter(!Minim_Position == "None")
+
+manuscripts_oe <- oet |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
+  filter(!Minim_Position == "None")
+
+```
+
+
+```{r}
+#label: combining the three vowel dfs
+
+#renaming the vowel Spelling column and adding a column to indicate vowel
+ult$vSpelling <- ult$ulSpelling 
+ult <- ult |> 
+  mutate(Vowel = factor("u:"))|> 
+  select(-ulSpelling)
+
+ut$vSpelling <- ut$uSpelling
+ut <- ut |> 
+  mutate(Vowel = factor("ʊ"))|> 
+  select(-uSpelling)
+
+oet$vSpelling <- oet$oeSpelling
+oet <- oet |> 
+  mutate(Vowel = factor("ø:"))|> 
+  select(-oeSpelling)
+
+
+#combining the three vowels
+dir1 <- bind_rows(ult, oet) 
+dir3 <- bind_rows(dir1, ut)
+
+dir3$Minim_Position <- factor(dir3$Minim_Position, levels = c("none", "preceding", "following", "surrounding"))
+dir3$Group <- factor(dir3$Group, levels = c("u-type", "o-type","ow-type", "uo-type", "Other"))
+dir3$Minimgrapheme.1 <- factor(dir3$Minimgrapheme.1)
+dir3$Minimgrapheme.2 <- factor(dir3$Minimgrapheme.2)
+
+#grouping Minimgraphemes for easier comparison
+
+dir3 <- dir3 |> 
+  mutate(
+    Prec_minim = factor(case_when(
+      Minimgrapheme.1 %in% c("f", "lf", "llf") ~ "f", 
+      Minimgrapheme.1 %in% c("fl", "l", "ll") ~ "l", 
+      Minimgrapheme.1 %in% c("lm", "m") ~ "m",
+      Minimgrapheme.1 %in% c("n") ~ "n",
+      Minimgrapheme.1 %in% c("u, v") ~ "v", 
+      Minimgrapheme.1 %in% c("vv", "w") ~ "w"
+    ))
+  )|> 
+  mutate(
+    Fol_minim = factor(case_when(
+      Minimgrapheme.2 %in% c("f", "ff", "lf", "llf") ~ "f", 
+      Minimgrapheme.2 %in% c("l", "lfil", "lfill", "ll", "llfill", "lll") ~ "l",
+      Minimgrapheme.2 %in% c("lfi", "lfilli", "llfulli", "lli", "wi") ~ "i",
+      Minimgrapheme.2 %in% c("llin", "ln", "n", "nn", "win", "wn", "vn") ~ "n",
+      Minimgrapheme.2 %in% c("m", "mm") ~ "m",
+      Minimgrapheme.2 %in% c("u", "v") ~ "v", 
+      Minimgrapheme.2 %in% c("w") ~ "w"
+    ))
+  )
+
+dir3 |> 
+  filter(Fol_minim %in% c("n", "m"))|> 
+  filter(Group == "u-type")
+```
+
+
+#Models 
+The idea here is to run a model to test which grapheme(s) exert a minim effect and which don't. 
+
+categorical multinomial, predictor = spelling group (4 groups), outcome =  minim grapheme (8-12 letters)
+```{r}
+#|label: Preceding minimgrapheme model on all three vowels
+
+minimgraph1_bm <- brm(
+  Group ~ Prec_minim, 
+  family = categorical, 
+  data = dir3, 
+  cores = 4, 
+  seed = 1234, 
+  file = "./cache/minimgraph1_bm_flipped"
+)
+  
+summary(minimgraph1_bm)
+
+#epred trials
+# Create newdata frame using the levels of the fixed effect
+hmmm <- expand.grid(Prec_minim = levels(dir3$Prec_minim), Group = levels(dir3$Group)) 
+
+
+# Get expected predictions with epred_draws
+epreds1 <- minimgraph1_bm |>
+  epred_draws(newdata = hmmm)
+            
+
+# Summarise the predictions
+minimgraph1 <- epreds1 |>
+ group_by(Prec_minim, .category)|> 
+  summarise(
+    Mean_Probability = (mean(.epred)*100) |> round(1), 
+    cri_l80 = quantile((.epred*100), 0.1) |> round(1),
+    cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
+  )
+
+myplot <- plot(conditional_effects(minimgraph1_bm, categorical = TRUE), plot = FALSE)[[1]]
+myplot + 
+  labs(y = "Probability", title = "Probability of vowel spelling group after preceding minim graphemes") +
+  theme(axis.text.x = element_text(size = 15))
+```
+
+
+```{r}
+#|label: Following minimgrapheme model on all three vowels
+
+minimgraph2_bm <- brm(
+  Group ~ Fol_minim, 
+  family = categorical, 
+  data = dir3, 
+  cores = 4, 
+  seed = 1234, 
+  file = "./cache/minimgraph2_bm_flipped"
+)
+
+summary(minimgraph2_bm)
+
+#epred trials
+# Create newdata frame using the levels of the fixed effect
+whot <- expand.grid(Fol_minim = levels(dir3$Fol_minim), Group = levels(dir3$Group)) 
+
+
+# Get expected predictions with epred_draws
+epreds2 <- minimgraph2_bm |>
+  epred_draws(newdata = whot)
+            
+
+# Summarise the predictions
+minimgraph2 <- epreds2 |>
+ group_by(Fol_minim, .category)|> #.category not Group here
+  summarise(
+    Mean_Probability = (mean(.epred)*100) |> round(1), 
+    cri_l80 = quantile((.epred*100), 0.1) |> round(1),
+    cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
+  )
+
+my2plot <- plot(conditional_effects(minimgraph2_bm, categorical = TRUE), plot = FALSE)[[1]]
+my2plot + labs(y = "Probability", title = "Probability of vowel spelling group before following minim graphemes")
+
+```
+
+Can I run a model on the (probability) difference between minim-poor spellings and minim-rich spellings? 
+
+
+#Visualisation of raw data 
+
+```{r}
+#|label: colours for all
+group_colours <- c("o-type" = "skyblue",   
+                   "ow-type" = "palegreen3",
+                  "u-type" = "lightgoldenrod",      
+                  "uo-type"= "thistle",  
+                  "Other" = "grey83") 
+```
+
+```{r}
+prec3 <- dir3 |>
+  filter(!Minim_Position == "none", !is.na(Minimgrapheme.1)) |> 
+  group_by(Minimgrapheme.1, Group) |> 
+  summarise(count = n(), .groups = "drop") |>
+  group_by(Minimgrapheme.1)
+
+fol3 <- dir3 |> 
+  filter(!Minim_Position == "none", !is.na(Minimgrapheme.2)) |> 
+  group_by(Minimgrapheme.2, Group) |> 
+  summarise(count = n(), .groups = "drop") |>
+  group_by(Minimgrapheme.2) 
+
+#raw data graph
+prec3 |> 
+  ggplot(aes(Minimgrapheme.1, y = count, fill = Group)) +
+  geom_bar(stat = "identity", position = "stack", width = 0.7) +
+  labs(title = "Minimgraphemes preceding [ø:], [ʊ] and [u:]") +
+  scale_fill_manual(values = group_colours) + 
+  xlab("Minimgrapheme") + 
+  ylab("Count of spelling") 
+
+fol3 |> 
+  ggplot(aes(Minimgrapheme.2, y = count, fill = Group)) +
+  geom_bar(stat = "identity", position = "stack", width = 0.7) +
+  labs(title = "Minimgraphemes following [ø:], [ʊ] and [u:]") +
+  scale_fill_manual(values = group_colours) + 
+  xlab("Minimgrapheme") + 
+  ylab("Count of spelling") 
+```
+
+
+
+
+
+
+
+
+
+
