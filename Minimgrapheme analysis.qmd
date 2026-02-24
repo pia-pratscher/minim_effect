@@ -4,12 +4,21 @@ author: "Pia Pratscher"
 format: html
 ---
 
+open questions: 
+- should the preceding and following minims be grouped together in the differences calculations? --> group them separately and together 
+
+things to keep in mind: 
+- LAOS data is included, can be excl. (search LAOS)
+- short /ɔ/ is included in this code, even though 90something % of its spellings are <o>. The minim effect cannot be studied using this vowel, because in any environment, the spelling is nearly always <o>, i.e. the target of the minim effect. 
+
+
 #Data Preparation
 
 ```{r}
 library(tidyverse)  
 library(brms)
 library(tidybayes)
+library(purrr)
 ```
 
 ```{r}
@@ -71,6 +80,7 @@ ul_poor <- anti_join(ul, ul_prec, by = "Spelling")
 ul_poor <- anti_join(ul_poor, ul_fol, by = "Spelling")
 ```
 
+Minim-rich inflections where not automatically considered in FITS because FITS only tags roots. That means that morphemically complex words that have a minimgrapheme following a vowel at the start of the inflection had to be sorted manually. 
 ```{r}
 #|label: putting minim-rich inflections in the right dataframe 
 #done in oe_poor should be in oe_fol
@@ -121,7 +131,11 @@ oe <- bind_rows(oe2, oe_sur)
 
 ul1 <- bind_rows(ul_poor, ul_fol)
 ul <- bind_rows(ul1, ul_prec)
+```
 
+It is unclear at this stage how exactly abbreviations behave with the minim effect. Many abbreviations are marked with an additional stroke on the preceding graph, i.e. from a minim perspective, the abbreviated letter does not exist. As such, <o(u)> is likely equivalent to <o>. Also, an <n> or <m> following a vowel is often indicated by a line above the vowel. Again, this type of abbreviation would not exert a minim effect, since the minims do not exist, e.g. "pou(n)de". All these have been excluded manually from the data. 
+```{r}
+#|label: excluding abbreviations
 #removing abbreviations for now - only abbreviations that could affect the minim effect or vowel spelling
 ul <- ul |> 
   filter(!Spelling %in% c("tow^n", "ho(us)", "ro(m)is", "tho(n)", "nychirto(n)", "pu(n)de", "()po(n)de", "pou(n)de", "pu(n)d(is)", "pou(n)d(is)", "pu(n)dis", "pou(n)d", "pou(n)d", "pu(n)d", "pu(n)de", "to(u)nys", "to^un", "to(u)n", "forho(us)", "po(u)nd(is)"))
@@ -161,6 +175,8 @@ ul <- ul |>
 ```
 The following chunk unfolds types. FITS puts all text IDs and dates and locations in the same row, if they share their exact spelling. The following chunk separates them out so one text=one row. It also goes from type to token frequency by duplicating any rows by the number of text tokens, i.e. how often this spelling occurs in a text. It also deletes the total tokens column, since that is redundant now. Lastly, it also separates the ID column into date, location and text ID.
 
+
+Two examples: 
 The following oe Spellings can be found: "a"    "eo"   "eu"   "ev"   "ew"   "i"    "iw"   "o"    "o(u)" "o±"   "oi"   "oo"   "ou"   "oui"  "ov"   "ow"   "owy"  "oy"  "oyv"  "oyw"  "u"    "y" "ui"   "uv"   "uy"   "v"    "w"   "wi"   "wy"  "yo"   "yv"   "yw"
 
 The groupings should reflect the potential minim effect: 
@@ -170,14 +186,23 @@ The groupings should reflect the potential minim effect:
 - One group that continues the minim chain entirely: "i", "iw", "u", "ui", "uv", "v", "w", "wi"
 
 The following ulSpellings can be found: "ew"  "o"   "o(u" "oi"  "ol"  "ou"  "ou±" "oul" "ov"  "ovv" "ow"  "owe" "u"   "ue"  "ui"  "ul"  "ull" "uw"  "uwy" "uy"  "vv"  "w"  
+
 - One group that breaks up minims in both directions, o-type: "o", "o(u", "owe"
 - One group that breaks preceding minims, but not following, ow-type: "ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow"
 - One group that breaks following minims, but not preceding, uo-type : "ue", "uwy", "uy"
 - One group that continues the minim chain entirely, u-type: "u", "ui", "ul", "ull", "uw", "vv", "w"
 
+Further, the following chunk turns the vowel group column into factors (for the model below). The minimgraphemes are grouped as well for easier analysis with the new column names Prec_minim and Fol_minim, which are also turned into factors for model analysis. Additionally, "minim-poor" is added into these two columns for environments that have no preceding or following minimgrapheme. 
+
+As a result, the fully minim-poor environment can be used as a baseline in the models. Preceding and following minimgraphemes can be analysed separately and surrounding minimgraphemes are analysed respectively as preceding and following, i.e. there is no specialised analysis run on surrounding minimgraphemes. 
+
+Note that minim-poor category contains all graphemes that are certainly NOT exerting a minim effect, while the minimgraphemes are categorised very generously and surely contain graphemes that do not exert the minim effect. This is because I'm testing which graphemes exert the minim effect and it is better to test too much than too little. 
+
+
 ```{r}
-#|label: type to token frequency, unfolding FITS data, grouping spelling in new column
-ut <- u |> 
+#|label: type to token frequency, unfolding FITS data, grouping spelling in new column, group column as factor, grouping minimgraphemes via mutate into Prec_ and Fol_minim as factors and adding minim-poor into Prec and Fol (specifically only for environments that have neither prec nor fol minims)
+
+{ut <- u |> 
     separate_rows(ID, sep = ", ") |> 
     mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
     uncount(Texttokens) |> 
@@ -188,10 +213,36 @@ ut <- u |>
     uSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
     uSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
     uSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
-    TRUE ~ "Other"))
+    TRUE ~ "Other"))|>
+     #add minim-poor as an entry 
+    mutate(Minim_Position = ifelse(Minim_Position == "None", "none", Minim_Position))|>
+    mutate(Minimgrapheme.1 = ifelse(Minim_Position == "none", "minim-poor", Minimgrapheme.1),
+          Minimgrapheme.2 = ifelse(Minim_Position == "none", "minim-poor", Minimgrapheme.2))|> 
+  #group minimgraphemes (prec and fol)  
+  mutate(
+      Prec_minim = factor(case_when(
+      Minimgrapheme.1 %in% c("f", "lf", "llf") ~ "f", 
+      Minimgrapheme.1 %in% c("l", "ll") ~ "l", 
+      Minimgrapheme.1 %in% c("m", "lm") ~ "m",
+      Minimgrapheme.1 %in% c("n") ~ "n",
+      Minimgrapheme.1 %in% c("w") ~ "w",
+      Minimgrapheme.1 %in% c("u", "v") ~"v",
+      Minimgrapheme.1 == "minim-poor" ~ "minim-poor"), 
+      levels = c("minim-poor", "f", "l", "m", "n", "v", "w"))
+           )|> 
+    mutate(
+     Fol_minim = factor(case_when(
+      Minimgrapheme.2 %in% c("l", "ll", "lli", "llin", "ln") ~ "l",
+      Minimgrapheme.2 %in% c("n", "nn") ~ "n",
+      Minimgrapheme.2 %in% c("m", "mm") ~ "m",
+      Minimgrapheme.2 == "minim-poor" ~ "minim-poor"), 
+      levels = c("minim-poor", "l", "n", "m")
+          ))
+  ut$Group <- as.factor(ut$Group)}
 
 
-ot <- o |>
+
+{ot <- o |>
     separate_rows(ID, sep = ", ") |> 
     mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
     uncount(Texttokens) |> 
@@ -202,154 +253,138 @@ ot <- o |>
     oSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
     oSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
     oSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
-    TRUE ~ "Other"))
+    TRUE ~ "Other"))}
 
-oet <- oe |>
+
+{oet <- oe |>
     separate_rows(ID, sep = ", ") |> 
     mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
     uncount(Texttokens) |> 
     select(-Total.tokens)|> 
     separate(ID, into = c("Text", "Year", "Location"), sep = "-") |>
-    bind_rows(oe_laos)#add laos data
-
-oet <- oet|> 
+    bind_rows(oe_laos)  |> #add laos data
+    #group vowel spellings
     mutate(Group = case_when(
     oeSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
     oeSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
     oeSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
     oeSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
-    TRUE ~ "Other"))
+    TRUE ~ "Other")) |> 
+    #add minim-poor as an entry 
+    mutate(Minim_Position = ifelse(Minim_Position == "None", "none", Minim_Position))|>
+    mutate(Minimgrapheme.1 = ifelse(Minim_Position == "none", "minim-poor", Minimgrapheme.1),
+          Minimgrapheme.2 = ifelse(Minim_Position == "none", "minim-poor", Minimgrapheme.2))|> 
+  #group minimgraphemes (prec and fol)  
+  mutate(
+      Prec_minim = factor(case_when(
+      Minimgrapheme.1 %in% c("f", "lf", "llf") ~ "f", 
+      Minimgrapheme.1 %in% c("fl", "l", "ll") ~ "l", 
+      Minimgrapheme.1 %in% c("lm", "m") ~ "m",
+      Minimgrapheme.1 %in% c("n") ~ "n",
+      Minimgrapheme.1 %in% c("vv", "w") ~ "w", 
+      Minimgrapheme.1 == "minim-poor" ~ "minim-poor"), 
+      levels = c("minim-poor", "f", "l", "m", "n", "w"))
+           )|> 
+    mutate(
+     Fol_minim = factor(case_when(
+      Minimgrapheme.2 %in% c("f", "ff") ~ "f", 
+      Minimgrapheme.2 %in% c("l", "lfil", "lfill", "ll", "llfill", "lll", "lf", "llf", "lfi", "lfilli", "llfulli", "lli", "llin", "ln") ~ "l",
+      Minimgrapheme.2 %in% c("n", "nn") ~ "n",
+      Minimgrapheme.2 %in% c("m", "mm") ~ "m",
+      Minimgrapheme.2 %in% c("u", "v", "vn") ~ "v", 
+      Minimgrapheme.2 %in% c("w", "wi", "win", "wn") ~ "w",
+      Minimgrapheme.2 == "minim-poor" ~ "minim-poor"), 
+      levels = c("minim-poor", "f", "l", "n", "m", "v", "w"))
+          )
+  oet$Group <- as.factor(oet$Group)}
 
-ult <- ul |>
+{ult <- ul |>
     separate_rows(ID, sep = ", ") |> 
     mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
     uncount(Texttokens) |> 
     select(-Total.tokens)|> 
     separate(ID, into = c("Text", "Year", "Location"), sep = "-")|>
-    bind_rows(u_laos) #add laos data
-
-ult <- ult|> 
+    bind_rows(u_laos) |> #add laos data
   mutate(Group = case_when(
     ulSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
     ulSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
     ulSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
     ulSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
-    TRUE ~ "Other"))
-```
-
-
-
-##Finding minim examples in manuscripts
-```{r}
-manuscripts_o <- ot |> 
-  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7")) |> 
-  filter(!Minim_Position == "None")
-
-manuscripts_u <- ut |> 
-  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
-  filter(!Minim_Position == "None")
-
-manuscripts_ul <- ult |> 
-  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
-  filter(!Minim_Position == "None")
-
-manuscripts_oe <- oet |> 
-  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
-  filter(!Minim_Position == "None")
-
-```
-
-
-```{r}
-#label: combining the three vowel dfs
-
-#renaming the vowel Spelling column and adding a column to indicate vowel
-ult$vSpelling <- ult$ulSpelling 
-ult <- ult |> 
-  mutate(Vowel = factor("u:"))|> 
-  select(-ulSpelling)
-
-ut$vSpelling <- ut$uSpelling
-ut <- ut |> 
-  mutate(Vowel = factor("ʊ"))|> 
-  select(-uSpelling)
-
-oet$vSpelling <- oet$oeSpelling
-oet <- oet |> 
-  mutate(Vowel = factor("ø:"))|> 
-  select(-oeSpelling)
-
-
-#combining the three vowels
-dir1 <- bind_rows(ult, oet) 
-dir3 <- bind_rows(dir1, ut)
-
-dir3$Minim_Position <- factor(dir3$Minim_Position, levels = c("none", "preceding", "following", "surrounding"))
-dir3$Group <- factor(dir3$Group, levels = c("u-type", "o-type","ow-type", "uo-type", "Other"))
-dir3$Minimgrapheme.1 <- factor(dir3$Minimgrapheme.1)
-dir3$Minimgrapheme.2 <- factor(dir3$Minimgrapheme.2)
-
-#grouping Minimgraphemes for easier comparison
-
-dir3 <- dir3 |> 
+    TRUE ~ "Other"))|> 
+      #add minim-poor as an entry 
+    mutate(Minim_Position = ifelse(Minim_Position == "None", "none", Minim_Position))|>
+    mutate(Minimgrapheme.1 = ifelse(Minim_Position == "none", "minim-poor", Minimgrapheme.1),
+          Minimgrapheme.2 = ifelse(Minim_Position == "none", "minim-poor", Minimgrapheme.2))|> 
+  #group minimgraphemes (prec and fol)  
   mutate(
-    Prec_minim = factor(case_when(
-      Minimgrapheme.1 %in% c("f", "lf", "llf") ~ "f", 
-      Minimgrapheme.1 %in% c("fl", "l", "ll") ~ "l", 
-      Minimgrapheme.1 %in% c("lm", "m") ~ "m",
+      Prec_minim = factor(case_when(
+      Minimgrapheme.1 %in% c("f") ~ "f", 
+      Minimgrapheme.1 %in% c("l") ~ "l", 
+      Minimgrapheme.1 %in% c("m") ~ "m",
       Minimgrapheme.1 %in% c("n") ~ "n",
-      Minimgrapheme.1 %in% c("u, v") ~ "v", 
-      Minimgrapheme.1 %in% c("vv", "w") ~ "w"
-    ))
-  )|> 
-  mutate(
-    Fol_minim = factor(case_when(
+      Minimgrapheme.1 %in% c("w") ~ "w", 
+      Minimgrapheme.1 == "minim-poor" ~ "minim-poor"), 
+      levels = c("minim-poor", "f", "l", "m", "n", "w"))
+           )|> 
+    mutate(
+     Fol_minim = factor(case_when(
       Minimgrapheme.2 %in% c("f", "ff", "lf", "llf") ~ "f", 
-      Minimgrapheme.2 %in% c("l", "lfil", "lfill", "ll", "llfill", "lll") ~ "l",
-      Minimgrapheme.2 %in% c("lfi", "lfilli", "llfulli", "lli", "wi") ~ "i",
-      Minimgrapheme.2 %in% c("llin", "ln", "n", "nn", "win", "wn", "vn") ~ "n",
-      Minimgrapheme.2 %in% c("m", "mm") ~ "m",
-      Minimgrapheme.2 %in% c("u", "v") ~ "v", 
-      Minimgrapheme.2 %in% c("w") ~ "w"
-    ))
-  )
-
-dir3 |> 
-  filter(Fol_minim %in% c("n", "m"))|> 
-  filter(Group == "u-type")
+      Minimgrapheme.2 %in% c("l", "lf", "lfi", "lfil", "lfill", "lfilli", "ll", "llf", "llfill", "llfulli", "lll") ~ "l",
+      Minimgrapheme.2 %in% c("n", "nn") ~ "n",
+      Minimgrapheme.2 %in% c("m") ~ "m",
+      Minimgrapheme.2 == "minim-poor" ~ "minim-poor"), 
+      levels = c("minim-poor", "f", "l", "n", "m")
+          ))
+  ult$Group <- as.factor(ult$Group)}
 ```
-
 
 #Models 
+I think the approach should be: 
+- run a total of 6 models - 3 vowels and preceding and following minims
+- that gives 3 results each for prec and fol
+- calculate the difference scores from the baseline for all 6
+- take the mean of the difference scores for preceding (3) and following (3)
+- this should show the minim effect 
+
+
 The idea here is to run a model to test which grapheme(s) exert a minim effect and which don't. 
 
-categorical multinomial, predictor = spelling group (4 groups), outcome =  minim grapheme (8-12 letters)
-```{r}
-#|label: Preceding minimgrapheme model on all three vowels
+categorical multinomial, predictor = spelling group (5 groups), outcome =  minim grapheme (8-12 letters)
 
-minimgraph1_bm <- brm(
+One model is run on each vowel. The minim-poor environment is set as the baseline spelling and the minim graphemes are the different levels (8-12). This results in a model that shows the difference between the baseline (minim-poor) spelling convention of a vowel, and comparative 
+
+###/ø:/-preceding DONE
+```{r}
+#|label: preceding minims and /ø:/  DONE
+
+#adding minim-poor into preceding and following minimgrapheme columns so they can be included in the model and adding surrounding 
+
+oet <- oet |> 
+  filter(!Group == "Other")
+
+oe_prec <- brm(
   Group ~ Prec_minim, 
   family = categorical, 
-  data = dir3, 
+  data = oet, 
   cores = 4, 
   seed = 1234, 
-  file = "./cache/minimgraph1_bm_flipped"
+  file = "./cache/oe_prec"
 )
-  
-summary(minimgraph1_bm)
+
+summary(oe_prec)
 
 #epred trials
 # Create newdata frame using the levels of the fixed effect
-hmmm <- expand.grid(Prec_minim = levels(dir3$Prec_minim), Group = levels(dir3$Group)) 
+oe_prec_merge <- expand.grid(Prec_minim = levels(oet$Prec_minim), Group = levels(oet$Group)) 
 
 
 # Get expected predictions with epred_draws
-epreds1 <- minimgraph1_bm |>
-  epred_draws(newdata = hmmm)
+epreds_prec_oe <- oe_prec |>
+  epred_draws(newdata = oe_prec_merge)
             
 
 # Summarise the predictions
-minimgraph1 <- epreds1 |>
+oe_prec_results <- epreds_prec_oe|>
  group_by(Prec_minim, .category)|> 
   summarise(
     Mean_Probability = (mean(.epred)*100) |> round(1), 
@@ -357,53 +392,481 @@ minimgraph1 <- epreds1 |>
     cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
   )
 
-myplot <- plot(conditional_effects(minimgraph1_bm, categorical = TRUE), plot = FALSE)[[1]]
+myplot <- plot(conditional_effects(oe_prec, categorical = TRUE), plot = FALSE)[[1]]
 myplot + 
-  labs(y = "Probability", title = "Probability of vowel spelling group after preceding minim graphemes") +
+  labs(y = "Probability", title = "Probability of /ø:/ spelling after (non) minim graphemes") +
   theme(axis.text.x = element_text(size = 15))
 ```
-
-
+###/ø:/-following DONE
 ```{r}
-#|label: Following minimgrapheme model on all three vowels
+#|label: following minims /ø:/ DONE 
 
-minimgraph2_bm <- brm(
+oe_fol <- brm(
   Group ~ Fol_minim, 
   family = categorical, 
-  data = dir3, 
+  data = oet, 
   cores = 4, 
   seed = 1234, 
-  file = "./cache/minimgraph2_bm_flipped"
+  file = "./cache/oe_fol"
 )
 
-summary(minimgraph2_bm)
+summary(oe_fol)
 
 #epred trials
 # Create newdata frame using the levels of the fixed effect
-whot <- expand.grid(Fol_minim = levels(dir3$Fol_minim), Group = levels(dir3$Group)) 
+oe_fol_merge <- expand.grid(Fol_minim = levels(oet$Fol_minim), Group = levels(oet$Group)) 
 
 
 # Get expected predictions with epred_draws
-epreds2 <- minimgraph2_bm |>
-  epred_draws(newdata = whot)
+epreds_oe_fol <- oe_fol |>
+  epred_draws(newdata = oe_fol_merge)
             
 
 # Summarise the predictions
-minimgraph2 <- epreds2 |>
- group_by(Fol_minim, .category)|> #.category not Group here
+oe_fol_results <- epreds_oe_fol |>
+ group_by(Fol_minim, .category)|> 
   summarise(
     Mean_Probability = (mean(.epred)*100) |> round(1), 
     cri_l80 = quantile((.epred*100), 0.1) |> round(1),
     cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
   )
 
-my2plot <- plot(conditional_effects(minimgraph2_bm, categorical = TRUE), plot = FALSE)[[1]]
-my2plot + labs(y = "Probability", title = "Probability of vowel spelling group before following minim graphemes")
+myplot <- plot(conditional_effects(oe_fol, categorical = TRUE), plot = FALSE)[[1]]
+myplot + 
+  labs(y = "Probability", title = "Probability of /ø:/ spelling before (non)minim graphemes") +
+  theme(axis.text.x = element_text(size = 15))
 
 ```
 
-Can I run a model on the (probability) difference between minim-poor spellings and minim-rich spellings? 
+###/u:/-preceding DONE
+```{r}
+#|label: preceding minims and /u:/ 
 
+#adding minim-poor into preceding and following minimgrapheme columns so they can be included in the model and adding surrounding 
+
+ul_prec <- brm(
+  Group ~ Prec_minim, 
+  family = categorical, 
+  data = ult, 
+  cores = 4, 
+  seed = 1234, 
+  file = "./cache/ul_prec"
+)
+
+summary(ul_prec)
+
+#epred trials
+# Create newdata frame using the levels of the fixed effect
+ul_prec_merge <- expand.grid(Prec_minim = levels(ult$Prec_minim), Group = levels(ult$Group)) 
+
+
+# Get expected predictions with epred_draws
+ul_prec_preds <- ul_prec |>
+  epred_draws(newdata = ul_prec_merge)
+            
+
+# Summarise the predictions
+ul_prec_results <- ul_prec_preds|>
+ group_by(Prec_minim, .category)|> 
+  summarise(
+    Mean_Probability = (mean(.epred)*100) |> round(1), 
+    cri_l80 = quantile((.epred*100), 0.1) |> round(1),
+    cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
+  )
+
+myplot <- plot(conditional_effects(ul_prec, categorical = TRUE), plot = FALSE)[[1]]
+myplot + 
+  labs(y = "Probability", title = "Probability of /u:/ spelling after (non) minim graphemes") +
+  theme(axis.text.x = element_text(size = 15))
+```
+
+###/u:/-following DONE
+```{r}
+#|label: following minims and /u:/ 
+
+#adding minim-poor into preceding and following minimgrapheme columns so they can be included in the model and adding surrounding 
+
+ul_fol <- brm(
+  Group ~ Fol_minim, 
+  family = categorical, 
+  data = ult, 
+  cores = 4, 
+  seed = 1234, 
+  file = "./cache/ul_fol"
+)
+
+summary(ul_fol)
+
+#epred trials
+# Create newdata frame using the levels of the fixed effect
+ul_fol_merge <- expand.grid(Fol_minim = levels(ult$Fol_minim), Group = levels(ult$Group)) 
+
+
+# Get expected predictions with epred_draws
+ul_fol_preds <- ul_fol |>
+  epred_draws(newdata = ul_fol_merge)
+            
+
+# Summarise the predictions
+ul_fol_results <- ul_fol_preds|>
+ group_by(Fol_minim, .category)|> 
+  summarise(
+    Mean_Probability = (mean(.epred)*100) |> round(1), 
+    cri_l80 = quantile((.epred*100), 0.1) |> round(1),
+    cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
+  )
+
+myplot <- plot(conditional_effects(ul_fol, categorical = TRUE), plot = FALSE)[[1]]
+myplot + 
+  labs(y = "Probability", title = "Probability of /u:/ spelling before (non) minim graphemes") +
+  theme(axis.text.x = element_text(size = 15))
+```
+
+###/ʊ/-preceding DONE
+```{r}
+#|label: preceding minims and /ʊ/ 
+
+#adding minim-poor into preceding and following minimgrapheme columns so they can be included in the model and adding surrounding 
+
+u_prec <- brm(
+  Group ~ Prec_minim, 
+  family = categorical, 
+  data = ut, 
+  cores = 4, 
+  seed = 1234, 
+  file = "./cache/u_prec"
+)
+
+summary(u_prec)
+
+#epred trials
+# Create newdata frame using the levels of the fixed effect
+u_prec_merge <- expand.grid(Prec_minim = levels(ut$Prec_minim), Group = levels(ut$Group)) 
+
+
+# Get expected predictions with epred_draws
+u_prec_preds <- u_prec |>
+  epred_draws(newdata = u_prec_merge)
+            
+
+# Summarise the predictions
+u_prec_results <- u_prec_preds|>
+ group_by(Prec_minim, .category)|> 
+  summarise(
+    Mean_Probability = (mean(.epred)*100) |> round(1), 
+    cri_l80 = quantile((.epred*100), 0.1) |> round(1),
+    cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
+  )
+
+myplot <- plot(conditional_effects(u_prec, categorical = TRUE), plot = FALSE)[[1]]
+myplot + 
+  labs(y = "Probability", title = "Probability of /ʊ/ spelling after (non) minim graphemes") +
+  theme(axis.text.x = element_text(size = 15))
+```
+
+###/ʊ/-following DONE
+```{r}
+#|label: following minims and /ʊ/ 
+
+#adding minim-poor into preceding and following minimgrapheme columns so they can be included in the model and adding surrounding 
+
+u_fol <- brm(
+  Group ~ Fol_minim, 
+  family = categorical, 
+  data = ut, 
+  cores = 4, 
+  seed = 1234, 
+  file = "./cache/u_fol"
+)
+
+summary(u_fol)
+
+#epred trials
+# Create newdata frame using the levels of the fixed effect
+u_fol_merge <- expand.grid(Fol_minim = levels(ut$Fol_minim), Group = levels(ut$Group)) 
+
+
+# Get expected predictions with epred_draws
+u_fol_preds <- u_fol |>
+  epred_draws(newdata = u_fol_merge)
+            
+
+# Summarise the predictions
+u_fol_results <- u_fol_preds|>
+ group_by(Fol_minim, .category)|> 
+  summarise(
+    Mean_Probability = (mean(.epred)*100) |> round(1), 
+    cri_l80 = quantile((.epred*100), 0.1) |> round(1),
+    cri_u80 = quantile((.epred*100), 0.9) |> round(1), 
+  )
+
+myplot <- plot(conditional_effects(u_fol, categorical = TRUE), plot = FALSE)[[1]]
+myplot + 
+  labs(y = "Probability", title = "Probability of /ʊ/ spelling before (non) minim graphemes") +
+  theme(axis.text.x = element_text(size = 15))
+```
+
+
+#Difference calculation
+The difference calculation is done by excluding the Other spelling category (since it doesn't tell us anything about the minim effect).
+Next, a reference df is created using only the minim-poor spelling convention of the vowel - this is the spelling of the vowel without any minim effect at play. Then, a df for the minim-rich environments is created - this will be compared to the reference. 
+
+The function 'baseline' compares the minim-rich df ('rich') to the reference df ('refernce'). Baseline_lookup is defined as the reference df, selectig the spelling group, Mean probability and CrI for minim-poor environments. Next, the baseline_lookup is left_joined by category (i.e. spelling group), with the added added reference baseline, to distinguish minim-poor from rich environments. Using mutate, the Mean probabilities (and CrI) of the baseline are deducted from the individual graphemes. The result is mutated into new columns for each grapheme ending in _Diff, providing the difference in vowel spelling depending on the preceding/following grapheme. Defining the function allows me to reuse the function for all 6 difference calculations without having to define it each time. 
+
+The difference score solves the issue of the different baseline vowel spellings. The diff score simply indicates how much more often a spelling occurs in a specific minim-rich environment. A high positive diff score indicates a stronger minim effect, a diff score = or < 0 shows no minim effect.
+
+As a final step, the preceding difference scores and the following difference scores are summarised in tables and lollipop graphs.
+
+```{r}
+#|label: difference calculation function 
+
+difference <- function(rich, reference) {
+  reference_lookup <- reference |> 
+    select(ends_with("_minim"), .category, Mean_Probability, cri_l80, cri_u80) |> 
+    filter(if_any(ends_with("_minim"), ~ .== "minim-poor"))
+
+diff <- rich |> 
+    left_join(
+      reference_lookup, 
+      by = ".category", 
+      suffix = c("", "_baseline")
+    ) |> 
+    mutate(
+      Mean_Probability_Diff = Mean_Probability - Mean_Probability_baseline,
+      cri_l80_Diff = cri_l80 - cri_l80_baseline,
+      cri_u80_Diff = cri_u80 - cri_u80_baseline
+    ) |> 
+    select(.category, Mean_Probability_Diff, cri_l80_Diff,cri_u80_Diff)
+  return(diff)
+}
+```
+
+###DIFF Prec oe DONE
+```{r}
+#|label: calculating difference scores for prec oe 
+
+#filtering out Other because this category doesn't tell us anything about the minim effect. 
+oe_prec_results <- oe_prec_results |> 
+  filter(!.category == "Other")
+
+#creating a minim-poor reference df for oe_prec (this is the vowel spelling w/o a minim effect)
+reference_oe_prec <- oe_prec_results |>
+  filter(Prec_minim == "minim-poor")  
+
+#creating the df for oe_prec minim-rich environment
+rich_oe_prec <- oe_prec_results |>
+  filter(!Prec_minim == "minim-poor")
+
+oe_prec_diff <- as.data.frame(difference(rich_oe_prec, reference_oe_prec))
+```
+
+
+###DIFF Fol oe DONE 
+```{r}
+#|label: calculating difference scores for fol oe 
+
+#calculating the difference scores by subtracting each intercept from the baseline 
+oe_fol_results <- oe_fol_results |> 
+  filter(!.category == "Other")
+
+reference_oe_fol <- oe_fol_results |> 
+  filter(Fol_minim == "minim-poor")  
+
+rich_oe_fol <- oe_fol_results |> 
+  filter(!Fol_minim == "minim-poor")
+
+oe_fol_diff <- as.data.frame(difference(rich_oe_fol, reference_oe_fol))
+```
+###DIFF Prec /u:/ DONE
+```{r}
+#|label: calculating difference scores for prec oe 
+
+#filtering out Other because this category doesn't tell us anything about the minim effect. 
+ul_prec_results <- ul_prec_results |> 
+  filter(!.category == "Other")
+
+#creating a minim-poor reference df for oe_prec (this is the vowel spelling w/o a minim effect)
+reference_ul_prec <- ul_prec_results |>
+  filter(Prec_minim == "minim-poor")  
+
+#creating the df for oe_prec minim-rich environment
+rich_ul_prec <- ul_prec_results |>
+  filter(!Prec_minim == "minim-poor")
+
+ul_prec_diff <- as.data.frame(difference(rich_ul_prec, reference_ul_prec))
+```
+
+###DIFF Fol/u:/ DONE
+```{r}
+#|label: calculating difference scores for fol oe 
+
+#calculating the difference scores by subtracting each intercept from the baseline 
+ul_fol_results <- ul_fol_results |> 
+  filter(!.category == "Other")
+
+reference_ul_fol <- ul_fol_results |> 
+  filter(Fol_minim == "minim-poor")  
+
+rich_ul_fol <- ul_fol_results |> 
+  filter(!Fol_minim == "minim-poor")
+
+ul_fol_diff <- as.data.frame(difference(rich_ul_fol, reference_ul_fol))
+```
+
+###DIFF Prec /ʊ/ DONE
+```{r}
+#|label: calculating difference scores for prec oe 
+
+#filtering out Other because this category doesn't tell us anything about the minim effect. 
+u_prec_results <- u_prec_results |> 
+  filter(!.category == "Other")
+
+#creating a minim-poor reference df for oe_prec (this is the vowel spelling w/o a minim effect)
+reference_u_prec <- u_prec_results |>
+  filter(Prec_minim == "minim-poor")  
+
+#creating the df for oe_prec minim-rich environment
+rich_u_prec <- u_prec_results |>
+  filter(!Prec_minim == "minim-poor")
+
+u_prec_diff <- as.data.frame(difference(rich_u_prec, reference_u_prec))
+```
+
+
+###DIFF Fol /ʊ/ DONE
+```{r}
+#|label: calculating difference scores for fol u 
+
+#calculating the difference scores by subtracting each intercept from the baseline 
+u_fol_results <- u_fol_results |> 
+  filter(!.category == "Other")
+
+reference_u_fol <- u_fol_results |> 
+  filter(Fol_minim == "minim-poor")  
+
+rich_u_fol <- u_fol_results |> 
+  filter(!Fol_minim == "minim-poor")
+
+u_fol_diff <- as.data.frame(difference(rich_u_fol, reference_u_fol))
+```
+
+As a next step, it'd be great to calculate the average of the difference scores caused by each grapheme, i.e. /oe:/ <n> +20% <o>, -40% <u>
+
+
+
+```{r}
+#|label: mean across following dfs
+
+joined_fol <- reduce(list(u_fol_diff, ul_fol_diff, oe_fol_diff), full_join, by = c("Fol_minim", ".category"), suffix = c(".ul",".oe"))
+
+fol_mean_diff <- joined_fol |>
+  mutate(MPM = rowMeans(across(starts_with("Mean_Probability")), na.rm = TRUE),
+         M_cri_l80 = rowMeans(across(starts_with("cri_l80")), na.rm = TRUE), 
+        M_cri_u80 = rowMeans(across(starts_with("cri_u80")), na.rm = TRUE)
+           ) |> 
+  select(Fol_minim, .category, MPM, M_cri_l80, M_cri_u80)
+                
+```
+
+```{r}
+#|label: mean across preceding dfs
+
+joined_prec <- reduce(list(u_prec_diff, ul_prec_diff, oe_prec_diff), full_join, by = c("Prec_minim", ".category"), suffix = c(".ul",".oe"))
+
+prec_mean_diff <- joined_prec |>
+  mutate(MPM = rowMeans(across(starts_with("Mean_Probability")), na.rm = TRUE),
+         M_cri_l80 = rowMeans(across(starts_with("cri_l80")), na.rm = TRUE), 
+        M_cri_u80 = rowMeans(across(starts_with("cri_u80")), na.rm = TRUE)
+           ) |> 
+  select(Prec_minim, .category, MPM, M_cri_l80, M_cri_u80)
+                
+```
+
+
+```{r}
+#|label: mean across preceding dfs
+
+
+
+```
+
+
+
+
+
+##Visualising differences - prec and fol 
+
+In all these visualisation, the uo-type can be safely omitted because it shows no increase or decrease across the board. 
+
+```{r}
+#insert V_prec_diff 
+
+u_prec_diff |> 
+  filter(!.category == "uo-type")|> 
+ggplot(aes(Prec_minim, Mean_Probability_Diff, colour = .category)) +
+  geom_point(size=4) +
+  geom_segment(aes(x=Prec_minim, xend=Prec_minim, y=0, yend=Mean_Probability_Diff), colour="black", alpha = 0.5) +
+  theme_light() +
+  theme(
+    panel.grid.major.x = element_blank(),
+    panel.border = element_blank(),
+    axis.ticks.x = element_blank()
+  ) +
+  xlab("Preceding Grapheme") +
+  ylab("Probability Difference to minim-poor")
+
+
+
+u_fol_diff |> 
+  filter(!.category == "uo-type")|> 
+ggplot(aes(Fol_minim, Mean_Probability_Diff, colour = .category)) +
+  geom_point(size=4) +
+  geom_segment(aes(x=Fol_minim, xend=Fol_minim, y=0, yend=Mean_Probability_Diff), colour="black", alpha = 0.5) +
+  theme_light() +
+  theme(
+    panel.grid.major.x = element_blank(),
+    panel.border = element_blank(),
+    axis.ticks.x = element_blank()
+  ) +
+  xlab("Preceding Grapheme") +
+  ylab("Probability Difference to minim-poor")
+
+
+#visualising 3V following differences 
+fol_mean_diff|> 
+  filter(!.category == "uo-type")|> 
+  filter(!.category == "ow-type")|> 
+  ggplot(aes(Fol_minim, MPM, colour = .category)) +
+  geom_point(size=4) +
+  geom_segment(aes(x=Fol_minim, xend=Fol_minim, y=0, yend=MPM), colour="black", alpha = 0.5) +
+  theme_light() +
+  theme(
+    panel.grid.major.x = element_blank(),
+    panel.border = element_blank(),
+    axis.ticks.x = element_blank()
+  ) +
+  xlab("Following Grapheme") +
+  ylab("Probability Difference to minim-poor")
+
+
+#visualising 3V preceding differences 
+prec_mean_diff|> 
+  filter(!.category == "uo-type")|> 
+  filter(!.category == "ow-type")|> 
+  ggplot(aes(Prec_minim, MPM, colour = .category)) +
+  geom_point(size=4) +
+  geom_segment(aes(x=Prec_minim, xend=Prec_minim, y=0, yend=MPM), colour="black", alpha = 0.5) +
+  theme_light() +
+  theme(
+    panel.grid.major.x = element_blank(),
+    panel.border = element_blank(),
+    axis.ticks.x = element_blank()
+  ) +
+  xlab("Preceding Grapheme") +
+  ylab("Probability Difference to minim-poor")
+
+
+```
 
 #Visualisation of raw data 
 
@@ -448,6 +911,25 @@ fol3 |>
 ```
 
 
+#Finding minim examples in manuscripts
+```{r}
+manuscripts_o <- ot |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7")) |> 
+  filter(!Minim_Position == "None")
+
+manuscripts_u <- ut |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
+  filter(!Minim_Position == "None")
+
+manuscripts_ul <- ult |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
+  filter(!Minim_Position == "None")
+
+manuscripts_oe <- oet |> 
+  filter(Text %in% c("6995", "6997", "6998", "1601", "1609", "33", "35", "36", "39", "4", "40", "41", "5", "6", "7"))|> 
+  filter(!Minim_Position == "None")
+
+```
 
 
 
