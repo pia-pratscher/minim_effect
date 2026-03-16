@@ -21,7 +21,6 @@ library(brms)
 library(posterior)
 library(bayesplot)
 library(tidybayes)
-library(purrr)
 ```
 
 ```{r}
@@ -335,14 +334,6 @@ Note that minim-poor category contains all graphemes that are certainly NOT exer
 ```
 
 #Models 
-I think the approach should be: 
-- run a total of 6 models - 3 vowels and preceding and following minims
-- that gives 3 results each for prec and fol
-- calculate the difference scores from the baseline for all 6
-- take the mean of the difference scores for preceding (3) and following (3)
-- this should show the minim effect 
-
-
 The idea here is to run a model to test which grapheme(s) exert a minim effect and which don't. 
 
 categorical multinomial, predictor = spelling group (5 groups), outcome =  minim grapheme (8-12 letters)
@@ -497,56 +488,6 @@ epreds_u |>
   summarise(mean = mean(.epred))
 ```
 
-##big model 
-xy: current issue is that the omitted minims didn't actually delete
-trying one big model again, with three intercepts
-- uo-type omitted (55 tokens out of c16,000)
-- <v> is omitted for /u:/, <w> too 
-- <w> is be omitted for /u/ 
-
-```{r}
-ut$Vowel <- "ʊ"
-ult$Vowel <- "u:"
-oet$Vowel <- "ø:"
-
-ut <- ut |> 
-  filter(!minim == "w")
-
-ult <- ult |> 
-  filter(!minim %in% c("v", "w"))
-  
-
-u_ul <- bind_rows(ut, ult)
-vowels3 <- bind_rows(u_ul, oet)
-
-levels(vowels3$minim)
-
-vowels3 <- vowels3 |> 
-  filter(!Group %in% c("Other", "uo-type"))
-
-vowels3$Group <- droplevels(vowels3$Group)
-vowels3$minim <- droplevels(vowels3$minim)
-
-vowels3$Vowel <- as.factor(vowels3$Vowel)
-
-
-vowels3 |> 
-  group_by(minim)|> 
-  summarise(n())
-
-v3_bm <- brm(
-  Group ~ minim * Vowel, 
-  family = categorical, 
-  data = vowels3, 
-  cores = 4, 
-  seed = 1234, 
-  file = "./cache/vowels3_no_uo_updated_ul_u"
-  )
-
-summary(v3_bm)
-
-```
-
 
 #Difference calculation
 Corrected approach: 
@@ -621,7 +562,6 @@ u_diff |>
 ###difference average 
 calculate the average between the differences - 
 
-xy issue: I can't calculate the mean by row because I have different number of rows! 
 ```{r}
 #|label: difference average
 
@@ -629,59 +569,60 @@ xy issue: I can't calculate the mean by row because I have different number of r
 u_ul <- full_join(u_diff, ul_diff, by = c("minim", ".category", ".draw"))
 big3 <- full_join(u_ul, oe_diff, by = c("minim", ".category", ".draw"))
 
+#caching the calculation outcome - it takes forever
 #big_3 <- big3 |> 
  # rowwise() |> 
   #mutate(mean = mean(c_across(c(u_diff, ul_diff, oe_diff)), na.rm = T)) |> 
   #ungroup() 
-
 #saveRDS(big_3, "./cache/big_3.rds")
-
 big_3 <- readRDS("./cache/big_3.rds")
 
-trial <- big_3 |> 
-  group_by(minim, .category)|> 
-  summarise(avg = mean(mean))
+big_3$Vowel_Spelling <- big_3$.category
+
+#to make visualisations easier, reduce df to the essentials 
+triall <- big_3 |> 
+  group_by(minim, Vowel_Spelling) |> 
+  summarise(mean = mean(mean), low = quantile(mean, 0.005), high = quantile(mean, 0.095))
 
 ```
 
 
 
 
-##Visualising differences  
-
+#Visualising differences  
 ```{r}
-#lollipop graph
+#posterior distribution mean difference visualisations 
+#lollipop graph using means only
 #visualising 3V following differences 
-trial |> 
-  group_by(minim, .category)|> 
-  ggplot(aes(minim, mean, colour = .category)) +
-  geom_point(size=4) +
-  geom_segment(aes(x=minim, xend=minim, y=0, yend=mean), colour="black", alpha = 0.5) +
+
+triall |>
+  group_by(minim, Vowel_Spelling) |>
+  ggplot(aes(minim, mean, colour = Vowel_Spelling)) +
+  geom_segment(aes(x = minim, xend = minim, y = 0, yend = mean), # adds the lollipop lines
+               colour = "black", alpha = 0.5) +
+  geom_errorbar(aes(ymin = low, ymax = high), width = 0.2, # adds the CrI
+                size = 1, alpha = 0.6, colour = "black") +
+  geom_point(size = 4) +  #adds the lollipop heads
   theme_light() +
   theme(
     panel.grid.major.x = element_blank(),
     panel.border = element_blank(),
     axis.ticks.x = element_blank()
   ) +
-  xlab("Following Grapheme") +
-  ylab("Probability Difference to minim-poor")
+  xlab("Minim Grapheme") +
+  ylab("Probability Difference to minim-poor environments") 
+  scale_fill_manual(name = "Vowel spelling")
 
 
-oe_diff|> 
-  filter(Group == "u-type")|> 
-  group_by(minim, Group)|> 
-  ggplot(aes(diff_prob, minim)) +
-  stat_halfeye() 
-```
-
-
-```{r}
-#posterior distribution average difference visualisations 
-
+#this is what Stefano suggested, but it's too busy
+#big_3 |> 
+  ggplot(aes(mean, Vowel_Spelling)) +
+  stat_halfeye() +
+  facet_grid(cols = vars(minim), scales = "free_x")+
+  labs(x = "Minimgraphemes")
 
 
 ```
-
 
 #Visualisation of raw data 
 
