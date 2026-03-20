@@ -4,18 +4,18 @@ author: "Pia Pratscher"
 format: html
 ---
 
-open questions: 
-- should the preceding and following minims be grouped together in the differences calculations? --> group them separately and together 
+To do: 
+- sort out the inflections
+
 
 things to keep in mind: 
 - LAOS data is included, can be excl. (search LAOS)
-- short /ɔ/ is included in this code, even though 90something % of its spellings are <o>. The minim effect cannot be studied using this vowel, because in any environment, the spelling is nearly always <o>, i.e. the target of the minim effect. 
-
 
 
 #Data Preparation
 
 ```{r}
+#|label: loading packages
 library(tidyverse)  
 library(brms)
 library(posterior)
@@ -26,6 +26,8 @@ library(tidybayes)
 ```{r}
 #|label: loading data 
 #renaming for typeability
+
+#FITS data
 o <- read.csv("./data/lowo.csv")
 o_prec <- read.csv("./data/ɔ preceding.csv")
 o_fol <- read.csv("./data/ɔ following.csv")
@@ -46,9 +48,10 @@ ul <- read.csv("./data/u.csv")
 ul_fol <- read.csv("./data/u following.csv")
 ul_prec <- read.csv("./data/u preceding.csv")
 
+#LAOS data
 oe_laos <- read.csv("./data/LAOS oe.csv")
 u_laos <- read.csv("./data/LAOS u.csv")|>
-  filter(!lexel == "power")
+  filter(!lexel == "power") 
 ```
 
 ```{r}
@@ -82,7 +85,7 @@ ul_poor <- anti_join(ul, ul_prec, by = "Spelling")
 ul_poor <- anti_join(ul_poor, ul_fol, by = "Spelling")
 ```
 
-Minim-rich inflections where not automatically considered in FITS because FITS only tags roots. That means that morphemically complex words that have a minimgrapheme following a vowel at the start of the inflection had to be sorted manually. 
+Minim-rich inflections are not automatically considered in FITS because FITS only tags roots. That means that morphemically complex words that have a minimgrapheme following a vowel at the start of the inflection have to be sorted manually and are excluded here. 
 ```{r}
 #|label: putting minim-rich inflections in the right dataframe 
 #done in oe_poor should be in oe_fol
@@ -98,7 +101,6 @@ Minim-rich inflections where not automatically considered in FITS because FITS o
 
 ```{r}
 #|label: creating new columns to indicate minim environment (poor vs rich only) and Minim_Position (none, following, preceding and surrounding)
-
 o_poor$Minim_Position <- "none"
 o_fol$Minim_Position <- "following"
 o_prec$Minim_Position <- "preceding"
@@ -108,14 +110,6 @@ u_poor$Minim_Position <- "none"
 u_fol$Minim_Position <- "following"
 u_prec$Minim_Position <- "preceding"
 u_sur$Minim_Position <- "surrounding"
-
-o1 <- bind_rows(o_poor, o_fol)
-o2 <- bind_rows(o1, o_prec)
-o <- bind_rows(o2, o_sur)
-
-u1 <- bind_rows(u_poor, u_fol)
-u2 <- bind_rows(u1, u_prec)
-u <- bind_rows(u2, u_sur)
 
 oe_poor$Minim_Position <- "none"
 oe_fol$Minim_Position <- "following"
@@ -133,6 +127,14 @@ oe <- bind_rows(oe2, oe_sur)
 
 ul1 <- bind_rows(ul_poor, ul_fol)
 ul <- bind_rows(ul1, ul_prec)
+
+o1 <- bind_rows(o_poor, o_fol)
+o2 <- bind_rows(o1, o_prec)
+o <- bind_rows(o2, o_sur)
+
+u1 <- bind_rows(u_poor, u_fol)
+u2 <- bind_rows(u1, u_prec)
+u <- bind_rows(u2, u_sur)
 ```
 
 It is unclear at this stage how exactly abbreviations behave with the minim effect. Many abbreviations are marked with an additional stroke on the preceding graph, i.e. from a minim perspective, the abbreviated letter does not exist. As such, <o(u)> is likely equivalent to <o>. Also, an <n> or <m> following a vowel is often indicated by a line above the vowel. Again, this type of abbreviation would not exert a minim effect, since the minims do not exist, e.g. "pou(n)de". All these have been excluded manually from the data. 
@@ -147,8 +149,7 @@ oe <- oe |>
 ```
 
 ```{r}
-#|label:renaming lengthy columns
-
+#|label: renaming lengthy column names
 colnames(o)[colnames(o) == "Segments.one.block.per.source.form...scots.position...graphemic.value...sound.value..sound.type....sound.changes...source.sound.value..source.sound.type."] <- "Segments"
 colnames(o)[colnames(o) == "Texts..Text.id.Year.County.Tokens."] <- "ID"
 
@@ -162,7 +163,7 @@ colnames(ul)[colnames(ul) == "Segments.one.block.per.source.form...scots.positio
 colnames(ul)[colnames(ul) == "Texts..Text.id.Year.County.Tokens."] <- "ID"
 ```
 
-In FITS, when searching for a specific phoneme, the resulting csv file will always have <grapheme> as the first in the Segments column. So the normal str_extract(u\$Segments, "(?\<=\<)(.\*?)(?=\>)") function works fine for vowel searches. However, if minim-rich environments are searched, <l> etc will be the first or one of the graphemes in \<.\>. This means, we need a different specifier to extract the VOWEL spelling, not simply the first spelling of each Segment line. Or, for surrounding and preceding dfs are edited manually in the source csv file
+In FITS, when searching for a specific phoneme, the resulting csv file will always have <grapheme> as the first in the Segments column. So the normal str_extract(u\$Segments, "(?\<=\<)(.\*?)(?=\>)") function works fine for vowel only searches. However, if minim-rich environments are searched, <l> etc will be the first or one of the graphemes in \<.\>. This means, we need a different specifier to extract the vowel spelling, not simply the first spelling of each Segment line. For surrounding and preceding dfs are edited manually in the source csv file. 
 
 ```{r}
 #|label: adding a spelling only column
@@ -175,8 +176,8 @@ oe <- oe |>
 ul <- ul |> 
   mutate(ulSpelling = str_extract(Segments, "(?<=<)(.*?)(?=>)"))
 ```
-The following chunk unfolds types. FITS puts all text IDs and dates and locations in the same row, if they share their exact spelling. The following chunk separates them out so one text=one row. It also goes from type to token frequency by duplicating any rows by the number of text tokens, i.e. how often this spelling occurs in a text. It also deletes the total tokens column, since that is redundant now. Lastly, it also separates the ID column into date, location and text ID.
 
+The following chunk unfolds types. FITS puts all text IDs and dates and locations in the same row, if they share their exact spelling. The following chunk separates them out so one text=one row. It also goes from type to token frequency by duplicating any rows by the number of text tokens, i.e. how often this spelling occurs in a text. It also deletes the total tokens column, since that is redundant now. Lastly, it also separates the ID column into date, location and text ID.
 
 Two examples: 
 The following oe Spellings can be found: "a"    "eo"   "eu"   "ev"   "ew"   "i"    "iw"   "o"    "o(u)" "o±"   "oi"   "oo"   "ou"   "oui"  "ov"   "ow"   "owy"  "oy"  "oyv"  "oyw"  "u"    "y" "ui"   "uv"   "uy"   "v"    "w"   "wi"   "wy"  "yo"   "yv"   "yw"
@@ -194,15 +195,29 @@ The following ulSpellings can be found: "ew"  "o"   "o(u" "oi"  "ol"  "ou"  "ou�
 - One group that breaks following minims, but not preceding, uo-type : "ue", "uwy", "uy"
 - One group that continues the minim chain entirely, u-type: "u", "ui", "ul", "ull", "uw", "vv", "w"
 
-Further, the following chunk turns the vowel group column into factors (for the model below). The minimgraphemes are grouped as well for easier analysis with the new column names Prec_minim and Fol_minim, which are also turned into factors for model analysis. Additionally, "minim-poor" is added into these two columns for environments that have no preceding or following minimgrapheme. 
+Further, the following chunk turns the vowel group column into factors (for the model below). The minimgraphemes are grouped as well for easier analysis with the new column names Prec_minim and Fol_minim. Additionally, "minim-poor" is added into these two columns for environments that have no preceding or following minimgrapheme. 
 
 As a result, the fully minim-poor environment can be used as a baseline in the models. Preceding and following minimgraphemes can be analysed separately and surrounding minimgraphemes are analysed respectively as preceding and following, i.e. there is no specialised analysis run on surrounding minimgraphemes. 
 
 Note that minim-poor category contains all graphemes that are certainly NOT exerting a minim effect, while the minimgraphemes are categorised very generously and surely contain graphemes that do not exert the minim effect. This is because I'm testing which graphemes exert the minim effect and it is better to test too much than too little. 
 
+In the case of short /o/, it becomes clear at this point, that the vowel is spelled as <o> type in more than 90% of the cases. Since the minim effect is studied by the relative increase of o-type spellings across different environments, this vowel's minim effect cannot be studied using this method. Therefore, it is excluded from the study from here onwards. 
 
 ```{r}
 #|label: type to token frequency, unfolding FITS data, grouping spelling in new column, group column as factor, grouping minimgraphemes via mutate into Prec_ and Fol_minim as factors and adding minim-poor into Prec and Fol (specifically only for environments that have neither prec nor fol minims)
+
+{ot <- o |>
+    separate_rows(ID, sep = ", ") |> 
+    mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
+    uncount(Texttokens) |> 
+    select(-Total.tokens)|> 
+    separate(ID, into = c("Text", "Year", "Location"), sep = "-")|> 
+    mutate(Group = case_when(
+    oSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
+    oSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
+    oSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
+    oSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
+    TRUE ~ "Other"))}
 
 {ut <- u |> 
     separate_rows(ID, sep = ", ") |> 
@@ -238,21 +253,6 @@ Note that minim-poor category contains all graphemes that are certainly NOT exer
       Minimgrapheme.2 %in% c("m", "mm") ~ "m"
           )))
   ut$Group <- as.factor(ut$Group)}
-
-
-
-{ot <- o |>
-    separate_rows(ID, sep = ", ") |> 
-    mutate(Texttokens = as.numeric(str_extract(ID, "\\d+$"))) |> 
-    uncount(Texttokens) |> 
-    select(-Total.tokens)|> 
-    separate(ID, into = c("Text", "Year", "Location"), sep = "-")|> 
-    mutate(Group = case_when(
-    oSpelling %in% c("o", "owe", "oy", "owy", "oo", "o±", "y", "a", "eo", "yo", "o(u)", "e", "ey") ~ "o-type",
-    oSpelling %in% c("ew", "oi", "ol", "ou", "ou±", "oul", "ov", "ovv", "ow", "ow~", "ev", "eu", "oyv", "oyw", "yv", "yw", "oui", "ovu") ~ "ow-type",
-    oSpelling %in% c("ue", "uwy", "uy", "wy", "yi", "ei", "ut", "ul", "ull") ~ "uo-type",
-    oSpelling %in% c("u", "ui", "uw", "vv", "w", "v", "iw", "wi", "uv", "uu", "i") ~ "u-type",
-    TRUE ~ "Other"))}
 
 
 {oet <- oe |>
@@ -331,17 +331,20 @@ Note that minim-poor category contains all graphemes that are certainly NOT exer
       Minimgrapheme.2 %in% c("m") ~ "m",
           ))
   ult$Group <- as.factor(ult$Group)}
+
+write.csv(ut, "./data/ut.csv")
+write.csv(ult, "./data/ult.csv")
+write.csv(oet, "./data/oet.csv")
 ```
 
 #Models 
-The idea here is to run a model to test which grapheme(s) exert a minim effect and which don't. 
+This is a model that tests which grapheme(s) exert a minim effect and which do not. The model uses a Bayesian categorical multinomial linear regression analysis (predictor = spelling group (3-4 unordered levels: o-type, u-type, ow-type (uo-type)), outcome =  minim grapheme (5-7 unordered levels: minim-poor, f, l, m, n, v, w)). 
 
-categorical multinomial, predictor = spelling group (5 groups), outcome =  minim grapheme (8-12 letters)
+Preceding and following minims are combined (coalesced) into one column/category. They are coalesced in favour of Following minims. The vowel spelling groups Other and uo-type are extremely rare and do not significantly add to the linguistic analysis of results, which is why they are excluded.  
 
-
-/oe:/ model DONE - rhat fine with and without uo-type - omitted for consistency
+###/ø:/ model 
 ```{r}
-#trial: combining the prec and fol column, coalescing in favour of following minims 
+#combining the prec and fol column, coalescing in favour of following minims 
 
 oet$Prec_minim <- as.factor(oet$Prec_minim)
 oet$Fol_minim <- as.factor(oet$Fol_minim)
@@ -386,9 +389,7 @@ epreds_oe <- oet_bm |>
   mutate(Probability = plogis(.epred))
 ```
 
-###/u:/ model DONE
-- converges well wo uo-type,
-- there are only 12 occurrences of <w>, so the CI are huge, but we'll take it 
+###/u:/ model 
 ```{r}
 #trial: combining the prec and fol column, coalescing in favour of following minims 
 ult$Prec_minim <- as.factor(ult$Prec_minim)
@@ -430,15 +431,10 @@ ul_merge <- expand.grid(minim = levels(ult$minim), Group = levels(ult$Group))
 epreds_ul <- ul_bm |>
   epred_draws(newdata = ul_merge) |> 
   mutate(Probability = plogis(.epred))
-
 ```
 
 
 ###/u/ model 
-- no uo-type anyways
-This model only converges well when we omit <v>. There are 9 occurrences of <v> as a preceding minim.<w> has 12 occurrences, which is also problematic. It doesn't show up in convergence, but the results are unreliable anyways.  
-
-xy: currently, the issue is with the epreds
 ```{r}
 #trial: combining the prec and fol column, coalescing in favour of following minims 
 ut$Prec_minim <- as.factor(ut$Prec_minim)
@@ -490,12 +486,9 @@ epreds_u |>
 
 
 #Difference calculation
-Corrected approach: 
-After talking to Stefano, we concluded that using the summary measures to calculate the differences is not ideal. Instead, I want to use the full posterior distributions, i.e. subtract the minim-poor posteriors from the minim-rich posteriors. 
+To establish the relative increase/decrease of spelling groups across different vowels, a difference calculation is performed. The aim is to establish how the spelling group proportions change in the minim-poor environment compared to the environment formed by the minim-rich graphemes (f, l, m, n, v, w). For each vowel, the expected predictions of the minim-poor category are deducted line by line from the categories f, l, m, n, v, w. As a result, each of these categories receives a difference score that incorporates the vowels baseline spelling, i.e. the spelling of the vowel without graphotactic constraints. 
 
-Here, I create two dfs: minim poor as a reference, and rich. I then substract the minim-poor epreds from the rich epreds to get their difference. 
-
-###DIFF oe 
+###Difference /ø:/ 
 ```{r}
 #|label: calculating difference scores for oe 
 #manual approach - slicing the epreds and calculating manually
@@ -518,8 +511,7 @@ oe_diff |>
 #oe_diff <- as.data.frame(difference(rich_oe, reference_oe))
 ```
 
-
-###DIFF/u:/
+###Difference /u:/
 ```{r}
 #|label: calculating difference scores for /u:/  
 #manual approach - slicing the epreds and calculating manually
@@ -539,7 +531,7 @@ ul_diff |>
   summarise(mean = mean(ul_diff))
 ```
 
-###DIFF/u/
+###Difference /u/
 ```{r}
 #|label: calculating difference scores for /u/ 
 #manual approach - slicing the epreds and calculating manually
@@ -559,13 +551,13 @@ u_diff |>
   summarise(mean = mean(u_diff))
 ```
 
-###difference average 
-calculate the average between the differences - 
+##Difference average 
+
+To assess the minim effect across vowels, the average of the vowels' difference score is calculated here. Because this calculation can be quite lengthy, it has been cached and the calculation inactivated. We are still working with the draws, i.e. a large amount of data. As a last step, the summary measures and visualisations are done. 
 
 ```{r}
 #|label: difference average
-
-#this takes the mean of the three vowel's difference epreds, ignoring na where one df has more rows than another
+#this takes the mean of the three vowel's difference epreds, ignoring na in favour of value where one df has more rows than another
 u_ul <- full_join(u_diff, ul_diff, by = c("minim", ".category", ".draw"))
 big3 <- full_join(u_ul, oe_diff, by = c("minim", ".category", ".draw"))
 
@@ -580,22 +572,15 @@ big_3 <- readRDS("./cache/big_3.rds")
 big_3$Vowel_Spelling <- big_3$.category
 
 #to make visualisations easier, reduce df to the essentials 
-triall <- big_3 |> 
+vis_big3 <- big_3 |> 
   group_by(minim, Vowel_Spelling) |> 
   summarise(mean = mean(mean), low = quantile(mean, 0.005), high = quantile(mean, 0.095))
 
 ```
 
-
-
-
-#Visualising differences  
+#Visualising differences - mean and CrI
 ```{r}
-#posterior distribution mean difference visualisations 
-#lollipop graph using means only
-#visualising 3V following differences 
-
-triall |>
+vis_big3 |>
   group_by(minim, Vowel_Spelling) |>
   ggplot(aes(minim, mean, colour = Vowel_Spelling)) +
   geom_segment(aes(x = minim, xend = minim, y = 0, yend = mean), # adds the lollipop lines
@@ -612,60 +597,9 @@ triall |>
   xlab("Minim Grapheme") +
   ylab("Probability Difference to minim-poor environments") 
   scale_fill_manual(name = "Vowel spelling")
-
-
-#this is what Stefano suggested, but it's too busy
-#big_3 |> 
-  ggplot(aes(mean, Vowel_Spelling)) +
-  stat_halfeye() +
-  facet_grid(cols = vars(minim), scales = "free_x")+
-  labs(x = "Minimgraphemes")
-
-
 ```
 
-#Visualisation of raw data 
-
-```{r}
-#|label: colours for all
-group_colours <- c("o-type" = "skyblue",   
-                   "ow-type" = "palegreen3",
-                  "u-type" = "lightgoldenrod",      
-                  "uo-type"= "thistle",  
-                  "Other" = "grey83") 
-```
-
-```{r}
-prec3 <- dir3 |>
-  filter(!Minim_Position == "none", !is.na(Minimgrapheme.1)) |> 
-  group_by(Minimgrapheme.1, Group) |> 
-  summarise(count = n(), .groups = "drop") |>
-  group_by(Minimgrapheme.1)
-
-fol3 <- dir3 |> 
-  filter(!Minim_Position == "none", !is.na(Minimgrapheme.2)) |> 
-  group_by(Minimgrapheme.2, Group) |> 
-  summarise(count = n(), .groups = "drop") |>
-  group_by(Minimgrapheme.2) 
-
-#raw data graph
-prec3 |> 
-  ggplot(aes(Minimgrapheme.1, y = count, fill = Group)) +
-  geom_bar(stat = "identity", position = "stack", width = 0.7) +
-  labs(title = "Minimgraphemes preceding [ø:], [ʊ] and [u:]") +
-  scale_fill_manual(values = group_colours) + 
-  xlab("Minimgrapheme") + 
-  ylab("Count of spelling") 
-
-fol3 |> 
-  ggplot(aes(Minimgrapheme.2, y = count, fill = Group)) +
-  geom_bar(stat = "identity", position = "stack", width = 0.7) +
-  labs(title = "Minimgraphemes following [ø:], [ʊ] and [u:]") +
-  scale_fill_manual(values = group_colours) + 
-  xlab("Minimgrapheme") + 
-  ylab("Count of spelling") 
-```
-
+This chunk of code provides examples of the minim effect (or absence thereof) across a set of FITS texts whose manuscripts I have access to. 
 
 #Finding minim examples in manuscripts
 ```{r}
