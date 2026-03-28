@@ -80,7 +80,7 @@ dir3 <- dir3 |>
 The minimgrapheme analysis establishes which graphemes exert a minim effect. It has been found that <f> and <l> do not exert a minim effect and they are excluded here from the directionality analysis. 
 
 ```{r}
-#Minim_Position for <f, l, i> to "none" xy
+#Minim_Position for <f, l, i> to "none" 
 fix1 <- dir3 |> 
   filter(Fol_minim %in% c("f", "l", "i"))
 
@@ -110,6 +110,15 @@ dir3 <- dir3 |>
 
 dir3 <- rbind(dir3, fix1)
 dir3 <- rbind(dir3, fix2)
+
+ult <- dir3 |> 
+  filter(Vowel == "u:")
+
+ut <- dir3 |> 
+  filter(Vowel == "ʊ")
+
+oet <- dir3 |> 
+  filter(Vowel == "ø:")
 ```
 
 
@@ -118,16 +127,20 @@ The vowel category Other is again excluded, since it does not have any significa
 ```{r}
 #|label: Count inspection
 ult |> 
+  filter(Minim_Position == "following")|> 
   group_by(Group)|> 
   summarise(Count = n())
+```
 
+```{r}
 ult |> 
   filter(Minim_Position == "none")|> 
-  select(Spelling, Sound.value, Morpheme, Minim_Position, Minimgrapheme.1, Group, vSpelling)|> 
   group_by(Group) |> 
   summarise(Count = n())
-
 ```
+
+
+
 ##Model for /u/ 
 ###Model and manual posterior extractions
 The manual posterior extractions are based on a model run with Other
@@ -274,7 +287,7 @@ oe_epreds|>
 
 ##Model on /u:/ 
 ```{r}
-#|label: Running a model on o to determine minim effect directionality
+#|label: Running a model on /u:/ to determine minim effect directionality
 
 ult$Minim_Position <- factor(ult$Minim_Position, levels = c("none", "preceding", "following"))
 ult$Group <- factor(ult$Group, levels = c("u-type", "o-type","ow-type", "uo-type"))
@@ -374,11 +387,11 @@ u_ul <- full_join(u_diff, ul_diff, by = c("Minim_Position", ".category", ".draw"
 dir3 <- full_join(u_ul, oe_diff, by = c("Minim_Position", ".category", ".draw"))
 
 #caching the calculation outcome - it takes forever
-#dir3 <- dir3 |> 
-    #rowwise() |> 
-    #mutate(mean = mean(c_across(c(u_diff, ul_diff, oe_diff)), na.rm = T)) |> 
-    #ungroup() 
-#saveRDS(dir3, "./cache/dir3.rds")
+dir3 <- dir3 |> 
+    rowwise() |> 
+    mutate(mean = mean(c_across(c(u_diff, ul_diff, oe_diff)), na.rm = T)) |> 
+    ungroup() 
+saveRDS(dir3, "./cache/dir3.rds")
 dir3 <- readRDS("./cache/dir3.rds")
 
 dir3$Vowel_Spelling <- dir3$.category
